@@ -1,0 +1,68 @@
+experiment: baselines_ml1m
+phase: '3.1'
+dataset: ml-1m
+data_source_env_var: RECSYS_ML1M_PATH
+k: 10
+positive_threshold: 4.0
+seeds:
+- 42
+- 123
+- 2026
+bootstrap:
+  n_boot: 10000
+  seed: 0
+protocols:
+  primary:
+    name: per_user_chronological_warm_start
+    kind: per_user
+    valid_frac: 0.1
+    test_frac: 0.1
+    min_interactions: 5
+    tie_safe: true
+  secondary:
+    name: global_chronological_robustness
+    kind: global
+    ratios:
+    - 0.8
+    - 0.1
+    - 0.1
+selection:
+  item_cf:
+    criterion: ndcg@10
+    block_size: 512
+    grid:
+      k_neighbors:
+      - 20
+      - 50
+      - 100
+      - 200
+      - 400
+      shrink:
+      - 0
+      - 10
+      - 50
+      - 100
+      - 200
+  biased_mf:
+    criteria:
+    - rmse
+    - ndcg@10
+    grid:
+      n_factors:
+      - 0
+      - 8
+      - 16
+      - 32
+      - 64
+      - 128
+      reg:
+      - 0.02
+      - 0.05
+      - 0.1
+      - 0.2
+    early_stopping:
+      max_sweeps: 80
+      patience: 3
+      min_delta: 0.0001
+    tuning_seed: 42
+    ndcg_curve_every: 2

@@ -1,0 +1,11 @@
+# INFORMATIONAL ONLY. Exact versions installed in the cloud VM venv (Linux, Python 3.12.3) in which all Phase 3 / 3.1
+# results were produced (CPU only). This is NOT the final requirements.txt: that file is created only after a clean
+# install and test run on the team's machine, with torch/faiss/lightgbm versions recorded then.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+pyarrow==26.0.1
+PyYAML==6.0.4
+pytest==9.2.0
+matplotlib==3.11.2

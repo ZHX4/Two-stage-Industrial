@@ -1,0 +1,19 @@
+# Provisional direct dependency list only; not the final pinned requirements.txt.
+# After Phase 0, create an isolated environment, install compatible versions,
+# run tests, then generate and verify the exact pinned requirements.txt required
+# by the instructor. Do not guess versions.
+
+numpy
+pandas
+scikit-learn
+scipy
+pyarrow
+polars
+PyYAML
+torch
+faiss-cpu
+lightgbm
+matplotlib
+seaborn
+jupyter
+pytest

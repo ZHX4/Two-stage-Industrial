@@ -1,0 +1,19 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "scripts/run_baselines.py",
+    "--config",
+    "configs/baselines_ml1m.yaml",
+    "--run-id",
+    "baselines_ml1m_phase3_1_run2",
+    "--out",
+    "outputs/results/baselines_ml1m_phase3_1_run2"
+  ],
+  "started_utc": "2026-11-27T21:02:24+00:00",
+  "status": "completed",
+  "pid": 380,
+  "ended_utc": "2026-11-27T21:32:06+00:00",
+  "wall_seconds": 1781.6,
+  "exit_code": 0,
+  "killed_by_signal": null
+}

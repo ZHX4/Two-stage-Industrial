@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local datasets and derived artifacts — never commit raw MovieLens data
+/data/*
+!/data/README.md
+datasets/
+raw_data/
+processed_data/
+cache/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Third-party course material whose redistribution rights are unconfirmed (keep local; see reference/README.md)
+reference/*.pdf
+
+# Model and experiment outputs
+artifacts/
+checkpoints/
+models_saved/
+embeddings/
+faiss_index/
+outputs/local/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.faiss
+*.index
+*.parquet
+*.feather
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

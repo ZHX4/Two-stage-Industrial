@@ -1,0 +1,72 @@
+[
+  {
+    "model": "popularity",
+    "fit_s": 0.3,
+    "recommend_all_users_s": 1.29,
+    "ms_per_user": 0.213,
+    "users": 6040,
+    "rss_before_fit_mb": 335,
+    "peak_rss_mb": 393,
+    "peak_minus_before_mb": 58
+  },
+  {
+    "model": "item_cf_blocked_k400_s0",
+    "fit_s": 1.4,
+    "recommend_all_users_s": 2.57,
+    "ms_per_user": 0.425,
+    "users": 6040,
+    "rss_before_fit_mb": 322,
+    "peak_rss_mb": 433,
+    "peak_minus_before_mb": 111
+  },
+  {
+    "model": "item_cf_blocked_k400_s200",
+    "fit_s": 1.4,
+    "recommend_all_users_s": 2.76,
+    "ms_per_user": 0.457,
+    "users": 6040,
+    "rss_before_fit_mb": 322,
+    "peak_rss_mb": 432,
+    "peak_minus_before_mb": 111
+  },
+  {
+    "model": "item_cf_dense_reference_k400_s0",
+    "fit_s": 1.7,
+    "recommend_all_users_s": 2.49,
+    "ms_per_user": 0.412,
+    "users": 6040,
+    "rss_before_fit_mb": 322,
+    "peak_rss_mb": 835,
+    "peak_minus_before_mb": 514
+  },
+  {
+    "model": "bmf_f8_reg0.05_25sweeps",
+    "fit_s": 10.3,
+    "recommend_all_users_s": 1.43,
+    "ms_per_user": 0.237,
+    "users": 6040,
+    "rss_before_fit_mb": 322,
+    "peak_rss_mb": 421,
+    "peak_minus_before_mb": 99
+  },
+  {
+    "model": "bmf_f128_reg0.05_7sweeps",
+    "fit_s": 32.2,
+    "recommend_all_users_s": 1.5,
+    "ms_per_user": 0.248,
+    "users": 6040,
+    "rss_before_fit_mb": 326,
+    "peak_rss_mb": 1889,
+    "peak_minus_before_mb": 1563
+  },
+  {
+    "model": "bmf_f128_reg0.1_11sweeps",
+    "fit_s": 52.5,
+    "recommend_all_users_s": 1.57,
+    "ms_per_user": 0.259,
+    "users": 6040,
+    "rss_before_fit_mb": 326,
+    "peak_rss_mb": 1889,
+    "peak_minus_before_mb": 1563
+  }
+]

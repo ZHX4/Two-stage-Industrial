@@ -1,0 +1,47 @@
+# Provisional defaults only. Do not treat as final research protocol.
+# Confirm all values after Phase 0 and record rationale in docs/DECISIONS.
+project:
+  name: "Project 20 — Industrial Two-Stage Recommendation Pipeline"
+  seed: 42
+  python_only: true
+
+data:
+  root_env_var: "MOVIELENS_DATA_ROOT"
+  windows_default: "C:/Users/ZHX4/Downloads/Datasets"
+  target_versions: ["100K", "1M", "10M", "20M", "25M", "32M"]
+  independent_benchmarks: true
+  raw_data_read_only: true
+  relevance:
+    provisional_positive_rating_threshold: 4
+    status: "PROVISIONAL — instructor does not prescribe a threshold"
+  split:
+    strategy: "chronological"
+    provisional_train_validation_test_ratio: [0.8, 0.1, 0.1]
+    status: "PROVISIONAL — choose global vs per-user temporal split after audit"
+
+retrieval:
+  model: "two_tower"
+  candidate_budgets: [100, 200, 500]
+  scoring: "TBD — dot product or cosine"
+  faiss_index: "TBD — benchmark exact and suitable approximate index"
+
+ranking:
+  model: "lightgbm"
+  formulation: "TBD — pointwise vs learning-to-rank"
+  final_k: 10
+
+experiments:
+  seeds: [42, 123, 2026]
+  status: "PROVISIONAL — use multiple seeds where feasible"
+  metrics:
+    - candidate_recall
+    - recall_at_10
+    - ndcg_at_10
+    - latency_ms
+  record_environment: true
+  save_config_with_results: true
+
+resources:
+  memory_aware_processing: true
+  raw_datasets_in_git: false
+  checkpoints_in_git: false

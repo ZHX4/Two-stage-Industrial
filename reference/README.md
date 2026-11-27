@@ -1,0 +1,4 @@
+# Reference material
+
+- `DATASET_SOURCE_NOTES.md` and `PROFESSOR_ANNOUNCEMENT_USER_PROVIDED.md` are committed (the announcement is preserved exactly as supplied by the team; its date conflicts with the booklet).
+- **The official booklet `Recommendation_Systems_Projects_2026-2027.pdf` is deliberately NOT committed.** It is the instructor's course material and this repository is public, so redistribution permission is unconfirmed. Keep your copy at `reference/Recommendation_Systems_Projects_2026-2027.pdf` on your own machine (it is git-ignored). The requirements it contains are summarised with page references in `docs/01_OFFICIAL_REQUIREMENTS.md` and `docs/02_PROJECT20_SPECIFICATION.md`. If Prof. Moussaoui confirms the booklet may be shared, remove the `reference/*.pdf` line from `.gitignore` and commit it.

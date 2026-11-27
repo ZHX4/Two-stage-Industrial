@@ -1,0 +1,113 @@
+[
+  {
+    "k": 200,
+    "shrink": 0.0,
+    "dense": {
+      "impl": "dense",
+      "k": 200,
+      "shrink": 0.0,
+      "fit_s": 1.75,
+      "recommend_all_users_s": 2.41,
+      "rss_before_fit_mb": 326,
+      "rss_after_fit_mb": 429,
+      "peak_rss_mb": 840,
+      "peak_minus_before_mb": 513,
+      "similarity_storage_entries": 13446889,
+      "users": 6040
+    },
+    "blocked": {
+      "impl": "blocked",
+      "k": 200,
+      "shrink": 0.0,
+      "fit_s": 1.49,
+      "recommend_all_users_s": 2.13,
+      "rss_before_fit_mb": 322,
+      "rss_after_fit_mb": 330,
+      "peak_rss_mb": 417,
+      "peak_minus_before_mb": 95,
+      "similarity_storage_entries": 680379,
+      "users": 6040
+    },
+    "comparison": {
+      "users": 6040,
+      "identical_top10_lists": 6040,
+      "fraction_identical": 1.0,
+      "mean_top10_set_overlap": 1.0,
+      "max_abs_score_difference_first_500_users": 0.0
+    }
+  },
+  {
+    "k": 50,
+    "shrink": 10.0,
+    "dense": {
+      "impl": "dense",
+      "k": 50,
+      "shrink": 10.0,
+      "fit_s": 1.72,
+      "recommend_all_users_s": 2.36,
+      "rss_before_fit_mb": 322,
+      "rss_after_fit_mb": 425,
+      "peak_rss_mb": 835,
+      "peak_minus_before_mb": 513,
+      "similarity_storage_entries": 13446889,
+      "users": 6040
+    },
+    "blocked": {
+      "impl": "blocked",
+      "k": 50,
+      "shrink": 10.0,
+      "fit_s": 1.32,
+      "recommend_all_users_s": 1.47,
+      "rss_before_fit_mb": 322,
+      "rss_after_fit_mb": 325,
+      "peak_rss_mb": 382,
+      "peak_minus_before_mb": 60,
+      "similarity_storage_entries": 172330,
+      "users": 6040
+    },
+    "comparison": {
+      "users": 6040,
+      "identical_top10_lists": 6040,
+      "fraction_identical": 1.0,
+      "mean_top10_set_overlap": 1.0,
+      "max_abs_score_difference_first_500_users": 0.0
+    }
+  },
+  {
+    "k": 400,
+    "shrink": 200.0,
+    "dense": {
+      "impl": "dense",
+      "k": 400,
+      "shrink": 200.0,
+      "fit_s": 1.7,
+      "recommend_all_users_s": 2.8,
+      "rss_before_fit_mb": 322,
+      "rss_after_fit_mb": 425,
+      "peak_rss_mb": 835,
+      "peak_minus_before_mb": 514,
+      "similarity_storage_entries": 13446889,
+      "users": 6040
+    },
+    "blocked": {
+      "impl": "blocked",
+      "k": 400,
+      "shrink": 200.0,
+      "fit_s": 1.48,
+      "recommend_all_users_s": 2.84,
+      "rss_before_fit_mb": 322,
+      "rss_after_fit_mb": 397,
+      "peak_rss_mb": 434,
+      "peak_minus_before_mb": 112,
+      "similarity_storage_entries": 1335168,
+      "users": 6040
+    },
+    "comparison": {
+      "users": 6040,
+      "identical_top10_lists": 6040,
+      "fraction_identical": 1.0,
+      "mean_top10_set_overlap": 1.0,
+      "max_abs_score_difference_first_500_users": 0.0
+    }
+  }
+]

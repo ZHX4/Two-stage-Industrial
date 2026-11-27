@@ -1,0 +1,37 @@
+# Phase 3.1 baseline experiment on MovieLens 1M (supersedes the Phase 3 config; run1 keeps its own stored copy).
+# Every value here is recorded with the results.
+experiment: baselines_ml1m
+phase: "3.1"
+dataset: ml-1m
+data_source_env_var: RECSYS_ML1M_PATH     # path to ml-1m.zip or the extracted directory (kept outside Git)
+k: 10
+positive_threshold: 4.0                   # team's operational rule (D21), not an instructor requirement
+seeds: [42, 123, 2026]                    # used for seeded models (BiasedMF, Random)
+bootstrap: {n_boot: 10000, seed: 0}       # percentile bootstrap over users, 95% CI
+protocols:
+  primary:                                # approved Q07: per-user chronological warm-start evaluation
+    name: per_user_chronological_warm_start
+    kind: per_user
+    valid_frac: 0.1
+    test_frac: 0.1
+    min_interactions: 5
+    tie_safe: true                        # Phase 3.1: (user, timestamp) groups are never divided
+  secondary:                              # separate robustness experiment
+    name: global_chronological_robustness
+    kind: global
+    ratios: [0.8, 0.1, 0.1]
+selection:                                # tuned on VALIDATION only; test is evaluated once with the frozen choice
+  item_cf:
+    criterion: ndcg@10
+    block_size: 512
+    # expanded from the Phase 3 grid ({20,50,100,200} x {0,10,50,100}) because in the global protocol validation nDCG
+    # was still increasing at the edge in both k_neighbors and shrink (run1 validation grids).
+    grid: {k_neighbors: [20, 50, 100, 200, 400], shrink: [0, 10, 50, 100, 200]}
+  biased_mf:
+    criteria: [rmse, ndcg@10]             # two selections are reported: RMSE-tuned and nDCG-tuned
+    # n_factors 128 added: validation nDCG rose monotonically up to the old edge (64) at reg=0.05 in both protocols.
+    # reg range unchanged: the best reg was interior (0.05 / 0.1) in run1.
+    grid: {n_factors: [0, 8, 16, 32, 64, 128], reg: [0.02, 0.05, 0.1, 0.2]}
+    early_stopping: {max_sweeps: 80, patience: 3, min_delta: 0.0001}   # on validation RMSE only
+    tuning_seed: 42
+    ndcg_curve_every: 2
