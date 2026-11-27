@@ -31,7 +31,7 @@ Do not present this as completed contribution history. Record actual work as it 
 
 `https://github.com/ZHX4/Two-stage-Industrial`
 
-Repository status at pack creation: public, default branch `main`, empty at that moment. Re-check before first write.
+Repository status at pack creation: public, default branch `main`, empty at that moment (historical). **Update 2026-11-27:** `main` now contains the consolidated initial snapshot `0ddfd5b` (Phases 0 to 3.1) and later phase commits; always fetch and inspect before writing.
 
 ## 4. Proposed branch model
 
@@ -41,11 +41,14 @@ Repository status at pack creation: public, default branch `main`, empty at that
 
 The team may use contributor-specific branch names if preferred. Agree this before creating branches.
 
+**Update 2026-11-27:** the branch model above is optional and not in use. The permanent Git policy in `CLAUDE.md` applies: completed and verified phases are committed to `main` and pushed automatically (never incomplete work, never force-push), one commit per phase after the initial snapshot.
+
 ## 5. Identity and contribution evidence
 
 - Each student configures their own Git author name/email.
 - Each student commits their own genuine work under their own identity.
 - Never fabricate commits, authorship, dates or artificial activity.
+- Commits made with Claude's help carry a `Co-Authored-By: Claude` trailer and say the work is AI-generated; `docs/CONTRIBUTION_LOG.md` records student contributions only when the students really did and reviewed the work.
 - Use pull requests or reviewed merges for substantial changes where practical.
 - Commit in small, coherent increments.
 - Claude Code can draft/modify files, but a student must review, test and understand the changes before committing.

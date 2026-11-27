@@ -12,6 +12,8 @@ WSL equivalent if applicable:
 
 The directory has not yet been inspected by Claude Code. Treat every dataset's presence, size, schema and completeness as **unverified** until Phase 0.
 
+**Update 2026-11-27:** Phase 0 could not see this folder (the cloud VM has no access to the team's `C:` drive). Only the attached `ml-1m.zip` was verified (see `docs/DATASET_INVENTORY.md`); every other archive, and the local folder itself, is still unverified until a local session inspects it.
+
 ## 2. Target stable MovieLens benchmark set
 
 The team's requested independent benchmark set is:
@@ -19,7 +21,7 @@ The team's requested independent benchmark set is:
 | Label | Expected family | Local presence |
 |---|---|---|
 | ml-100k | 100K | UNVERIFIED |
-| ml-1m | 1M | UNVERIFIED |
+| ml-1m | 1M | VERIFIED 2026-11-27 (attached archive, see `docs/DATASET_INVENTORY.md`) |
 | ml-10m | 10M | UNVERIFIED |
 | ml-20m | 20M | UNVERIFIED |
 | ml-25m | 25M | UNVERIFIED |

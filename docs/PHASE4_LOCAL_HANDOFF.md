@@ -1,23 +1,27 @@
 # Phase 4 hand-off for a local Windows Claude Code session
 
-Status when this file was written: Phases 0 to 3.1 complete and consolidated in the initial snapshot. **Phase 4 has not started.** Primary machine from now on: Abed's local Windows PC (reported: RTX 3060 12 GB, 16 GB RAM; unverified until `scripts/check_environment.py` says so). Follow `docs/LOCAL_SETUP_WINDOWS.md` first.
+Status when this file was last updated: Phases 0 to 3.1 are complete and are on `main` in the consolidated initial snapshot (`0ddfd5b`). **Phase 4 has not started.** Primary machine from now on: Abed's local Windows PC (reported: RTX 3060 12 GB, 16 GB RAM; unverified until `scripts/check_environment.py` says so). Follow `docs/LOCAL_SETUP_WINDOWS.md` first.
 
 ## 1. First prompt to paste into the local Claude Code session (Plan mode)
 ```text
-Read CLAUDE.md, docs/PROJECT_HISTORY.md, docs/PROJECT_SPEC.md, docs/IMPLEMENTATION_PLAN.md, docs/03_DECISIONS_AND_OPEN_QUESTIONS.md,
-docs/06_EXPERIMENT_PROTOCOL.md, docs/PHASE3_REPORT.md, docs/PHASE3_1_REPORT.md and docs/PHASE4_LOCAL_HANDOFF.md.
-Do ENVIRONMENT VERIFICATION ONLY, then stop and report:
-1. git status, branch, remotes; confirm main matches origin/main; do not commit or push.
-2. python scripts/check_environment.py (and nvidia-smi): confirm the GPU, VRAM, RAM, Python version, and whether PyTorch sees CUDA.
-3. Confirm RECSYS_ML1M_PATH and RECSYS_ARTIFACT_ROOT point to existing locations outside the repository.
-4. Run python -m pytest -q and python scripts/profile_dataset.py --dataset ml-1m --source %RECSYS_ML1M_PATH%; report results.
-5. List which packages are missing for Phase 4 (torch with CUDA) and propose exact install commands. Do not install anything until I approve.
-Do not start Phase 4 implementation until I approve the environment report.
+This is a new local Claude Code session on Abed's Windows PC. Follow the "Session initialization" section of CLAUDE.md completely
+(read the listed documents, inspect Git, run scripts/check_environment.py, state the current phase and the next authorized action),
+and also read docs/PHASE3_REPORT.md, docs/PHASE3_1_REPORT.md and docs/PHASE4_LOCAL_HANDOFF.md.
+Then do ENVIRONMENT VERIFICATION ONLY and report:
+1. Git: status, branch, remotes, last commits; confirm local main equals origin/main (fast-forward only if behind).
+2. python scripts/check_environment.py and nvidia-smi: GPU model, VRAM, driver, RAM, Python version, whether PyTorch is installed and sees CUDA.
+3. RECSYS_ML1M_PATH and RECSYS_ARTIFACT_ROOT: set, existing, and the artifact root outside the repository.
+4. python -m pytest -q and python scripts/profile_dataset.py --dataset ml-1m --source <the ML-1M path>; report the results.
+5. Which packages are missing for Phase 4 (PyTorch with CUDA only) and the exact install commands you propose.
+Do NOT install anything, train anything, or start Phase 4 until I approve the environment report.
+Do not install FAISS or LightGBM at any point during Phase 4.
 ```
+The environment report may be saved as `docs/ENVIRONMENT_AUDIT.md` (from `docs/ENVIRONMENT_AUDIT_TEMPLATE.md`); that is a completed, verified documentation deliverable and is committed and pushed under the permanent Git policy in `CLAUDE.md`.
 
 ## 2. What the local session may and may not do
-- Allowed after the environment report is approved: install the approved packages into `.venv`, implement Phase 4, train on the GPU, write artifacts to `RECSYS_ARTIFACT_ROOT`.
-- Not allowed without explicit approval: installing packages, modifying raw data, touching other datasets (100K, 10M, 20M, 25M, 32M, Amazon, RetailRocket, Belief are still unverified and out of scope), committing or pushing, rewriting history.
+- **Phase 4 restrictions (unchanged):** (1) environment verification first; (2) no package installation and no training until Abed approves the environment report; (3) after approval only the approved PyTorch (CUDA) build is installed; **FAISS and LightGBM are not installed during Phase 4** (they belong to Phases 5 and 6 and need their own approval); (4) no modification of raw data and no other datasets (100K, 10M, 20M, 25M, 32M, Amazon, RetailRocket, Belief are unverified and out of scope).
+- Allowed after the environment report is approved: install the approved PyTorch build into `.venv`, implement Phase 4, train on the GPU, write artifacts to `RECSYS_ARTIFACT_ROOT`.
+- **Git (permanent policy in `CLAUDE.md`, replaces the earlier "ask before committing" rule):** when Phase 4 is fully completed and verified (acceptance criteria below met, full test suite passing, experiments run with recorded exit codes, `docs/PROGRESS.md`, `docs/EXPERIMENT_LOG.md`, `docs/PROJECT_HISTORY.md`, decision register and a `docs/PHASE4_REPORT.md` updated), commit it to `main` and push without asking again, using explicit staging and the Claude co-author trailer. Never commit incomplete work, never force-push or rewrite history, never set a student's identity as author, and never start Phase 5 without approval. A documentation-only handoff update describing unfinished work may be pushed, but the unfinished work itself stays uncommitted.
 - Phase 3 results must not be edited. New experiments get new run ids. Changes to any file listed in a result's source manifest should be deliberate (`scripts/verify_manifest.py` shows what changed since a run).
 - Binding decisions: Q07 (per-user chronological warm-start primary; global split secondary; cold users/items reported separately; ID mappings fitted on training data only), Q08 (retrieval model trained on an earlier window, ranker labelled on a later window; ranker labels 4-5 positive, 1-2 negative, 3 excluded, unobserved unknown; sampled negatives in the Two-Tower loss documented as an assumption), Q09 (one popularity baseline), Q10 (ML-1M only for now).
 
@@ -39,4 +43,4 @@ Tests for the towers, loss, negative sampling, ID mappings and retrieval output 
 - Grid-edge selections in Phase 3.1 (global Item-CF k=400 and shrink=200; Biased MF 128 factors) and the Biased MF f=128 memory spike (~1.56 GiB, probable cause: gathering factors for all training rows when computing training RMSE).
 - `scripts/measure_models.py` and `scripts/compare_item_cf.py` need `/proc` (Linux/WSL).
 - The booklet PDF is not in the repository (see `reference/README.md`); place your copy locally.
-- No stored result has a commit hash (none existed); from now on commits exist, so the manifest and `git.commit` will both be recorded.
+- Results from Phases 3 and 3.1 have no commit hash (none existed when they were produced); results produced from now on record both the source manifest and the real `git.commit`. Pull before starting so that the local checkout matches `origin/main` (the initial snapshot `0ddfd5b` plus later documentation/phase commits).

@@ -38,7 +38,7 @@ python scripts\check_environment.py
 ```
 `cuda_available` must be `True` and the device name your RTX 3060. If it is `False`, you most likely installed the CPU-only wheel; uninstall torch and reinstall using the selector's CUDA command.
 
-## 6. Other Phase 4 to 6 dependencies (only when the phase needs them, after the team approves)
+## 6. Dependencies for Phases 5 and 6 (NOT during Phase 4; each needs the team's approval first)
 ```powershell
 pip install faiss-cpu lightgbm
 ```
@@ -71,7 +71,7 @@ pip freeze | Out-File -Encoding utf8 requirements\environment_local_windows_$(Ge
 - Baseline experiment (CPU, about 30 minutes): `python scripts\run_tracked.py --out outputs\results\<new_run_id> -- python scripts\run_baselines.py --config configs\baselines_ml1m.yaml --run-id <new_run_id> --out outputs\results\<new_run_id>`. Use a **new** run id; existing runs are never overwritten.
 - `scripts\measure_models.py` and `scripts\compare_item_cf.py` read `/proc` for memory and only work on Linux/WSL; on Windows the memory columns of experiment runs are 0/None until a Windows memory probe is added (planned for Phase 4).
 - Training artifacts go under `RECSYS_ARTIFACT_ROOT`. Only small, verified result files (JSON/Markdown tables) are committed under `outputs\results\<run_id>\`.
-- Commit under **your own** Git identity: `git config user.name` / `git config user.email` on that PC (check with `git config --list --show-origin | findstr user.`).
+- Git: check the identity configured on that PC (`git config --list --show-origin | findstr user.`) and set it to your own if needed (`git config user.name "..."`, `git config user.email "..."`). A local Claude Code session commits and pushes completed, verified phases to `main` automatically under the permanent policy in `CLAUDE.md`; its commits use the PC's configured identity, carry a `Co-Authored-By: Claude` trailer and say that the work is AI-generated. Never edit authors or dates.
 
 ## 10. Running Claude Code locally
-Open a terminal in the cloned repository, activate `.venv`, start `claude`, and give it the first prompt from `docs/PHASE4_LOCAL_HANDOFF.md`. A local session can see your GPU and datasets, so it can verify them itself; it still needs your approval before installing packages.
+Open a terminal in the cloned repository, activate `.venv`, start `claude`, and give it the first prompt from `docs/PHASE4_LOCAL_HANDOFF.md`. On start it follows the "Session initialization" section of `CLAUDE.md` by itself (reads the documents, inspects Git, runs `scripts\check_environment.py`). A local session can see your GPU and datasets, so it can verify them itself; it still needs your approval before installing packages or starting a phase.

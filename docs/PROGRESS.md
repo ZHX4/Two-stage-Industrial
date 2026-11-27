@@ -1,5 +1,19 @@
 # Progress Log
 
+## Current state (authoritative; rewritten at the end of every session)
+
+- **Updated:** 2026-11-27, cloud Claude Code session (4 vCPU, ~15 GiB RAM, no GPU).
+- **Repository:** https://github.com/ZHX4/Two-stage-Industrial, branch `main`. The consolidated initial snapshot of Phases 0 to 3.1 is commit `0ddfd5bb242d20f1f965336e03109443d47c5525`; later commits are listed by `git log` (the first one after it is the documentation commit that established the permanent session/Git rules).
+- **Completed and on `main`:** Phase 0 (audit), Phases 1 and 2 (foundation, ML-1M data pipeline), Phase 3 (classical baselines), Phase 3.1 (tie-safe split, blocked Item-CF, MF early stopping, provenance, statistics). Tests at the snapshot: 77 passed, 1 skipped without the ML-1M archive; 78 passed with it.
+- **Current phase:** Phase 4 (Two-Tower retrieval) is **NOT started**. Waiting for local environment verification on Abed's Windows PC (see `docs/LOCAL_SETUP_WINDOWS.md`, `docs/PHASE4_LOCAL_HANDOFF.md`).
+- **Environments:** cloud VM used for Phases 0 to 3.1; the local Windows PC (RTX 3060 12 GB, 16 GB RAM as reported by the team, **unverified**) is the primary machine from Phase 4 on.
+- **Blockers and open questions:** Q11 (expand grid-edge selections before Phase 4?), Q12 (may the booklet PDF be shared publicly?), Q13 (retrieval/ranker windows for Phase 6), instructor questions Q01 to Q06, other MovieLens archives and Amazon/RetailRocket/Belief not inspected (Q10). PyTorch, FAISS and LightGBM are not installed anywhere.
+- **Uncommitted work:** none.
+- **Next authorized action:** local environment verification ONLY (`docs/PHASE4_LOCAL_HANDOFF.md`, section 1). Not authorized until Abed approves the environment report: installing packages, training, starting Phase 4. FAISS and LightGBM are not to be installed during Phase 4.
+- **Git policy in force:** `CLAUDE.md`, "Git policy": completed and verified phases are committed and pushed to `main` automatically; incomplete work is never committed; no force-push; no fabricated authorship.
+
+> **How to read the entries below.** They are chronological records written at the time and are kept unchanged. Statements such as "Phase 0 audit pending", "Nothing committed or pushed", "no commits, remote `main` empty" and "booklet copied into `reference/`" were true when written and are **superseded** by this Current state block and by `docs/PROJECT_HISTORY.md`: the first commit (`0ddfd5b`, a consolidated snapshot, not reconstructed per-phase history) was made and pushed after all of those entries were written, and the booklet PDF is not committed (`reference/README.md`).
+
 ## Initial state
 
 - [x] Project starter pack prepared.
@@ -63,4 +77,13 @@ For every phase, record date, responsible student, summary, files changed, tests
 - [x] Local Windows setup and Phase 4 hand-off written (`docs/LOCAL_SETUP_WINDOWS.md`, `docs/PHASE4_LOCAL_HANDOFF.md`); `scripts/check_environment.py`, `scripts/verify_manifest.py`, `src/recsys/utils/paths.py` added with tests.
 - [x] Primary machine for Phase 4+: Abed's local Windows PC with the RTX 3060 (hardware reported by the team, not yet verified).
 - [x] Tests at snapshot time: 77 passed + 1 skipped without the archive; 78 passed with `RECSYS_ML1M_PATH` set.
+- [ ] Phase 4 not started.
+
+
+## 2026-11-27 — Permanent operating instructions and stale-document audit
+
+- [x] `CLAUDE.md` extended with permanent rules: session initialization, GitHub as shared source of truth (cloud/local sync), progress tracking, environment/GPU provenance, session handoff, and the Git policy (automatic commit and push of completed and verified phases to `main`; never incomplete work; no force-push; no fabricated authorship).
+- [x] `docs/PHASE4_LOCAL_HANDOFF.md` made consistent with that policy; Phase 4 restrictions kept (environment verification first, no installs or training before Abed approves the environment report, no FAISS or LightGBM during Phase 4).
+- [x] Stale statements corrected or marked as superseded (README, START_HERE, AGENT_FIRST_TASK, PACKAGE_MANIFEST, docs/04, 07, 08, IMPLEMENTATION_PLAN, PROGRESS); historical records preserved.
+- [x] No source code, experiment result or Phase 3.1 provenance changed (`scripts/verify_manifest.py` output unchanged).
 - [ ] Phase 4 not started.

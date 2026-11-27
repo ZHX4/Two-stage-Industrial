@@ -26,13 +26,55 @@ When instructions conflict, do not silently choose. Record the conflict in `docs
 
 Never label a team preference as a professor requirement.
 
-## Mandatory first action: Phase 0 read-only audit
+## Session initialization (mandatory at the start of EVERY session)
 
-Read all project documents in the order listed in `START_HERE.md`, then execute the first-task instructions in `AGENT_FIRST_TASK.md`.
+Every new Claude Code session, cloud or local, must do the following before any other work, and say in its first message what it found:
 
-Until Abed explicitly approves the Phase 0 audit and implementation plan, you may only perform safe, read-only inspection. Do not install software, download/extract datasets, edit data, write implementation code, train models, generate experiment results, make commits, or push to GitHub.
+1. **Read the project documents:** `CLAUDE.md` (this file), `docs/PROGRESS.md` (authoritative current state), `docs/PROJECT_HISTORY.md`, `docs/PROJECT_SPEC.md`, `docs/IMPLEMENTATION_PLAN.md`, `docs/03_DECISIONS_AND_OPEN_QUESTIONS.md`, `docs/06_EXPERIMENT_PROTOCOL.md`, `docs/EXPERIMENT_LOG.md`, the latest phase report (`docs/PHASE*_REPORT.md`), and `docs/PHASE4_LOCAL_HANDOFF.md` when working on Phase 4 or later. Read `START_HERE.md` and `AGENT_FIRST_TASK.md` only as historical onboarding material.
+2. **Inspect Git** (read-only): `git status`, `git branch --show-current`, `git remote -v`, `git fetch origin`, `git log --oneline -10`, and compare `HEAD` with `origin/main`. If the local checkout is behind `origin/main` and has no uncommitted work, fast-forward it (`git pull --ff-only`). If it has diverged or has uncommitted work you did not create, stop and report; never discard it.
+3. **Inspect the environment:** run `python scripts/check_environment.py` and note the machine (cloud VM or local PC), Python, GPU/CUDA availability, and whether `RECSYS_ML1M_PATH` and `RECSYS_ARTIFACT_ROOT` are set.
+4. **State the current phase and the next authorized action** exactly as recorded in the "Current state" block of `docs/PROGRESS.md`. If the work you are asked to do is not authorized there or by the user in the current conversation, ask first.
 
-If the local environment cannot access `C:\Users\ZHX4\Downloads\Datasets`, inspect the WSL equivalent `/mnt/c/Users/ZHX4/Downloads/Datasets` only if running under WSL. Report access failures; do not guess.
+Phase 0 (the read-only audit described in `AGENT_FIRST_TASK.md`) was completed on 2026-11-27. Its restrictions (no commits, no pushes, no code) applied to Phase 0 only and are no longer in force; the rules below replace them.
+
+## GitHub is the shared source of truth
+
+Cloud and local sessions never share a filesystem. The `main` branch of `https://github.com/ZHX4/Two-stage-Industrial` is the only state shared between them: whatever is not pushed does not exist for the other environment.
+
+- **Cloud to local and local to cloud:** the finishing session commits and pushes the completed, verified phase (code, tests, configs, docs, small result files); the starting session fetches and fast-forwards (session initialization step 2) before doing anything.
+- **What travels through Git:** source, tests, configs, documentation, and small verified result files (`outputs/results/<run_id>/`: `results.json`, `tables.md`, `config.yaml`, `process.json`, `run.log`). **What never travels through Git:** raw datasets and archives, model checkpoints, embeddings, FAISS indices, large logs, caches, virtual environments, secrets. Each machine keeps its own data (`RECSYS_ML1M_PATH`) and artifacts (`RECSYS_ARTIFACT_ROOT`, outside the checkout). When a large artifact matters to the other machine, record its location, size and SHA-256 in `docs/EXPERIMENT_LOG.md`; do not commit it.
+- **One writer at a time:** do not run two sessions on the same phase in parallel. If a push is rejected because `origin/main` moved, run `git fetch origin main` and merge it without force (`git merge --no-edit FETCH_HEAD`); if the merge conflicts, stop and report the conflict.
+- **Results must be reproducible across machines:** an experiment result is only shared if its config, seed, source-file manifest, dataset archive hash, environment and exit code are recorded with it (see "Environment and GPU provenance").
+
+## Progress tracking
+
+- `docs/PROGRESS.md` is **authoritative** for the current state. Its "Current state" block at the top is rewritten at the end of every session; dated entries below it are appended, never rewritten.
+- `docs/EXPERIMENT_LOG.md` records every executed experiment: command, run id, config fingerprint, seed(s), host, exit code, result path, verification performed, and honest outcome (including failures).
+- `docs/PROJECT_HISTORY.md` preserves historical milestones; one row is appended for each completed phase. It is never edited to change what happened.
+- Decisions and open questions go to `docs/03_DECISIONS_AND_OPEN_QUESTIONS.md`; each completed phase gets a `docs/PHASE<N>_REPORT.md` with actual numbers copied from result files.
+- Historical records stay historical. If an old statement became false (for example "nothing is committed"), add a dated correction or a "superseded by" note; do not delete or rewrite it, and never make it look as if commits existed earlier than they did.
+
+## Environment and GPU provenance
+
+Every experiment record must contain: machine description (OS, CPU model, RAM), GPU model, VRAM and driver version, CUDA runtime and cuDNN versions as seen by PyTorch (`torch.version.cuda`), PyTorch and all other package versions, Python version, the dataset archive filename and SHA-256 and the environment-variable name used to locate it, the full resolved configuration and its fingerprint, all random seeds and determinism settings (GPU kernels may be non-deterministic: say so), the Git commit (null if none) with branch and working-tree status, the source-file manifest, timings, peak CPU and GPU memory, and the real process exit code. Use `scripts/check_environment.py`, `src/recsys/experiments/tracking.py` and `scripts/run_tracked.py`. The resolved local dataset path may contain a username: keep it in non-committed run metadata under `RECSYS_ARTIFACT_ROOT`, and put only the variable name, file name and hash in committed documents. Hardware facts reported by the team count as unverified until a tool in that environment confirms them.
+
+## Session handoff
+
+Every session must leave a useful record for the next one, local or cloud. Before ending (including when blocked or stopping early), update the "Current state" block of `docs/PROGRESS.md` with: date, environment (cloud or local, host summary), current phase and status, work completed with evidence (tests, run ids, commit hashes), blockers and open questions, any uncommitted work and where it is, and the **next authorized action** (and what still needs the user's approval). Keep `docs/EXPERIMENT_LOG.md` and `docs/PROJECT_HISTORY.md` in step with it.
+
+If a session ends with incomplete or unverified work, that work is **not committed** (see Git policy). A documentation-only status update that says so plainly may still be committed and pushed so the other environment can see the state; it must not contain partial code, partial results or unverified claims.
+
+## Git policy (permanent; supersedes earlier approval requirements)
+
+1. **Automatic commit and push of completed phases.** When a phase or task is **fully completed and verified**, commit it and push it to `main` without asking for approval again. "Completed and verified" means all of: the phase's acceptance criteria are met; the full test suite passes (record the counts); every required experiment ran with a recorded exit code and its results were checked; `docs/PROGRESS.md`, `docs/EXPERIMENT_LOG.md`, `docs/PROJECT_HISTORY.md`, the decision register and the phase report are updated; no unresolved failure is hidden.
+2. **Never commit incomplete work:** no failing tests, half-implemented features, unverified or still-running experiments, or results that were not produced by committed code.
+3. **How to commit:** inspect the whole diff first; stage only intended files by explicit paths (never blanket `git add -A` or `git add .`); inspect the staged file list; exclude raw data, archives, `.venv`, caches, checkpoints, large artifacts, secrets and personal paths; one commit per completed phase or coherent task with a meaningful message that names the phase; push normally with `git push origin HEAD:main`; then verify that `origin/main` points to the new commit and report the hash.
+4. **Never force-push or rewrite history.** No `--force`, no amending or rebasing commits that were already pushed, no `reset --hard` of pushed work, no history filtering, no editing of authors or dates.
+5. **No fabricated authorship.** Commits use the Git identity configured in the environment; never set `--author` or `user.*` to Abed's or Faouzi's identity, never invent commits, dates or contribution-log entries. Commits made with Claude's help end with the `Co-Authored-By: Claude …` trailer (and the session link when the environment provides one) and state that the work is AI-generated. `docs/CONTRIBUTION_LOG.md` records AI-generated work as such; student contributions are recorded only when the students actually did and reviewed them.
+6. **What this policy does NOT authorize:** starting a new phase that the user has not approved; installing or upgrading packages; training models before the user approves the environment report; touching datasets other than the approved ones; committing data or large artifacts; changing repository settings. Starting a phase and installing packages still need the user's approval; committing and pushing a finished, verified phase does not.
+7. The first commit `0ddfd5b` is the consolidated initial snapshot of Phases 0 to 3.1 (see `docs/PROJECT_HISTORY.md`). Every later completed phase gets its own commit on `main`.
+
+If a session runs under WSL and cannot see the Windows data folder directly, use the `/mnt/c/...` equivalent of the path in `RECSYS_ML1M_PATH`; report access failures and never guess paths.
 
 ## Project 20 minimum requirements from the booklet
 
@@ -148,12 +190,11 @@ Do not add optional features if they risk the checkpoints, correctness, or manda
 ## Git and teamwork
 
 - Repository: `ZHX4/Two-stage-Industrial`.
-- Check current branch, status, remotes and remote content before changing anything; repository was empty on initial inspection, but this can change.
-- Do not push to GitHub, change visibility, configure secrets, or rewrite history without explicit user approval.
-- Keep `main` stable. A `develop` integration branch and feature branches are recommended, but agree the exact workflow with the team first.
-- Both students must use their own Git identity and contribute genuine, reviewable work. Never fabricate commits, dates, identities, or contribution history.
-- Use meaningful commit messages. Do not place secrets, tokens, private data, or raw datasets in Git.
-- Claude-generated work must be reviewed and understood by the human contributors. Do not claim an unreviewed generated change as an independently implemented contribution.
+- Session start and the commit/push rules are in "Session initialization" and "Git policy" above; they are the permanent rules. Do not change repository visibility, configure secrets or settings, or rewrite history.
+- Current workflow: phase commits go to `main` (initial snapshot `0ddfd5b`, then one commit per completed phase). A `develop`/feature-branch workflow (`docs/07_TEAM_AND_GIT_WORKFLOW.md`) is optional and needs the team's agreement first.
+- Both students contribute genuine, reviewable work under their own Git identities. Never fabricate commits, dates, identities or contribution history.
+- Do not place secrets, tokens, private data or raw datasets in Git.
+- Claude-generated work must be reviewed and understood by the human contributors before they present it as their own. Do not claim an unreviewed generated change as an independently implemented contribution.
 
 ## Academic integrity and AI disclosure
 
@@ -184,12 +225,12 @@ Use the phases in `docs/08_IMPLEMENTATION_ROADMAP.md`. Before each phase:
 1. State the goal and acceptance criteria.
 2. List files to create/change and commands to run.
 3. Identify risks and expected resource use.
-4. Wait for approval when the phase requires approval.
+4. Wait for the user's approval before STARTING a phase (committing and pushing a completed, verified phase does not need it; see Git policy).
 
 After each approved phase:
 1. Run relevant tests.
 2. Report exact commands and outcomes.
-3. Update `docs/PROGRESS.md`, `docs/DECISIONS_AND_OPEN_QUESTIONS.md`, and experiment logs as appropriate.
-4. Summarize changed files, unresolved issues and next phase.
+3. Update `docs/PROGRESS.md` (Current state block), `docs/03_DECISIONS_AND_OPEN_QUESTIONS.md`, `docs/EXPERIMENT_LOG.md`, `docs/PROJECT_HISTORY.md` and the phase report as appropriate.
+4. Commit and push the verified phase (Git policy), then summarize commit hash, changed files, unresolved issues and the next phase, and wait for approval to start it.
 
 Do not skip phases or silently expand scope. If a requirement is ambiguous, record it and ask rather than guessing.

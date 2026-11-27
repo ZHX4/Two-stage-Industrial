@@ -1,5 +1,7 @@
 # Claude Code First Task — Phase 0 (READ-ONLY)
 
+> **COMPLETED 2026-11-27 — historical.** Phase 0 is done (results in `docs/PROGRESS.md`, `docs/DATASET_INVENTORY.md`, `docs/PROJECT_HISTORY.md`). Its restrictions, including "do not commit, push, create branches", applied to Phase 0 only and no longer apply; current rules are in `CLAUDE.md`. The text below is kept unchanged for the record. Of the files it proposed, `docs/ENVIRONMENT_AUDIT.md` and `docs/PHASE0_RECOMMENDATIONS.md` were never created: the audit was reported in the session and its results were recorded in `docs/DATASET_INVENTORY.md`, `docs/PROJECT_SPEC.md`, `docs/IMPLEMENTATION_PLAN.md` and `docs/PROGRESS.md`; `docs/ENVIRONMENT_AUDIT.md` will be created by the local environment verification (`docs/PHASE4_LOCAL_HANDOFF.md`).
+
 Read `CLAUDE.md` and every document listed in `START_HERE.md`. Then perform only this audit. Use Plan mode. Do not implement anything yet.
 
 ## A. Repository audit

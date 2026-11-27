@@ -1,5 +1,7 @@
 # 08 — Implementation Roadmap and Phase Gates
 
+> **Status 2026-11-27:** Phases 0 to 3.1 are complete and on `main` (initial snapshot `0ddfd5b`); Phase 4 is not started. See `docs/PROGRESS.md` (authoritative) and `docs/IMPLEMENTATION_PLAN.md`. The Phase 0 limits listed below applied to Phase 0 only; current Git rules are in `CLAUDE.md`.
+
 This plan follows the booklet calendar. The dates are targets, not proof that any task is complete. Current schedule must be rechecked against instructor clarifications.
 
 ## Phase 0 — Audit (first; read-only)

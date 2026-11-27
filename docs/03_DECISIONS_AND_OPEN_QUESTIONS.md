@@ -112,3 +112,12 @@ Do not freeze these based on convenience alone. Document the reasoning and impac
 | D33 | The instructor's booklet PDF is not committed (public repository, redistribution rights unconfirmed); it is git-ignored and summarised in `docs/01`, `docs/02` | PROPOSED (assistant decision, please confirm) |
 | Q12 | May the booklet PDF be shared publicly in the repository? Ask the instructor. | INSTRUCTOR-CONFIRMATION-REQUIRED |
 | Q13 | Retrieval-window vs ranker-labelling-window cut per user for Q08 (Phase 6) | TEAM DECISION (before Phase 6) |
+
+
+## I. Permanent operating rules (2026-11-27)
+
+| ID | Decision | Status |
+|---|---|---|
+| D34 | Permanent session rules in `CLAUDE.md`: session initialization, GitHub as shared source of truth between cloud and local sessions, progress tracking (`docs/PROGRESS.md` authoritative), environment/GPU provenance, session handoff | APPROVED (instruction from Abed) |
+| D35 | Git policy: every fully completed and verified phase is committed and pushed to `main` automatically without further approval; never commit incomplete work; never force-push or rewrite history; never fabricate student authorship. Starting a new phase, installing packages and training before approval of the environment report still need approval. Supersedes the earlier "no commit/push without approval" rule (D31 remains valid for the initial snapshot) | APPROVED (instruction from Abed) |
+| D36 | Assistant interpretation of D35 (please confirm): a documentation-only handoff/status update describing blocked or unfinished work may be committed and pushed, while the unfinished work itself is never committed | PROPOSED |

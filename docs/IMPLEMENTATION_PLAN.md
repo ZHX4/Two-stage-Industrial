@@ -17,7 +17,7 @@ Supersedes the ordering in `docs/08_IMPLEMENTATION_ROADMAP.md` only where stated
 9. Claiming "six datasets" as extension: only counts once implemented, evaluated and documented; and the instructor has not confirmed it (Q03).
 10. Environment: torch, faiss and lightgbm are not installed, and this VM has no GPU. Installing them needs approval and, for realistic Two-Tower training, the team's GPU or Colab.
 11. Technical risks: Item-CF similarity on 3,706 items is cheap, but the item-item matrix grows quickly on 10M+; FAISS exact `Flat` may beat approximate indices at ML-1M scale (3.7k vectors); the lightgbm group sizes must equal candidate counts; cold items (13–43 relevant test pairs) cap achievable recall.
-12. Git: no commit history exists yet, so "preserve history" is trivially satisfied; the first commits must come from the students under their own identities.
+12. Git: no commit history existed when this was written, so "preserve history" was trivially satisfied (historical). **Superseded 2026-11-27:** the consolidated initial snapshot `0ddfd5b` now exists on `main` and is not presented as per-phase history; the permanent Git policy in `CLAUDE.md` applies, with honest AI-authorship attribution.
 
 ## B. Phase plan
 | Phase | Content | Status |
@@ -38,7 +38,7 @@ Supersedes the ordering in `docs/08_IMPLEMENTATION_ROADMAP.md` only where stated
 
 Checkpoint 1 (10 Dec): can already show verified ML-1M facts, architecture, split finding (Q07) and baselines plan.
 
-## C. Next step (needs your go-ahead)
+## C. Next step (historical, written before Phase 3; superseded by section E)
 Phase 3 with Popularity + Item-CF + Biased MF on ML-1M under whichever protocol Q07 settles, using only already-installed packages. Phases 4–6 need package installs.
 
 
@@ -47,3 +47,9 @@ Phase 3 with Popularity + Item-CF + Biased MF on ML-1M under whichever protocol 
 - Q08 (independent windows for retrieval training vs ranker labels; ranker labels 4-5 positive, 1-2 negative, 3 excluded) is binding for Phase 6.
 - Phase 4+ needs approval to install torch, faiss-cpu, lightgbm and a GPU path; Phase 3 used only installed packages.
 - Before scaling to 10M+ (Phase 8): replace the dense Item-CF similarity matrix.
+
+
+## E. Status after the initial snapshot (2026-11-27; authoritative state is `docs/PROGRESS.md`)
+- Phases 0, 1, 2, 3 and 3.1 are complete and on `main` (initial snapshot `0ddfd5b`).
+- Next: Phase 4 (Two-Tower) on Abed's local Windows PC, starting with environment verification only (`docs/PHASE4_LOCAL_HANDOFF.md`). No installs or training before Abed approves the environment report; FAISS (Phase 5) and LightGBM (Phase 6) are not installed during Phase 4.
+- Each later completed and verified phase is committed and pushed to `main` automatically (`CLAUDE.md`, "Git policy"); starting a phase still needs approval.

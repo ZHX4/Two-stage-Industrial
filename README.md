@@ -24,6 +24,9 @@ No Two-Tower, FAISS or LightGBM code exists yet, so there is no two-stage result
 | Item-CF (tuned) | 0.0819 | 0.0869 |
 | Biased MF (nDCG-tuned) | 0.0274 | 0.0305 |
 
+## Git state and working with Claude Code
+`main` starts with the consolidated initial snapshot `0ddfd5b` (Phases 0 to 3.1, developed before the first commit existed; see `docs/PROJECT_HISTORY.md`); every later completed phase gets its own commit. `docs/PROGRESS.md` ("Current state") is the authoritative status. Claude Code sessions, cloud or local, follow the permanent rules in `CLAUDE.md`: read the documents and inspect Git at the start, record environment/GPU provenance, leave a handoff record, and commit and push completed, verified phases to `main` automatically (never incomplete work, never force-push, never fabricated authorship). Starting a new phase, installing packages and training still need Abed's approval.
+
 ## Repository map
 | Path | Content |
 |---|---|

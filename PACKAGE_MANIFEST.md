@@ -39,3 +39,6 @@ It intentionally does not contain raw datasets, model checkpoints, credentials, 
 ## Phase 0 rule
 
 Claude Code must first perform a read-only repository, dataset and environment audit and wait for explicit approval before implementation.
+
+---
+> **Note (2026-11-27):** this manifest describes the original starter pack only. The booklet PDF listed above is not committed to the public repository (`reference/README.md`); Phase 0 is completed; the repository content is now larger (see `README.md` and `docs/PROJECT_HISTORY.md`).

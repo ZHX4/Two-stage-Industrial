@@ -1,5 +1,7 @@
 # Project 20 — Claude Code Starter Pack
 
+> **Status note (2026-11-27): historical onboarding document.** Phases 0 to 3.1 are complete and on `main` (consolidated initial snapshot `0ddfd5b`, see `docs/PROJECT_HISTORY.md`). The current operating rules are in `CLAUDE.md` ("Session initialization", "Git policy") and the current state is in `docs/PROGRESS.md`. Sections 1 to 4 below describe the situation when the pack was created (empty repository, Phase 0 read-only boundary, no pushes) and are **no longer in force**; they are kept unchanged for the record.
+
 **Team:** Abed Zakaria Seif Alislem and Bachtouti Faouzi  
 **Repository:** https://github.com/ZHX4/Two-stage-Industrial  
 **Project:** 20 — Industrial Two-Stage Recommendation Pipeline  
@@ -61,7 +63,7 @@ Use Plan mode for the first task. Paste the contents of `AGENT_FIRST_TASK.md`, o
 12. `docs/10_ACADEMIC_INTEGRITY_AND_AI_USE.md`
 13. `AGENT_FIRST_TASK.md`
 
-The source booklet PDF is included under `reference/`. The user-provided professor announcement is also preserved under `reference/` as supplied; its date conflicts with the booklet and must not be silently corrected.
+In the starter pack the source booklet PDF was included under `reference/`; it is not committed to this public repository (see `reference/README.md`). The user-provided professor announcement is also preserved under `reference/` as supplied; its date conflicts with the booklet and must not be silently corrected.
 
 ## 4. Non-negotiable starting boundary
 
