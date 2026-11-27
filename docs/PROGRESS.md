@@ -2,14 +2,14 @@
 
 ## Current state (authoritative; rewritten at the end of every session)
 
-- **Updated:** 2026-11-27, cloud Claude Code session (4 vCPU, ~15 GiB RAM, no GPU).
-- **Repository:** https://github.com/ZHX4/Two-stage-Industrial, branch `main`. The consolidated initial snapshot of Phases 0 to 3.1 is commit `0ddfd5bb242d20f1f965336e03109443d47c5525`; later commits are listed by `git log` (the first one after it is the documentation commit that established the permanent session/Git rules).
-- **Completed and on `main`:** Phase 0 (audit), Phases 1 and 2 (foundation, ML-1M data pipeline), Phase 3 (classical baselines), Phase 3.1 (tie-safe split, blocked Item-CF, MF early stopping, provenance, statistics). Tests at the snapshot: 77 passed, 1 skipped without the ML-1M archive; 78 passed with it.
-- **Current phase:** Phase 4 (Two-Tower retrieval) is **NOT started**. Waiting for local environment verification on Abed's Windows PC (see `docs/LOCAL_SETUP_WINDOWS.md`, `docs/PHASE4_LOCAL_HANDOFF.md`).
-- **Environments:** cloud VM used for Phases 0 to 3.1; the local Windows PC (RTX 3060 12 GB, 16 GB RAM as reported by the team, **unverified**) is the primary machine from Phase 4 on.
-- **Blockers and open questions:** Q11 (expand grid-edge selections before Phase 4?), Q12 (may the booklet PDF be shared publicly?), Q13 (retrieval/ranker windows for Phase 6), instructor questions Q01 to Q06, other MovieLens archives and Amazon/RetailRocket/Belief not inspected (Q10). PyTorch, FAISS and LightGBM are not installed anywhere.
-- **Uncommitted work:** none.
-- **Next authorized action:** local environment verification ONLY (`docs/PHASE4_LOCAL_HANDOFF.md`, section 1). Not authorized until Abed approves the environment report: installing packages, training, starting Phase 4. FAISS and LightGBM are not to be installed during Phase 4.
+- **Updated:** 2026-11-27, local Claude Code session on the Windows PC (Ryzen 5 5600G, 15.8 GiB RAM, RTX 3060 12 GB).
+- **Repository:** https://github.com/ZHX4/Two-stage-Industrial, branch `main`. The consolidated initial snapshot of Phases 0 to 3.1 is commit `0ddfd5bb242d20f1f965336e03109443d47c5525`; later commits are listed by `git log`. At the start of this session `HEAD` = `origin/main` = `147585f`.
+- **Completed and on `main`:** Phase 0 (audit), Phases 1 and 2 (foundation, ML-1M data pipeline), Phase 3 (classical baselines), Phase 3.1 (tie-safe split, blocked Item-CF, MF early stopping, provenance, statistics), local environment verification (`docs/ENVIRONMENT_AUDIT.md`: 78 tests passed, dataset hash and split profile confirmed, GPU computation checked).
+- **Current phase:** Phase 4 (Two-Tower retrieval) is **NOT started**. A detailed plan is written and awaits approval.
+- **Environments:** cloud VM used for Phases 0 to 3.1; the local Windows PC is verified and is the primary machine from Phase 4 on. PyTorch 2.15.0+cu132 installed (by the team); FAISS and LightGBM not installed.
+- **Blockers and open questions:** approval of the Phase 4 plan; Q11 (grid-edge expansion), Q14 (CRLF checkout breaks source-manifest comparison; fix proposed in the plan), Q12, Q13 (Phase 6), instructor questions Q01 to Q06, other datasets not inspected (Q10). Free system RAM was low at audit time (3.2 GiB).
+- **Uncommitted work:** `docs/PHASE4_PLAN.md` (proposal, kept uncommitted until approved; local to the Windows PC).
+- **Next authorized action:** review of the environment audit and of `docs/PHASE4_PLAN.md` by the user. **Not authorized without that approval:** Phase 4 code, training, package installation. FAISS and LightGBM are not to be installed during Phase 4.
 - **Git policy in force:** `CLAUDE.md`, "Git policy": completed and verified phases are committed and pushed to `main` automatically; incomplete work is never committed; no force-push; no fabricated authorship.
 
 > **How to read the entries below.** They are chronological records written at the time and are kept unchanged. Statements such as "Phase 0 audit pending", "Nothing committed or pushed", "no commits, remote `main` empty" and "booklet copied into `reference/`" were true when written and are **superseded** by this Current state block and by `docs/PROJECT_HISTORY.md`: the first commit (`0ddfd5b`, a consolidated snapshot, not reconstructed per-phase history) was made and pushed after all of those entries were written, and the booklet PDF is not committed (`reference/README.md`).
@@ -87,3 +87,12 @@ For every phase, record date, responsible student, summary, files changed, tests
 - [x] Stale statements corrected or marked as superseded (README, START_HERE, AGENT_FIRST_TASK, PACKAGE_MANIFEST, docs/04, 07, 08, IMPLEMENTATION_PLAN, PROGRESS); historical records preserved.
 - [x] No source code, experiment result or Phase 3.1 provenance changed (`scripts/verify_manifest.py` output unchanged).
 - [ ] Phase 4 not started.
+
+
+## 2026-11-27 — Local environment verification (Windows PC)
+
+- [x] Session initialization per `CLAUDE.md`; local `main` equal to `origin/main` (`147585f`), tree clean.
+- [x] `docs/ENVIRONMENT_AUDIT.md` and `requirements/environment_local_windows_20261127.txt` written (ENV-VERIFY-001).
+- [x] Tests: 78 passed, 0 skipped. ML-1M hash and both split profiles confirmed. GPU computation checked.
+- [x] Finding: CRLF checkout makes `verify_manifest.py` report false differences (Q14). No code changed.
+- [ ] Phase 4 not started; plan awaiting approval. Nothing installed.

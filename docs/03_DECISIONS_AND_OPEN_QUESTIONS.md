@@ -112,6 +112,7 @@ Do not freeze these based on convenience alone. Document the reasoning and impac
 | D33 | The instructor's booklet PDF is not committed (public repository, redistribution rights unconfirmed); it is git-ignored and summarised in `docs/01`, `docs/02` | PROPOSED (assistant decision, please confirm) |
 | Q12 | May the booklet PDF be shared publicly in the repository? Ask the instructor. | INSTRUCTOR-CONFIRMATION-REQUIRED |
 | Q13 | Retrieval-window vs ranker-labelling-window cut per user for Q08 (Phase 6) | TEAM DECISION (before Phase 6) |
+| Q14 | On Windows (`core.autocrlf=true`) the source manifest hashes CRLF files, so `verify_manifest.py` reports unchanged code as changed and Windows manifests differ from Linux ones. Proposed: hash LF-normalised content in `source_manifest` (Phase 4, see `docs/PHASE4_PLAN.md`) | PROPOSED |
 
 
 ## I. Permanent operating rules (2026-11-27)

@@ -36,5 +36,6 @@ One commit per completed phase or coherent task, with a message naming the phase
 |---|---|---|
 | `0ddfd5b` | 2026-11-27 | Consolidated initial snapshot of Phases 0 to 3.1 (see above). |
 | next commit after `0ddfd5b` (`git log`) | 2026-11-27 | Documentation only: permanent session/handoff and Git rules in `CLAUDE.md`, consistent Phase 4 hand-off, stale statements corrected or marked superseded. No source code, results or provenance changed. |
+| commit `docs: verify local Windows environment` (`git log`) | 2026-11-27 | Local environment audit (`docs/ENVIRONMENT_AUDIT.md`, ENV-VERIFY-001): RTX 3060 verified, 78 tests passed on Windows, installed versions recorded. Earlier statements that this hardware was unverified are superseded. No source code or results changed. |
 
 Statements in older documents such as "nothing committed" or "the repository is empty" were true when written; they were annotated, not deleted.

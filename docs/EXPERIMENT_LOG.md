@@ -58,3 +58,11 @@ Only executed runs are recorded. Model-quality experiments: none yet.
 
 ### MEASURE-001 (`python scripts/measure_models.py --source <ml-1m.zip>` -> `outputs/results/phase3_1_measurements.json`)
 - Isolated fresh process per model, tie-safe per-user train split. fit s / recommend all users s / peak above pre-fit MiB: Popularity 0.3 / 1.29 / 58; Item-CF blocked (400,0) 1.4 / 2.57 / 111; Item-CF dense reference (400,0) 1.7 / 2.49 / 514; Biased MF f=8 25 sweeps 10.3 / 1.43 / 99; f=128 7 sweeps 32.2 / 1.50 / 1,563; f=128 11 sweeps 52.5 / 1.57 / 1,563.
+
+## 2026-11-27 — ENV-VERIFY-001: local Windows environment verification (not a model experiment)
+- Host: Windows 11, Ryzen 5 5600G, 15.8 GiB RAM, RTX 3060 12 GB (driver 621.40), Python 3.12.13, PyTorch 2.15.0+cu132 (CUDA 13.2, cuDNN 92600). Git commit `147585f`, branch `main`, tree clean when checks started. Details: `docs/ENVIRONMENT_AUDIT.md`.
+- `python scripts/check_environment.py --json` exit 0; `python -m pytest -q -rs` with `RECSYS_ML1M_PATH`: 78 passed, exit 0; `pip check` exit 0.
+- `python scripts/profile_dataset.py --dataset ml-1m --source <RECSYS_ML1M_PATH> --out <temporary dir>` exit 0; `ml-1m.zip` SHA-256 `a6898adb…c54e20`; protocol sections equal the earlier local profile.
+- GPU check (temporary script, not committed): 2048×2048 matmul seed 0, relative error 8.1e-07 against CPU float64; bf16 backward finite; exit 0.
+- `scripts/verify_manifest.py` on run2: 33 files reported changed; all 36 manifest hashes match committed blobs and LF-normalised files (CRLF checkout, Q14).
+- No model was trained and no package was installed.

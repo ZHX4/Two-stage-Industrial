@@ -37,7 +37,7 @@ Status date: 2026-11-27. Every statement belongs to exactly one of the four clas
 | U3 | `ml_belief_2024*.zip` is related to MovieLens and what it contains | NOT VERIFIED (name only; may be a GroupLens belief-elicitation release, which is an inference) |
 | U4 | Amazon category choice, schema, license | NOT VERIFIED; not chosen yet |
 | U5 | RetailRocket schema and license | NOT VERIFIED |
-| U6 | The team's RTX 3060 12 GB / 16 GB RAM | NOT VERIFIED (this session is a 4-vCPU, 15 GiB, no-GPU VM) |
+| U6 | The team's RTX 3060 12 GB / 16 GB RAM | NOT VERIFIED (this session is a 4-vCPU, 15 GiB, no-GPU VM). **Superseded 2026-11-27:** verified locally, see `docs/ENVIRONMENT_AUDIT.md` |
 | U7 | Peak memory/time feasibility of 20M–32M | NOT MEASURED |
 
 ## 5. Verified facts about ml-1m (archive `cb4d6213-ml-1m.zip`, SHA-256 `a6898adb…c54e20`, zip integrity test passed)
