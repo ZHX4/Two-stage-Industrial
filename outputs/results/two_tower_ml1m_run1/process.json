@@ -1,0 +1,19 @@
+{
+  "command": [
+    ".venv\\Scripts\\python.exe",
+    "scripts\\run_retrieval.py",
+    "--config",
+    "configs/two_tower_ml1m.yaml",
+    "--run-id",
+    "two_tower_ml1m_run1",
+    "--out",
+    "outputs/results/two_tower_ml1m_run1"
+  ],
+  "started_utc": "2026-11-27T23:38:33+00:00",
+  "status": "completed",
+  "pid": 12980,
+  "ended_utc": "2026-11-28T00:09:05+00:00",
+  "wall_seconds": 1832.5,
+  "exit_code": 0,
+  "killed_by_signal": null
+}

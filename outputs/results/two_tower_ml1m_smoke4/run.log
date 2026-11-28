@@ -1,0 +1,4 @@
+2026-11-28 00:38:01,608 INFO ml-1m validated: {'ratings': 1000209, 'users': 6040, 'rated_items': 3706, 'catalogue_items': 3883}
+2026-11-28 00:38:18,916 INFO two_tower {'epoch': 1, 'train_loss': 7.13461, 'train_seconds': 1.79456, 'valid_recall@100': 0.41371, 'valid_recall@200': 0.57282, 'valid_recall@500': 0.7902, 'eval_seconds': 1.70973}
+2026-11-28 00:38:22,058 INFO two_tower {'epoch': 2, 'train_loss': 6.33914, 'train_seconds': 1.4512, 'valid_recall@100': 0.47809, 'valid_recall@200': 0.63627, 'valid_recall@500': 0.8316, 'eval_seconds': 1.68956}
+2026-11-28 00:38:25,685 INFO status: completed (exit 0)

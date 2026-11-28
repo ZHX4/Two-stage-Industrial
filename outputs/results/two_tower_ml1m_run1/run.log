@@ -1,0 +1,619 @@
+2026-11-28 00:38:37,057 INFO ml-1m validated: {'ratings': 1000209, 'users': 6040, 'rated_items': 3706, 'catalogue_items': 3883}
+2026-11-28 00:38:37,159 INFO === validation per_user_chronological_warm_start ===
+2026-11-28 00:38:46,436 INFO valid item_cf {'k_neighbors': 20, 'shrink': 0} score=0.41682
+2026-11-28 00:38:51,072 INFO valid item_cf {'k_neighbors': 20, 'shrink': 10} score=0.41636
+2026-11-28 00:38:56,012 INFO valid item_cf {'k_neighbors': 20, 'shrink': 50} score=0.41285
+2026-11-28 00:39:01,137 INFO valid item_cf {'k_neighbors': 20, 'shrink': 100} score=0.40834
+2026-11-28 00:39:06,424 INFO valid item_cf {'k_neighbors': 20, 'shrink': 200} score=0.40146
+2026-11-28 00:39:11,263 INFO valid item_cf {'k_neighbors': 50, 'shrink': 0} score=0.42472
+2026-11-28 00:39:16,509 INFO valid item_cf {'k_neighbors': 50, 'shrink': 10} score=0.42462
+2026-11-28 00:39:22,094 INFO valid item_cf {'k_neighbors': 50, 'shrink': 50} score=0.42353
+2026-11-28 00:39:27,607 INFO valid item_cf {'k_neighbors': 50, 'shrink': 100} score=0.42079
+2026-11-28 00:39:33,246 INFO valid item_cf {'k_neighbors': 50, 'shrink': 200} score=0.41189
+2026-11-28 00:39:38,616 INFO valid item_cf {'k_neighbors': 100, 'shrink': 0} score=0.42486
+2026-11-28 00:39:44,543 INFO valid item_cf {'k_neighbors': 100, 'shrink': 10} score=0.42616
+2026-11-28 00:39:50,812 INFO valid item_cf {'k_neighbors': 100, 'shrink': 50} score=0.42268
+2026-11-28 00:39:58,082 INFO valid item_cf {'k_neighbors': 100, 'shrink': 100} score=0.41562
+2026-11-28 00:40:04,307 INFO valid item_cf {'k_neighbors': 100, 'shrink': 200} score=0.40604
+2026-11-28 00:40:10,422 INFO valid item_cf {'k_neighbors': 200, 'shrink': 0} score=0.41794
+2026-11-28 00:40:16,594 INFO valid item_cf {'k_neighbors': 200, 'shrink': 10} score=0.41748
+2026-11-28 00:40:23,371 INFO valid item_cf {'k_neighbors': 200, 'shrink': 50} score=0.41201
+2026-11-28 00:40:30,077 INFO valid item_cf {'k_neighbors': 200, 'shrink': 100} score=0.40340
+2026-11-28 00:40:36,686 INFO valid item_cf {'k_neighbors': 200, 'shrink': 200} score=0.39181
+2026-11-28 00:40:43,763 INFO valid item_cf {'k_neighbors': 400, 'shrink': 0} score=0.40350
+2026-11-28 00:40:50,839 INFO valid item_cf {'k_neighbors': 400, 'shrink': 10} score=0.40075
+2026-11-28 00:40:58,467 INFO valid item_cf {'k_neighbors': 400, 'shrink': 50} score=0.39183
+2026-11-28 00:41:05,822 INFO valid item_cf {'k_neighbors': 400, 'shrink': 100} score=0.38338
+2026-11-28 00:41:13,221 INFO valid item_cf {'k_neighbors': 400, 'shrink': 200} score=0.37152
+2026-11-28 00:41:19,400 INFO two_tower {'epoch': 1, 'train_loss': 7.37982, 'train_seconds': 1.77494, 'valid_recall@100': 0.35673, 'valid_recall@200': 0.5147, 'valid_recall@500': 0.74367, 'eval_seconds': 1.87086}
+2026-11-28 00:41:22,675 INFO two_tower {'epoch': 2, 'train_loss': 6.63961, 'train_seconds': 1.47135, 'valid_recall@100': 0.43945, 'valid_recall@200': 0.60094, 'valid_recall@500': 0.81308, 'eval_seconds': 1.80244}
+2026-11-28 00:41:26,277 INFO two_tower {'epoch': 3, 'train_loss': 6.30403, 'train_seconds': 1.62417, 'valid_recall@100': 0.46869, 'valid_recall@200': 0.63312, 'valid_recall@500': 0.83408, 'eval_seconds': 1.97584}
+2026-11-28 00:41:29,697 INFO two_tower {'epoch': 4, 'train_loss': 6.11322, 'train_seconds': 1.52846, 'valid_recall@100': 0.48683, 'valid_recall@200': 0.64444, 'valid_recall@500': 0.83601, 'eval_seconds': 1.89048}
+2026-11-28 00:41:33,025 INFO two_tower {'epoch': 5, 'train_loss': 5.97666, 'train_seconds': 1.43489, 'valid_recall@100': 0.49625, 'valid_recall@200': 0.6511, 'valid_recall@500': 0.8353, 'eval_seconds': 1.8914}
+2026-11-28 00:41:36,458 INFO two_tower {'epoch': 6, 'train_loss': 5.87239, 'train_seconds': 1.58493, 'valid_recall@100': 0.50146, 'valid_recall@200': 0.65215, 'valid_recall@500': 0.83734, 'eval_seconds': 1.84678}
+2026-11-28 00:41:39,988 INFO two_tower {'epoch': 7, 'train_loss': 5.78754, 'train_seconds': 1.67179, 'valid_recall@100': 0.50583, 'valid_recall@200': 0.65624, 'valid_recall@500': 0.83483, 'eval_seconds': 1.85562}
+2026-11-28 00:41:43,375 INFO two_tower {'epoch': 8, 'train_loss': 5.71387, 'train_seconds': 1.57527, 'valid_recall@100': 0.50742, 'valid_recall@200': 0.65455, 'valid_recall@500': 0.83584, 'eval_seconds': 1.81069}
+2026-11-28 00:41:47,156 INFO two_tower {'epoch': 9, 'train_loss': 5.65097, 'train_seconds': 1.70522, 'valid_recall@100': 0.51081, 'valid_recall@200': 0.65785, 'valid_recall@500': 0.83744, 'eval_seconds': 2.07357}
+2026-11-28 00:41:50,887 INFO two_tower {'epoch': 10, 'train_loss': 5.59591, 'train_seconds': 1.72098, 'valid_recall@100': 0.5118, 'valid_recall@200': 0.6592, 'valid_recall@500': 0.83468, 'eval_seconds': 2.00888}
+2026-11-28 00:41:54,524 INFO two_tower {'epoch': 11, 'train_loss': 5.54735, 'train_seconds': 1.51451, 'valid_recall@100': 0.51351, 'valid_recall@200': 0.65782, 'valid_recall@500': 0.82978, 'eval_seconds': 2.12087}
+2026-11-28 00:41:58,258 INFO two_tower {'epoch': 12, 'train_loss': 5.49993, 'train_seconds': 1.8274, 'valid_recall@100': 0.511, 'valid_recall@200': 0.65334, 'valid_recall@500': 0.82911, 'eval_seconds': 1.90593}
+2026-11-28 00:42:01,635 INFO two_tower {'epoch': 13, 'train_loss': 5.4617, 'train_seconds': 1.57362, 'valid_recall@100': 0.5158, 'valid_recall@200': 0.65921, 'valid_recall@500': 0.83158, 'eval_seconds': 1.80256}
+2026-11-28 00:42:04,851 INFO two_tower {'epoch': 14, 'train_loss': 5.42449, 'train_seconds': 1.47209, 'valid_recall@100': 0.51408, 'valid_recall@200': 0.65691, 'valid_recall@500': 0.8289, 'eval_seconds': 1.74277}
+2026-11-28 00:42:08,115 INFO two_tower {'epoch': 15, 'train_loss': 5.38841, 'train_seconds': 1.51012, 'valid_recall@100': 0.51646, 'valid_recall@200': 0.65851, 'valid_recall@500': 0.83129, 'eval_seconds': 1.75216}
+2026-11-28 00:42:11,383 INFO two_tower {'epoch': 16, 'train_loss': 5.35933, 'train_seconds': 1.56068, 'valid_recall@100': 0.51936, 'valid_recall@200': 0.661, 'valid_recall@500': 0.82933, 'eval_seconds': 1.70527}
+2026-11-28 00:42:14,844 INFO two_tower {'epoch': 17, 'train_loss': 5.32819, 'train_seconds': 1.49255, 'valid_recall@100': 0.51502, 'valid_recall@200': 0.65785, 'valid_recall@500': 0.82714, 'eval_seconds': 1.96859}
+2026-11-28 00:42:18,161 INFO two_tower {'epoch': 18, 'train_loss': 5.30302, 'train_seconds': 1.51781, 'valid_recall@100': 0.51438, 'valid_recall@200': 0.65714, 'valid_recall@500': 0.82774, 'eval_seconds': 1.79823}
+2026-11-28 00:42:21,397 INFO two_tower {'epoch': 19, 'train_loss': 5.2776, 'train_seconds': 1.42731, 'valid_recall@100': 0.51466, 'valid_recall@200': 0.65635, 'valid_recall@500': 0.82584, 'eval_seconds': 1.80942}
+2026-11-28 00:42:24,774 INFO two_tower {'epoch': 20, 'train_loss': 5.25515, 'train_seconds': 1.57591, 'valid_recall@100': 0.51668, 'valid_recall@200': 0.65477, 'valid_recall@500': 0.82736, 'eval_seconds': 1.80058}
+2026-11-28 00:42:27,992 INFO two_tower {'epoch': 21, 'train_loss': 5.23308, 'train_seconds': 1.4247, 'valid_recall@100': 0.51522, 'valid_recall@200': 0.65601, 'valid_recall@500': 0.82397, 'eval_seconds': 1.79211}
+2026-11-28 00:42:31,559 INFO valid two_tower {'dim': 64, 'temperature': 0.05, 'lr': 0.001} score=0.51936 best_epoch=16
+2026-11-28 00:42:35,832 INFO two_tower {'epoch': 1, 'train_loss': 7.04181, 'train_seconds': 1.66849, 'valid_recall@100': 0.42868, 'valid_recall@200': 0.58845, 'valid_recall@500': 0.8011, 'eval_seconds': 1.7776}
+2026-11-28 00:42:38,936 INFO two_tower {'epoch': 2, 'train_loss': 6.25899, 'train_seconds': 1.33164, 'valid_recall@100': 0.48468, 'valid_recall@200': 0.64695, 'valid_recall@500': 0.83779, 'eval_seconds': 1.77204}
+2026-11-28 00:42:42,143 INFO two_tower {'epoch': 3, 'train_loss': 5.97755, 'train_seconds': 1.41161, 'valid_recall@100': 0.50274, 'valid_recall@200': 0.65766, 'valid_recall@500': 0.83893, 'eval_seconds': 1.79413}
+2026-11-28 00:42:45,343 INFO two_tower {'epoch': 4, 'train_loss': 5.80332, 'train_seconds': 1.41005, 'valid_recall@100': 0.51212, 'valid_recall@200': 0.6619, 'valid_recall@500': 0.83911, 'eval_seconds': 1.78812}
+2026-11-28 00:42:48,570 INFO two_tower {'epoch': 5, 'train_loss': 5.67559, 'train_seconds': 1.44949, 'valid_recall@100': 0.51911, 'valid_recall@200': 0.66262, 'valid_recall@500': 0.84144, 'eval_seconds': 1.77559}
+2026-11-28 00:42:51,810 INFO two_tower {'epoch': 6, 'train_loss': 5.57639, 'train_seconds': 1.45987, 'valid_recall@100': 0.52397, 'valid_recall@200': 0.66679, 'valid_recall@500': 0.84343, 'eval_seconds': 1.77969}
+2026-11-28 00:42:55,017 INFO two_tower {'epoch': 7, 'train_loss': 5.49366, 'train_seconds': 1.42021, 'valid_recall@100': 0.52575, 'valid_recall@200': 0.66716, 'valid_recall@500': 0.83872, 'eval_seconds': 1.78319}
+2026-11-28 00:42:58,234 INFO two_tower {'epoch': 8, 'train_loss': 5.42407, 'train_seconds': 1.43834, 'valid_recall@100': 0.52672, 'valid_recall@200': 0.66749, 'valid_recall@500': 0.83835, 'eval_seconds': 1.77765}
+2026-11-28 00:43:01,777 INFO two_tower {'epoch': 9, 'train_loss': 5.36503, 'train_seconds': 1.63101, 'valid_recall@100': 0.52797, 'valid_recall@200': 0.66988, 'valid_recall@500': 0.83612, 'eval_seconds': 1.9093}
+2026-11-28 00:43:05,140 INFO two_tower {'epoch': 10, 'train_loss': 5.31172, 'train_seconds': 1.58612, 'valid_recall@100': 0.5265, 'valid_recall@200': 0.66683, 'valid_recall@500': 0.83316, 'eval_seconds': 1.77621}
+2026-11-28 00:43:08,162 INFO two_tower {'epoch': 11, 'train_loss': 5.26689, 'train_seconds': 1.25406, 'valid_recall@100': 0.52944, 'valid_recall@200': 0.66737, 'valid_recall@500': 0.83244, 'eval_seconds': 1.7665}
+2026-11-28 00:43:11,467 INFO two_tower {'epoch': 12, 'train_loss': 5.22591, 'train_seconds': 1.51591, 'valid_recall@100': 0.52539, 'valid_recall@200': 0.6648, 'valid_recall@500': 0.82982, 'eval_seconds': 1.78884}
+2026-11-28 00:43:14,703 INFO two_tower {'epoch': 13, 'train_loss': 5.19017, 'train_seconds': 1.46493, 'valid_recall@100': 0.52928, 'valid_recall@200': 0.66619, 'valid_recall@500': 0.82993, 'eval_seconds': 1.76931}
+2026-11-28 00:43:17,934 INFO two_tower {'epoch': 14, 'train_loss': 5.15658, 'train_seconds': 1.44689, 'valid_recall@100': 0.52842, 'valid_recall@200': 0.66516, 'valid_recall@500': 0.83062, 'eval_seconds': 1.78438}
+2026-11-28 00:43:21,188 INFO two_tower {'epoch': 15, 'train_loss': 5.12671, 'train_seconds': 1.46176, 'valid_recall@100': 0.53024, 'valid_recall@200': 0.66465, 'valid_recall@500': 0.82706, 'eval_seconds': 1.79045}
+2026-11-28 00:43:24,559 INFO two_tower {'epoch': 16, 'train_loss': 5.09971, 'train_seconds': 1.57635, 'valid_recall@100': 0.52804, 'valid_recall@200': 0.66422, 'valid_recall@500': 0.82574, 'eval_seconds': 1.79472}
+2026-11-28 00:43:27,761 INFO two_tower {'epoch': 17, 'train_loss': 5.07394, 'train_seconds': 1.43112, 'valid_recall@100': 0.52557, 'valid_recall@200': 0.66071, 'valid_recall@500': 0.82705, 'eval_seconds': 1.76929}
+2026-11-28 00:43:30,946 INFO two_tower {'epoch': 18, 'train_loss': 5.05126, 'train_seconds': 1.34446, 'valid_recall@100': 0.52265, 'valid_recall@200': 0.66056, 'valid_recall@500': 0.82357, 'eval_seconds': 1.83976}
+2026-11-28 00:43:33,980 INFO two_tower {'epoch': 19, 'train_loss': 5.03006, 'train_seconds': 1.329, 'valid_recall@100': 0.52391, 'valid_recall@200': 0.66154, 'valid_recall@500': 0.82553, 'eval_seconds': 1.70562}
+2026-11-28 00:43:37,002 INFO two_tower {'epoch': 20, 'train_loss': 5.01129, 'train_seconds': 1.31574, 'valid_recall@100': 0.52507, 'valid_recall@200': 0.66196, 'valid_recall@500': 0.82484, 'eval_seconds': 1.70574}
+2026-11-28 00:43:40,316 INFO valid two_tower {'dim': 64, 'temperature': 0.05, 'lr': 0.003} score=0.53024 best_epoch=15
+2026-11-28 00:43:44,359 INFO two_tower {'epoch': 1, 'train_loss': 7.32726, 'train_seconds': 1.4322, 'valid_recall@100': 0.36384, 'valid_recall@200': 0.52012, 'valid_recall@500': 0.7492, 'eval_seconds': 1.83857}
+2026-11-28 00:43:47,728 INFO two_tower {'epoch': 2, 'train_loss': 6.61883, 'train_seconds': 1.5387, 'valid_recall@100': 0.44262, 'valid_recall@200': 0.6013, 'valid_recall@500': 0.81415, 'eval_seconds': 1.82926}
+2026-11-28 00:43:51,170 INFO two_tower {'epoch': 3, 'train_loss': 6.29549, 'train_seconds': 1.64486, 'valid_recall@100': 0.47109, 'valid_recall@200': 0.63181, 'valid_recall@500': 0.83409, 'eval_seconds': 1.79579}
+2026-11-28 00:43:54,402 INFO two_tower {'epoch': 4, 'train_loss': 6.11834, 'train_seconds': 1.39585, 'valid_recall@100': 0.48727, 'valid_recall@200': 0.64578, 'valid_recall@500': 0.83746, 'eval_seconds': 1.83454}
+2026-11-28 00:43:57,724 INFO two_tower {'epoch': 5, 'train_loss': 6.00015, 'train_seconds': 1.5231, 'valid_recall@100': 0.49683, 'valid_recall@200': 0.6515, 'valid_recall@500': 0.83789, 'eval_seconds': 1.79588}
+2026-11-28 00:44:00,921 INFO two_tower {'epoch': 6, 'train_loss': 5.91305, 'train_seconds': 1.38419, 'valid_recall@100': 0.50542, 'valid_recall@200': 0.65471, 'valid_recall@500': 0.84014, 'eval_seconds': 1.81089}
+2026-11-28 00:44:04,402 INFO two_tower {'epoch': 7, 'train_loss': 5.84418, 'train_seconds': 1.64856, 'valid_recall@100': 0.5102, 'valid_recall@200': 0.65753, 'valid_recall@500': 0.83881, 'eval_seconds': 1.83112}
+2026-11-28 00:44:08,100 INFO two_tower {'epoch': 8, 'train_loss': 5.78646, 'train_seconds': 1.64714, 'valid_recall@100': 0.51594, 'valid_recall@200': 0.66283, 'valid_recall@500': 0.84186, 'eval_seconds': 2.04882}
+2026-11-28 00:44:11,363 INFO two_tower {'epoch': 9, 'train_loss': 5.73778, 'train_seconds': 1.47511, 'valid_recall@100': 0.51824, 'valid_recall@200': 0.66319, 'valid_recall@500': 0.84287, 'eval_seconds': 1.78716}
+2026-11-28 00:44:14,611 INFO two_tower {'epoch': 10, 'train_loss': 5.6969, 'train_seconds': 1.45861, 'valid_recall@100': 0.52142, 'valid_recall@200': 0.66854, 'valid_recall@500': 0.84386, 'eval_seconds': 1.78814}
+2026-11-28 00:44:17,920 INFO two_tower {'epoch': 11, 'train_loss': 5.66003, 'train_seconds': 1.49026, 'valid_recall@100': 0.5217, 'valid_recall@200': 0.66752, 'valid_recall@500': 0.8412, 'eval_seconds': 1.81682}
+2026-11-28 00:44:21,480 INFO two_tower {'epoch': 12, 'train_loss': 5.62422, 'train_seconds': 1.50645, 'valid_recall@100': 0.52225, 'valid_recall@200': 0.66899, 'valid_recall@500': 0.84078, 'eval_seconds': 2.05082}
+2026-11-28 00:44:25,218 INFO two_tower {'epoch': 13, 'train_loss': 5.5964, 'train_seconds': 1.8342, 'valid_recall@100': 0.52518, 'valid_recall@200': 0.66861, 'valid_recall@500': 0.84009, 'eval_seconds': 1.90149}
+2026-11-28 00:44:28,410 INFO two_tower {'epoch': 14, 'train_loss': 5.56927, 'train_seconds': 1.39135, 'valid_recall@100': 0.52284, 'valid_recall@200': 0.66871, 'valid_recall@500': 0.8411, 'eval_seconds': 1.7995}
+2026-11-28 00:44:31,983 INFO two_tower {'epoch': 15, 'train_loss': 5.54357, 'train_seconds': 1.54175, 'valid_recall@100': 0.52284, 'valid_recall@200': 0.66816, 'valid_recall@500': 0.83866, 'eval_seconds': 2.03085}
+2026-11-28 00:44:35,044 INFO two_tower {'epoch': 16, 'train_loss': 5.52209, 'train_seconds': 1.36694, 'valid_recall@100': 0.52609, 'valid_recall@200': 0.67038, 'valid_recall@500': 0.84091, 'eval_seconds': 1.69316}
+2026-11-28 00:44:38,123 INFO two_tower {'epoch': 17, 'train_loss': 5.49928, 'train_seconds': 1.37913, 'valid_recall@100': 0.5276, 'valid_recall@200': 0.67076, 'valid_recall@500': 0.84011, 'eval_seconds': 1.69825}
+2026-11-28 00:44:41,343 INFO two_tower {'epoch': 18, 'train_loss': 5.48053, 'train_seconds': 1.49523, 'valid_recall@100': 0.52702, 'valid_recall@200': 0.67228, 'valid_recall@500': 0.83985, 'eval_seconds': 1.7232}
+2026-11-28 00:44:44,690 INFO two_tower {'epoch': 19, 'train_loss': 5.46061, 'train_seconds': 1.56679, 'valid_recall@100': 0.52742, 'valid_recall@200': 0.6738, 'valid_recall@500': 0.84037, 'eval_seconds': 1.78022}
+2026-11-28 00:44:47,716 INFO two_tower {'epoch': 20, 'train_loss': 5.44462, 'train_seconds': 1.24219, 'valid_recall@100': 0.52803, 'valid_recall@200': 0.67304, 'valid_recall@500': 0.8393, 'eval_seconds': 1.7821}
+2026-11-28 00:44:51,083 INFO two_tower {'epoch': 21, 'train_loss': 5.42697, 'train_seconds': 1.58957, 'valid_recall@100': 0.52853, 'valid_recall@200': 0.67451, 'valid_recall@500': 0.83814, 'eval_seconds': 1.7764}
+2026-11-28 00:44:54,387 INFO two_tower {'epoch': 22, 'train_loss': 5.41433, 'train_seconds': 1.4714, 'valid_recall@100': 0.5302, 'valid_recall@200': 0.6738, 'valid_recall@500': 0.83786, 'eval_seconds': 1.83154}
+2026-11-28 00:44:57,574 INFO two_tower {'epoch': 23, 'train_loss': 5.39992, 'train_seconds': 1.34553, 'valid_recall@100': 0.52845, 'valid_recall@200': 0.66846, 'valid_recall@500': 0.83375, 'eval_seconds': 1.84093}
+2026-11-28 00:45:00,543 INFO two_tower {'epoch': 24, 'train_loss': 5.38632, 'train_seconds': 1.26701, 'valid_recall@100': 0.52898, 'valid_recall@200': 0.6726, 'valid_recall@500': 0.83857, 'eval_seconds': 1.7007}
+2026-11-28 00:45:03,533 INFO two_tower {'epoch': 25, 'train_loss': 5.37248, 'train_seconds': 1.3029, 'valid_recall@100': 0.53159, 'valid_recall@200': 0.67271, 'valid_recall@500': 0.83526, 'eval_seconds': 1.68728}
+2026-11-28 00:45:06,529 INFO two_tower {'epoch': 26, 'train_loss': 5.36083, 'train_seconds': 1.30946, 'valid_recall@100': 0.53038, 'valid_recall@200': 0.673, 'valid_recall@500': 0.83666, 'eval_seconds': 1.68567}
+2026-11-28 00:45:09,512 INFO two_tower {'epoch': 27, 'train_loss': 5.3486, 'train_seconds': 1.27962, 'valid_recall@100': 0.52978, 'valid_recall@200': 0.67253, 'valid_recall@500': 0.83669, 'eval_seconds': 1.70254}
+2026-11-28 00:45:12,482 INFO two_tower {'epoch': 28, 'train_loss': 5.3383, 'train_seconds': 1.2689, 'valid_recall@100': 0.52907, 'valid_recall@200': 0.67143, 'valid_recall@500': 0.83536, 'eval_seconds': 1.70011}
+2026-11-28 00:45:15,531 INFO two_tower {'epoch': 29, 'train_loss': 5.32737, 'train_seconds': 1.3629, 'valid_recall@100': 0.52908, 'valid_recall@200': 0.67041, 'valid_recall@500': 0.83375, 'eval_seconds': 1.68607}
+2026-11-28 00:45:19,021 INFO two_tower {'epoch': 30, 'train_loss': 5.31658, 'train_seconds': 1.50895, 'valid_recall@100': 0.52824, 'valid_recall@200': 0.67171, 'valid_recall@500': 0.83346, 'eval_seconds': 1.97982}
+2026-11-28 00:45:22,509 INFO valid two_tower {'dim': 64, 'temperature': 0.1, 'lr': 0.001} score=0.53159 best_epoch=25
+2026-11-28 00:45:26,523 INFO two_tower {'epoch': 1, 'train_loss': 7.0013, 'train_seconds': 1.53337, 'valid_recall@100': 0.43134, 'valid_recall@200': 0.59145, 'valid_recall@500': 0.80337, 'eval_seconds': 1.70555}
+2026-11-28 00:45:29,729 INFO two_tower {'epoch': 2, 'train_loss': 6.25509, 'train_seconds': 1.5275, 'valid_recall@100': 0.48343, 'valid_recall@200': 0.64284, 'valid_recall@500': 0.83572, 'eval_seconds': 1.67737}
+2026-11-28 00:45:33,080 INFO two_tower {'epoch': 3, 'train_loss': 5.998, 'train_seconds': 1.52331, 'valid_recall@100': 0.50713, 'valid_recall@200': 0.66206, 'valid_recall@500': 0.8435, 'eval_seconds': 1.8264}
+2026-11-28 00:45:36,304 INFO two_tower {'epoch': 4, 'train_loss': 5.85199, 'train_seconds': 1.49501, 'valid_recall@100': 0.51613, 'valid_recall@200': 0.66335, 'valid_recall@500': 0.84139, 'eval_seconds': 1.72727}
+2026-11-28 00:45:39,534 INFO two_tower {'epoch': 5, 'train_loss': 5.75099, 'train_seconds': 1.47186, 'valid_recall@100': 0.52356, 'valid_recall@200': 0.6691, 'valid_recall@500': 0.84376, 'eval_seconds': 1.75632}
+2026-11-28 00:45:42,818 INFO two_tower {'epoch': 6, 'train_loss': 5.67569, 'train_seconds': 1.4933, 'valid_recall@100': 0.52523, 'valid_recall@200': 0.6718, 'valid_recall@500': 0.84461, 'eval_seconds': 1.78965}
+2026-11-28 00:45:46,234 INFO two_tower {'epoch': 7, 'train_loss': 5.61559, 'train_seconds': 1.61103, 'valid_recall@100': 0.52826, 'valid_recall@200': 0.67274, 'valid_recall@500': 0.84194, 'eval_seconds': 1.80227}
+2026-11-28 00:45:49,483 INFO two_tower {'epoch': 8, 'train_loss': 5.56402, 'train_seconds': 1.45201, 'valid_recall@100': 0.5314, 'valid_recall@200': 0.67421, 'valid_recall@500': 0.84512, 'eval_seconds': 1.79579}
+2026-11-28 00:45:52,559 INFO two_tower {'epoch': 9, 'train_loss': 5.52384, 'train_seconds': 1.32509, 'valid_recall@100': 0.53445, 'valid_recall@200': 0.67581, 'valid_recall@500': 0.84381, 'eval_seconds': 1.75034}
+2026-11-28 00:45:55,710 INFO two_tower {'epoch': 10, 'train_loss': 5.48579, 'train_seconds': 1.28999, 'valid_recall@100': 0.53402, 'valid_recall@200': 0.67709, 'valid_recall@500': 0.84395, 'eval_seconds': 1.86078}
+2026-11-28 00:45:59,019 INFO two_tower {'epoch': 11, 'train_loss': 5.45504, 'train_seconds': 1.44229, 'valid_recall@100': 0.53819, 'valid_recall@200': 0.67828, 'valid_recall@500': 0.84227, 'eval_seconds': 1.86517}
+2026-11-28 00:46:02,419 INFO two_tower {'epoch': 12, 'train_loss': 5.42709, 'train_seconds': 1.54349, 'valid_recall@100': 0.53584, 'valid_recall@200': 0.6774, 'valid_recall@500': 0.84247, 'eval_seconds': 1.85535}
+2026-11-28 00:46:05,766 INFO two_tower {'epoch': 13, 'train_loss': 5.40231, 'train_seconds': 1.49482, 'valid_recall@100': 0.53853, 'valid_recall@200': 0.67675, 'valid_recall@500': 0.84266, 'eval_seconds': 1.85145}
+2026-11-28 00:46:09,569 INFO two_tower {'epoch': 14, 'train_loss': 5.3802, 'train_seconds': 1.62125, 'valid_recall@100': 0.53887, 'valid_recall@200': 0.67701, 'valid_recall@500': 0.84228, 'eval_seconds': 2.17927}
+2026-11-28 00:46:13,072 INFO two_tower {'epoch': 15, 'train_loss': 5.35858, 'train_seconds': 1.66582, 'valid_recall@100': 0.54013, 'valid_recall@200': 0.67607, 'valid_recall@500': 0.83896, 'eval_seconds': 1.83492}
+2026-11-28 00:46:16,277 INFO two_tower {'epoch': 16, 'train_loss': 5.34088, 'train_seconds': 1.33567, 'valid_recall@100': 0.53963, 'valid_recall@200': 0.67769, 'valid_recall@500': 0.84055, 'eval_seconds': 1.86852}
+2026-11-28 00:46:19,668 INFO two_tower {'epoch': 17, 'train_loss': 5.32238, 'train_seconds': 1.53884, 'valid_recall@100': 0.54035, 'valid_recall@200': 0.6785, 'valid_recall@500': 0.83903, 'eval_seconds': 1.85099}
+2026-11-28 00:46:23,252 INFO two_tower {'epoch': 18, 'train_loss': 5.30773, 'train_seconds': 1.55333, 'valid_recall@100': 0.53951, 'valid_recall@200': 0.67695, 'valid_recall@500': 0.83903, 'eval_seconds': 2.03003}
+2026-11-28 00:46:26,450 INFO two_tower {'epoch': 19, 'train_loss': 5.29119, 'train_seconds': 1.39651, 'valid_recall@100': 0.5402, 'valid_recall@200': 0.677, 'valid_recall@500': 0.83829, 'eval_seconds': 1.80123}
+2026-11-28 00:46:29,841 INFO two_tower {'epoch': 20, 'train_loss': 5.27946, 'train_seconds': 1.59375, 'valid_recall@100': 0.54001, 'valid_recall@200': 0.67837, 'valid_recall@500': 0.84023, 'eval_seconds': 1.79627}
+2026-11-28 00:46:33,075 INFO two_tower {'epoch': 21, 'train_loss': 5.26503, 'train_seconds': 1.43668, 'valid_recall@100': 0.54058, 'valid_recall@200': 0.67895, 'valid_recall@500': 0.8398, 'eval_seconds': 1.79564}
+2026-11-28 00:46:36,313 INFO two_tower {'epoch': 22, 'train_loss': 5.25424, 'train_seconds': 1.41595, 'valid_recall@100': 0.54027, 'valid_recall@200': 0.67646, 'valid_recall@500': 0.83897, 'eval_seconds': 1.82177}
+2026-11-28 00:46:39,412 INFO two_tower {'epoch': 23, 'train_loss': 5.24243, 'train_seconds': 1.30952, 'valid_recall@100': 0.54032, 'valid_recall@200': 0.67572, 'valid_recall@500': 0.8354, 'eval_seconds': 1.78886}
+2026-11-28 00:46:42,452 INFO two_tower {'epoch': 24, 'train_loss': 5.23169, 'train_seconds': 1.25453, 'valid_recall@100': 0.54182, 'valid_recall@200': 0.67756, 'valid_recall@500': 0.83865, 'eval_seconds': 1.78437}
+2026-11-28 00:46:45,722 INFO two_tower {'epoch': 25, 'train_loss': 5.21989, 'train_seconds': 1.3099, 'valid_recall@100': 0.53845, 'valid_recall@200': 0.67802, 'valid_recall@500': 0.83448, 'eval_seconds': 1.95974}
+2026-11-28 00:46:48,921 INFO two_tower {'epoch': 26, 'train_loss': 5.21132, 'train_seconds': 1.40004, 'valid_recall@100': 0.5401, 'valid_recall@200': 0.67867, 'valid_recall@500': 0.83813, 'eval_seconds': 1.79851}
+2026-11-28 00:46:51,954 INFO two_tower {'epoch': 27, 'train_loss': 5.20139, 'train_seconds': 1.22917, 'valid_recall@100': 0.53949, 'valid_recall@200': 0.67675, 'valid_recall@500': 0.83602, 'eval_seconds': 1.80365}
+2026-11-28 00:46:55,102 INFO two_tower {'epoch': 28, 'train_loss': 5.19303, 'train_seconds': 1.34476, 'valid_recall@100': 0.53632, 'valid_recall@200': 0.67358, 'valid_recall@500': 0.83217, 'eval_seconds': 1.80156}
+2026-11-28 00:46:58,161 INFO two_tower {'epoch': 29, 'train_loss': 5.18576, 'train_seconds': 1.23985, 'valid_recall@100': 0.53711, 'valid_recall@200': 0.67528, 'valid_recall@500': 0.83349, 'eval_seconds': 1.8192}
+2026-11-28 00:47:01,776 INFO valid two_tower {'dim': 64, 'temperature': 0.1, 'lr': 0.003} score=0.54182 best_epoch=24
+2026-11-28 00:47:05,709 INFO two_tower {'epoch': 1, 'train_loss': 7.32221, 'train_seconds': 1.31852, 'valid_recall@100': 0.36008, 'valid_recall@200': 0.51923, 'valid_recall@500': 0.74763, 'eval_seconds': 1.80229}
+2026-11-28 00:47:08,954 INFO two_tower {'epoch': 2, 'train_loss': 6.703, 'train_seconds': 1.46335, 'valid_recall@100': 0.42554, 'valid_recall@200': 0.58405, 'valid_recall@500': 0.79986, 'eval_seconds': 1.7813}
+2026-11-28 00:47:12,413 INFO two_tower {'epoch': 3, 'train_loss': 6.47538, 'train_seconds': 1.64632, 'valid_recall@100': 0.45057, 'valid_recall@200': 0.61594, 'valid_recall@500': 0.82175, 'eval_seconds': 1.8106}
+2026-11-28 00:47:15,676 INFO two_tower {'epoch': 4, 'train_loss': 6.3603, 'train_seconds': 1.46154, 'valid_recall@100': 0.46849, 'valid_recall@200': 0.62607, 'valid_recall@500': 0.82998, 'eval_seconds': 1.80064}
+2026-11-28 00:47:18,753 INFO two_tower {'epoch': 5, 'train_loss': 6.29049, 'train_seconds': 1.27053, 'valid_recall@100': 0.4743, 'valid_recall@200': 0.63515, 'valid_recall@500': 0.83453, 'eval_seconds': 1.80526}
+2026-11-28 00:47:21,847 INFO two_tower {'epoch': 6, 'train_loss': 6.24035, 'train_seconds': 1.28418, 'valid_recall@100': 0.47745, 'valid_recall@200': 0.63655, 'valid_recall@500': 0.83517, 'eval_seconds': 1.80802}
+2026-11-28 00:47:25,296 INFO two_tower {'epoch': 7, 'train_loss': 6.20185, 'train_seconds': 1.50907, 'valid_recall@100': 0.48329, 'valid_recall@200': 0.64129, 'valid_recall@500': 0.83616, 'eval_seconds': 1.93856}
+2026-11-28 00:47:28,496 INFO two_tower {'epoch': 8, 'train_loss': 6.16815, 'train_seconds': 1.41429, 'valid_recall@100': 0.48673, 'valid_recall@200': 0.64306, 'valid_recall@500': 0.83538, 'eval_seconds': 1.7843}
+2026-11-28 00:47:31,818 INFO two_tower {'epoch': 9, 'train_loss': 6.14092, 'train_seconds': 1.50911, 'valid_recall@100': 0.48828, 'valid_recall@200': 0.64456, 'valid_recall@500': 0.8356, 'eval_seconds': 1.81185}
+2026-11-28 00:47:35,084 INFO two_tower {'epoch': 10, 'train_loss': 6.11663, 'train_seconds': 1.45295, 'valid_recall@100': 0.49221, 'valid_recall@200': 0.64852, 'valid_recall@500': 0.83793, 'eval_seconds': 1.81062}
+2026-11-28 00:47:38,036 INFO two_tower {'epoch': 11, 'train_loss': 6.09616, 'train_seconds': 1.15131, 'valid_recall@100': 0.49347, 'valid_recall@200': 0.64935, 'valid_recall@500': 0.83518, 'eval_seconds': 1.80015}
+2026-11-28 00:47:41,255 INFO two_tower {'epoch': 12, 'train_loss': 6.07655, 'train_seconds': 1.38047, 'valid_recall@100': 0.49484, 'valid_recall@200': 0.64889, 'valid_recall@500': 0.83604, 'eval_seconds': 1.83715}
+2026-11-28 00:47:44,492 INFO two_tower {'epoch': 13, 'train_loss': 6.06016, 'train_seconds': 1.37128, 'valid_recall@100': 0.49903, 'valid_recall@200': 0.64946, 'valid_recall@500': 0.83429, 'eval_seconds': 1.86411}
+2026-11-28 00:47:47,880 INFO two_tower {'epoch': 14, 'train_loss': 6.04515, 'train_seconds': 1.39087, 'valid_recall@100': 0.49873, 'valid_recall@200': 0.65105, 'valid_recall@500': 0.8369, 'eval_seconds': 1.99571}
+2026-11-28 00:47:51,236 INFO two_tower {'epoch': 15, 'train_loss': 6.03049, 'train_seconds': 1.50397, 'valid_recall@100': 0.49821, 'valid_recall@200': 0.65069, 'valid_recall@500': 0.83511, 'eval_seconds': 1.85249}
+2026-11-28 00:47:54,651 INFO two_tower {'epoch': 16, 'train_loss': 6.01797, 'train_seconds': 1.56225, 'valid_recall@100': 0.50159, 'valid_recall@200': 0.64991, 'valid_recall@500': 0.83476, 'eval_seconds': 1.85042}
+2026-11-28 00:47:57,945 INFO two_tower {'epoch': 17, 'train_loss': 6.00538, 'train_seconds': 1.42316, 'valid_recall@100': 0.5008, 'valid_recall@200': 0.65255, 'valid_recall@500': 0.83603, 'eval_seconds': 1.87095}
+2026-11-28 00:48:01,584 INFO two_tower {'epoch': 18, 'train_loss': 5.99519, 'train_seconds': 1.66292, 'valid_recall@100': 0.49955, 'valid_recall@200': 0.65125, 'valid_recall@500': 0.83318, 'eval_seconds': 1.97483}
+2026-11-28 00:48:05,032 INFO two_tower {'epoch': 19, 'train_loss': 5.98416, 'train_seconds': 1.60933, 'valid_recall@100': 0.50607, 'valid_recall@200': 0.65477, 'valid_recall@500': 0.83483, 'eval_seconds': 1.839}
+2026-11-28 00:48:08,561 INFO two_tower {'epoch': 20, 'train_loss': 5.97445, 'train_seconds': 1.45972, 'valid_recall@100': 0.50276, 'valid_recall@200': 0.65123, 'valid_recall@500': 0.83411, 'eval_seconds': 2.06748}
+2026-11-28 00:48:12,513 INFO two_tower {'epoch': 21, 'train_loss': 5.96549, 'train_seconds': 1.84332, 'valid_recall@100': 0.5035, 'valid_recall@200': 0.65357, 'valid_recall@500': 0.83462, 'eval_seconds': 2.10748}
+2026-11-28 00:48:15,839 INFO two_tower {'epoch': 22, 'train_loss': 5.95792, 'train_seconds': 1.53093, 'valid_recall@100': 0.50502, 'valid_recall@200': 0.65314, 'valid_recall@500': 0.83432, 'eval_seconds': 1.79441}
+2026-11-28 00:48:19,103 INFO two_tower {'epoch': 23, 'train_loss': 5.94909, 'train_seconds': 1.42848, 'valid_recall@100': 0.50325, 'valid_recall@200': 0.6525, 'valid_recall@500': 0.83123, 'eval_seconds': 1.835}
+2026-11-28 00:48:22,458 INFO two_tower {'epoch': 24, 'train_loss': 5.94157, 'train_seconds': 1.47846, 'valid_recall@100': 0.50231, 'valid_recall@200': 0.65333, 'valid_recall@500': 0.83426, 'eval_seconds': 1.87576}
+2026-11-28 00:48:25,982 INFO valid two_tower {'dim': 64, 'temperature': 0.2, 'lr': 0.001} score=0.50607 best_epoch=19
+2026-11-28 00:48:30,250 INFO two_tower {'epoch': 1, 'train_loss': 7.02515, 'train_seconds': 1.42902, 'valid_recall@100': 0.41769, 'valid_recall@200': 0.58096, 'valid_recall@500': 0.79562, 'eval_seconds': 2.00999}
+2026-11-28 00:48:33,418 INFO two_tower {'epoch': 2, 'train_loss': 6.43238, 'train_seconds': 1.31881, 'valid_recall@100': 0.46802, 'valid_recall@200': 0.6284, 'valid_recall@500': 0.82978, 'eval_seconds': 1.84795}
+2026-11-28 00:48:36,633 INFO two_tower {'epoch': 3, 'train_loss': 6.28386, 'train_seconds': 1.37894, 'valid_recall@100': 0.47896, 'valid_recall@200': 0.64349, 'valid_recall@500': 0.83617, 'eval_seconds': 1.83462}
+2026-11-28 00:48:39,869 INFO two_tower {'epoch': 4, 'train_loss': 6.20694, 'train_seconds': 1.41762, 'valid_recall@100': 0.48554, 'valid_recall@200': 0.64438, 'valid_recall@500': 0.83623, 'eval_seconds': 1.81682}
+2026-11-28 00:48:43,135 INFO two_tower {'epoch': 5, 'train_loss': 6.15323, 'train_seconds': 1.46939, 'valid_recall@100': 0.49418, 'valid_recall@200': 0.65005, 'valid_recall@500': 0.83941, 'eval_seconds': 1.79422}
+2026-11-28 00:48:46,317 INFO two_tower {'epoch': 6, 'train_loss': 6.11323, 'train_seconds': 1.38111, 'valid_recall@100': 0.49773, 'valid_recall@200': 0.65064, 'valid_recall@500': 0.84083, 'eval_seconds': 1.79969}
+2026-11-28 00:48:49,600 INFO two_tower {'epoch': 7, 'train_loss': 6.08044, 'train_seconds': 1.43534, 'valid_recall@100': 0.49876, 'valid_recall@200': 0.65336, 'valid_recall@500': 0.83877, 'eval_seconds': 1.84568}
+2026-11-28 00:48:52,875 INFO two_tower {'epoch': 8, 'train_loss': 6.05395, 'train_seconds': 1.427, 'valid_recall@100': 0.50469, 'valid_recall@200': 0.65516, 'valid_recall@500': 0.8395, 'eval_seconds': 1.84765}
+2026-11-28 00:48:56,509 INFO two_tower {'epoch': 9, 'train_loss': 6.0323, 'train_seconds': 1.64489, 'valid_recall@100': 0.5051, 'valid_recall@200': 0.65194, 'valid_recall@500': 0.83845, 'eval_seconds': 1.98705}
+2026-11-28 00:48:59,673 INFO two_tower {'epoch': 10, 'train_loss': 6.01216, 'train_seconds': 1.35694, 'valid_recall@100': 0.50816, 'valid_recall@200': 0.65663, 'valid_recall@500': 0.83859, 'eval_seconds': 1.80593}
+2026-11-28 00:49:02,856 INFO two_tower {'epoch': 11, 'train_loss': 5.99577, 'train_seconds': 1.38532, 'valid_recall@100': 0.50851, 'valid_recall@200': 0.6579, 'valid_recall@500': 0.83832, 'eval_seconds': 1.79554}
+2026-11-28 00:49:05,998 INFO two_tower {'epoch': 12, 'train_loss': 5.97943, 'train_seconds': 1.3557, 'valid_recall@100': 0.51011, 'valid_recall@200': 0.65694, 'valid_recall@500': 0.83597, 'eval_seconds': 1.78626}
+2026-11-28 00:49:09,249 INFO two_tower {'epoch': 13, 'train_loss': 5.96609, 'train_seconds': 1.44703, 'valid_recall@100': 0.50797, 'valid_recall@200': 0.65708, 'valid_recall@500': 0.83665, 'eval_seconds': 1.80301}
+2026-11-28 00:49:12,628 INFO two_tower {'epoch': 14, 'train_loss': 5.95403, 'train_seconds': 1.56338, 'valid_recall@100': 0.50989, 'valid_recall@200': 0.65864, 'valid_recall@500': 0.83668, 'eval_seconds': 1.81491}
+2026-11-28 00:49:15,822 INFO two_tower {'epoch': 15, 'train_loss': 5.94184, 'train_seconds': 1.3793, 'valid_recall@100': 0.50833, 'valid_recall@200': 0.65656, 'valid_recall@500': 0.83437, 'eval_seconds': 1.81403}
+2026-11-28 00:49:18,852 INFO two_tower {'epoch': 16, 'train_loss': 5.93158, 'train_seconds': 1.17101, 'valid_recall@100': 0.51009, 'valid_recall@200': 0.65876, 'valid_recall@500': 0.83625, 'eval_seconds': 1.85824}
+2026-11-28 00:49:22,072 INFO two_tower {'epoch': 17, 'train_loss': 5.92205, 'train_seconds': 1.27771, 'valid_recall@100': 0.51099, 'valid_recall@200': 0.65807, 'valid_recall@500': 0.83516, 'eval_seconds': 1.94121}
+2026-11-28 00:49:25,343 INFO two_tower {'epoch': 18, 'train_loss': 5.91315, 'train_seconds': 1.46641, 'valid_recall@100': 0.5099, 'valid_recall@200': 0.65672, 'valid_recall@500': 0.83196, 'eval_seconds': 1.80331}
+2026-11-28 00:49:28,555 INFO two_tower {'epoch': 19, 'train_loss': 5.9047, 'train_seconds': 1.39542, 'valid_recall@100': 0.5127, 'valid_recall@200': 0.65739, 'valid_recall@500': 0.8333, 'eval_seconds': 1.8155}
+2026-11-28 00:49:31,706 INFO two_tower {'epoch': 20, 'train_loss': 5.89781, 'train_seconds': 1.33818, 'valid_recall@100': 0.5127, 'valid_recall@200': 0.65952, 'valid_recall@500': 0.83253, 'eval_seconds': 1.81212}
+2026-11-28 00:49:34,973 INFO two_tower {'epoch': 21, 'train_loss': 5.88985, 'train_seconds': 1.46045, 'valid_recall@100': 0.51305, 'valid_recall@200': 0.65871, 'valid_recall@500': 0.83542, 'eval_seconds': 1.80628}
+2026-11-28 00:49:38,065 INFO two_tower {'epoch': 22, 'train_loss': 5.88246, 'train_seconds': 1.27058, 'valid_recall@100': 0.514, 'valid_recall@200': 0.65871, 'valid_recall@500': 0.83384, 'eval_seconds': 1.81999}
+2026-11-28 00:49:41,108 INFO two_tower {'epoch': 23, 'train_loss': 5.87605, 'train_seconds': 1.20915, 'valid_recall@100': 0.5121, 'valid_recall@200': 0.65457, 'valid_recall@500': 0.83264, 'eval_seconds': 1.83254}
+2026-11-28 00:49:44,258 INFO two_tower {'epoch': 24, 'train_loss': 5.86984, 'train_seconds': 1.324, 'valid_recall@100': 0.51121, 'valid_recall@200': 0.65659, 'valid_recall@500': 0.83185, 'eval_seconds': 1.82596}
+2026-11-28 00:49:47,562 INFO two_tower {'epoch': 25, 'train_loss': 5.86496, 'train_seconds': 1.51116, 'valid_recall@100': 0.5115, 'valid_recall@200': 0.65689, 'valid_recall@500': 0.82936, 'eval_seconds': 1.79195}
+2026-11-28 00:49:50,860 INFO two_tower {'epoch': 26, 'train_loss': 5.85813, 'train_seconds': 1.33371, 'valid_recall@100': 0.51487, 'valid_recall@200': 0.65619, 'valid_recall@500': 0.8303, 'eval_seconds': 1.96324}
+2026-11-28 00:49:54,091 INFO two_tower {'epoch': 27, 'train_loss': 5.85305, 'train_seconds': 1.42446, 'valid_recall@100': 0.51635, 'valid_recall@200': 0.65602, 'valid_recall@500': 0.83068, 'eval_seconds': 1.80499}
+2026-11-28 00:49:57,155 INFO two_tower {'epoch': 28, 'train_loss': 5.84832, 'train_seconds': 1.24117, 'valid_recall@100': 0.51413, 'valid_recall@200': 0.6564, 'valid_recall@500': 0.82734, 'eval_seconds': 1.82243}
+2026-11-28 00:50:00,217 INFO two_tower {'epoch': 29, 'train_loss': 5.84319, 'train_seconds': 1.23397, 'valid_recall@100': 0.51382, 'valid_recall@200': 0.65782, 'valid_recall@500': 0.83085, 'eval_seconds': 1.82702}
+2026-11-28 00:50:03,640 INFO two_tower {'epoch': 30, 'train_loss': 5.8382, 'train_seconds': 1.52571, 'valid_recall@100': 0.51245, 'valid_recall@200': 0.6589, 'valid_recall@500': 0.83196, 'eval_seconds': 1.89757}
+2026-11-28 00:50:06,813 INFO two_tower {'epoch': 31, 'train_loss': 5.83367, 'train_seconds': 1.3099, 'valid_recall@100': 0.51433, 'valid_recall@200': 0.65753, 'valid_recall@500': 0.82843, 'eval_seconds': 1.86189}
+2026-11-28 00:50:10,126 INFO two_tower {'epoch': 32, 'train_loss': 5.82912, 'train_seconds': 1.45009, 'valid_recall@100': 0.51526, 'valid_recall@200': 0.656, 'valid_recall@500': 0.82859, 'eval_seconds': 1.86314}
+2026-11-28 00:50:13,824 INFO valid two_tower {'dim': 64, 'temperature': 0.2, 'lr': 0.003} score=0.51635 best_epoch=27
+2026-11-28 00:50:17,912 INFO two_tower {'epoch': 1, 'train_loss': 7.17766, 'train_seconds': 1.42958, 'valid_recall@100': 0.41223, 'valid_recall@200': 0.57247, 'valid_recall@500': 0.78974, 'eval_seconds': 1.79203}
+2026-11-28 00:50:21,179 INFO two_tower {'epoch': 2, 'train_loss': 6.34714, 'train_seconds': 1.46891, 'valid_recall@100': 0.479, 'valid_recall@200': 0.63726, 'valid_recall@500': 0.83023, 'eval_seconds': 1.79705}
+2026-11-28 00:50:24,441 INFO two_tower {'epoch': 3, 'train_loss': 6.00348, 'train_seconds': 1.44172, 'valid_recall@100': 0.50065, 'valid_recall@200': 0.65246, 'valid_recall@500': 0.83707, 'eval_seconds': 1.81766}
+2026-11-28 00:50:27,737 INFO two_tower {'epoch': 4, 'train_loss': 5.77379, 'train_seconds': 1.48214, 'valid_recall@100': 0.50626, 'valid_recall@200': 0.65508, 'valid_recall@500': 0.83537, 'eval_seconds': 1.81208}
+2026-11-28 00:50:31,189 INFO two_tower {'epoch': 5, 'train_loss': 5.59531, 'train_seconds': 1.49452, 'valid_recall@100': 0.51088, 'valid_recall@200': 0.65667, 'valid_recall@500': 0.8369, 'eval_seconds': 1.95619}
+2026-11-28 00:50:34,591 INFO two_tower {'epoch': 6, 'train_loss': 5.45022, 'train_seconds': 1.56421, 'valid_recall@100': 0.51396, 'valid_recall@200': 0.65752, 'valid_recall@500': 0.83907, 'eval_seconds': 1.83662}
+2026-11-28 00:50:37,952 INFO two_tower {'epoch': 7, 'train_loss': 5.32819, 'train_seconds': 1.54759, 'valid_recall@100': 0.5173, 'valid_recall@200': 0.65901, 'valid_recall@500': 0.83204, 'eval_seconds': 1.81209}
+2026-11-28 00:50:41,308 INFO two_tower {'epoch': 8, 'train_loss': 5.22721, 'train_seconds': 1.54674, 'valid_recall@100': 0.51839, 'valid_recall@200': 0.65885, 'valid_recall@500': 0.83168, 'eval_seconds': 1.80803}
+2026-11-28 00:50:44,674 INFO two_tower {'epoch': 9, 'train_loss': 5.14015, 'train_seconds': 1.51561, 'valid_recall@100': 0.52242, 'valid_recall@200': 0.66396, 'valid_recall@500': 0.83198, 'eval_seconds': 1.84913}
+2026-11-28 00:50:47,986 INFO two_tower {'epoch': 10, 'train_loss': 5.06247, 'train_seconds': 1.4978, 'valid_recall@100': 0.51975, 'valid_recall@200': 0.65733, 'valid_recall@500': 0.82635, 'eval_seconds': 1.81286}
+2026-11-28 00:50:51,326 INFO two_tower {'epoch': 11, 'train_loss': 4.99565, 'train_seconds': 1.50689, 'valid_recall@100': 0.52586, 'valid_recall@200': 0.66261, 'valid_recall@500': 0.83031, 'eval_seconds': 1.83098}
+2026-11-28 00:50:54,598 INFO two_tower {'epoch': 12, 'train_loss': 4.93826, 'train_seconds': 1.44499, 'valid_recall@100': 0.5192, 'valid_recall@200': 0.65765, 'valid_recall@500': 0.82437, 'eval_seconds': 1.82731}
+2026-11-28 00:50:57,800 INFO two_tower {'epoch': 13, 'train_loss': 4.88123, 'train_seconds': 1.42247, 'valid_recall@100': 0.52097, 'valid_recall@200': 0.66123, 'valid_recall@500': 0.82663, 'eval_seconds': 1.77883}
+2026-11-28 00:51:01,426 INFO two_tower {'epoch': 14, 'train_loss': 4.83402, 'train_seconds': 1.72786, 'valid_recall@100': 0.52225, 'valid_recall@200': 0.66043, 'valid_recall@500': 0.82754, 'eval_seconds': 1.89699}
+2026-11-28 00:51:04,596 INFO two_tower {'epoch': 15, 'train_loss': 4.78967, 'train_seconds': 1.41957, 'valid_recall@100': 0.52154, 'valid_recall@200': 0.65847, 'valid_recall@500': 0.82306, 'eval_seconds': 1.74995}
+2026-11-28 00:51:07,751 INFO two_tower {'epoch': 16, 'train_loss': 4.75048, 'train_seconds': 1.41555, 'valid_recall@100': 0.52435, 'valid_recall@200': 0.66168, 'valid_recall@500': 0.82345, 'eval_seconds': 1.73913}
+2026-11-28 00:51:11,086 INFO valid two_tower {'dim': 128, 'temperature': 0.05, 'lr': 0.001} score=0.52586 best_epoch=11
+2026-11-28 00:51:15,128 INFO two_tower {'epoch': 1, 'train_loss': 6.92364, 'train_seconds': 1.41369, 'valid_recall@100': 0.4553, 'valid_recall@200': 0.61251, 'valid_recall@500': 0.81513, 'eval_seconds': 1.84959}
+2026-11-28 00:51:18,312 INFO two_tower {'epoch': 2, 'train_loss': 6.08087, 'train_seconds': 1.44492, 'valid_recall@100': 0.50554, 'valid_recall@200': 0.65577, 'valid_recall@500': 0.84181, 'eval_seconds': 1.73609}
+2026-11-28 00:51:21,530 INFO two_tower {'epoch': 3, 'train_loss': 5.7498, 'train_seconds': 1.45237, 'valid_recall@100': 0.51852, 'valid_recall@200': 0.66474, 'valid_recall@500': 0.8416, 'eval_seconds': 1.76547}
+2026-11-28 00:51:24,823 INFO two_tower {'epoch': 4, 'train_loss': 5.51877, 'train_seconds': 1.52875, 'valid_recall@100': 0.51942, 'valid_recall@200': 0.66483, 'valid_recall@500': 0.84048, 'eval_seconds': 1.76214}
+2026-11-28 00:51:28,146 INFO two_tower {'epoch': 5, 'train_loss': 5.34455, 'train_seconds': 1.50198, 'valid_recall@100': 0.52753, 'valid_recall@200': 0.67009, 'valid_recall@500': 0.83905, 'eval_seconds': 1.82001}
+2026-11-28 00:51:31,499 INFO two_tower {'epoch': 6, 'train_loss': 5.20742, 'train_seconds': 1.5005, 'valid_recall@100': 0.52832, 'valid_recall@200': 0.67112, 'valid_recall@500': 0.83898, 'eval_seconds': 1.85009}
+2026-11-28 00:51:34,838 INFO two_tower {'epoch': 7, 'train_loss': 5.09136, 'train_seconds': 1.49023, 'valid_recall@100': 0.5304, 'valid_recall@200': 0.66871, 'valid_recall@500': 0.8319, 'eval_seconds': 1.84842}
+2026-11-28 00:51:38,298 INFO two_tower {'epoch': 8, 'train_loss': 4.992, 'train_seconds': 1.46047, 'valid_recall@100': 0.52822, 'valid_recall@200': 0.66756, 'valid_recall@500': 0.83274, 'eval_seconds': 1.99776}
+2026-11-28 00:51:41,812 INFO two_tower {'epoch': 9, 'train_loss': 4.90871, 'train_seconds': 1.64849, 'valid_recall@100': 0.53108, 'valid_recall@200': 0.6707, 'valid_recall@500': 0.83328, 'eval_seconds': 1.86509}
+2026-11-28 00:51:45,271 INFO two_tower {'epoch': 10, 'train_loss': 4.83591, 'train_seconds': 1.5548, 'valid_recall@100': 0.52874, 'valid_recall@200': 0.66309, 'valid_recall@500': 0.82879, 'eval_seconds': 1.90319}
+2026-11-28 00:51:48,705 INFO two_tower {'epoch': 11, 'train_loss': 4.76832, 'train_seconds': 1.59209, 'valid_recall@100': 0.52895, 'valid_recall@200': 0.66825, 'valid_recall@500': 0.82958, 'eval_seconds': 1.84186}
+2026-11-28 00:51:51,986 INFO two_tower {'epoch': 12, 'train_loss': 4.71325, 'train_seconds': 1.4625, 'valid_recall@100': 0.5256, 'valid_recall@200': 0.66205, 'valid_recall@500': 0.82553, 'eval_seconds': 1.81729}
+2026-11-28 00:51:55,290 INFO two_tower {'epoch': 13, 'train_loss': 4.65625, 'train_seconds': 1.48058, 'valid_recall@100': 0.52986, 'valid_recall@200': 0.66193, 'valid_recall@500': 0.826, 'eval_seconds': 1.82238}
+2026-11-28 00:51:58,530 INFO two_tower {'epoch': 14, 'train_loss': 4.61068, 'train_seconds': 1.42008, 'valid_recall@100': 0.52537, 'valid_recall@200': 0.66309, 'valid_recall@500': 0.82474, 'eval_seconds': 1.81986}
+2026-11-28 00:52:02,140 INFO valid two_tower {'dim': 128, 'temperature': 0.05, 'lr': 0.003} score=0.53108 best_epoch=9
+2026-11-28 00:52:06,286 INFO two_tower {'epoch': 1, 'train_loss': 7.13461, 'train_seconds': 1.45582, 'valid_recall@100': 0.41371, 'valid_recall@200': 0.57282, 'valid_recall@500': 0.7902, 'eval_seconds': 1.83746}
+2026-11-28 00:52:09,591 INFO two_tower {'epoch': 2, 'train_loss': 6.33914, 'train_seconds': 1.45358, 'valid_recall@100': 0.47809, 'valid_recall@200': 0.63627, 'valid_recall@500': 0.8316, 'eval_seconds': 1.8502}
+2026-11-28 00:52:13,026 INFO two_tower {'epoch': 3, 'train_loss': 6.0343, 'train_seconds': 1.45173, 'valid_recall@100': 0.49932, 'valid_recall@200': 0.65329, 'valid_recall@500': 0.8394, 'eval_seconds': 1.98128}
+2026-11-28 00:52:16,431 INFO two_tower {'epoch': 4, 'train_loss': 5.85307, 'train_seconds': 1.50054, 'valid_recall@100': 0.50996, 'valid_recall@200': 0.66212, 'valid_recall@500': 0.84169, 'eval_seconds': 1.90415}
+2026-11-28 00:52:19,789 INFO two_tower {'epoch': 5, 'train_loss': 5.72744, 'train_seconds': 1.46052, 'valid_recall@100': 0.52064, 'valid_recall@200': 0.66804, 'valid_recall@500': 0.84628, 'eval_seconds': 1.89592}
+2026-11-28 00:52:23,567 INFO two_tower {'epoch': 6, 'train_loss': 5.63035, 'train_seconds': 1.89171, 'valid_recall@100': 0.52135, 'valid_recall@200': 0.66957, 'valid_recall@500': 0.84853, 'eval_seconds': 1.88352}
+2026-11-28 00:52:26,928 INFO two_tower {'epoch': 7, 'train_loss': 5.55093, 'train_seconds': 1.53116, 'valid_recall@100': 0.53059, 'valid_recall@200': 0.67077, 'valid_recall@500': 0.84606, 'eval_seconds': 1.82979}
+2026-11-28 00:52:30,304 INFO two_tower {'epoch': 8, 'train_loss': 5.48656, 'train_seconds': 1.54238, 'valid_recall@100': 0.53357, 'valid_recall@200': 0.67477, 'valid_recall@500': 0.84688, 'eval_seconds': 1.83097}
+2026-11-28 00:52:33,653 INFO two_tower {'epoch': 9, 'train_loss': 5.43142, 'train_seconds': 1.49371, 'valid_recall@100': 0.53593, 'valid_recall@200': 0.67747, 'valid_recall@500': 0.84683, 'eval_seconds': 1.85452}
+2026-11-28 00:52:37,113 INFO two_tower {'epoch': 10, 'train_loss': 5.38266, 'train_seconds': 1.50769, 'valid_recall@100': 0.534, 'valid_recall@200': 0.67605, 'valid_recall@500': 0.84487, 'eval_seconds': 1.95133}
+2026-11-28 00:52:40,413 INFO two_tower {'epoch': 11, 'train_loss': 5.34042, 'train_seconds': 1.4858, 'valid_recall@100': 0.53791, 'valid_recall@200': 0.67959, 'valid_recall@500': 0.84345, 'eval_seconds': 1.81268}
+2026-11-28 00:52:43,685 INFO two_tower {'epoch': 12, 'train_loss': 5.30329, 'train_seconds': 1.44709, 'valid_recall@100': 0.53965, 'valid_recall@200': 0.67867, 'valid_recall@500': 0.84265, 'eval_seconds': 1.82396}
+2026-11-28 00:52:46,948 INFO two_tower {'epoch': 13, 'train_loss': 5.26631, 'train_seconds': 1.436, 'valid_recall@100': 0.53942, 'valid_recall@200': 0.68206, 'valid_recall@500': 0.84336, 'eval_seconds': 1.82501}
+2026-11-28 00:52:50,286 INFO two_tower {'epoch': 14, 'train_loss': 5.23614, 'train_seconds': 1.47436, 'valid_recall@100': 0.5422, 'valid_recall@200': 0.68114, 'valid_recall@500': 0.84628, 'eval_seconds': 1.86209}
+2026-11-28 00:52:53,645 INFO two_tower {'epoch': 15, 'train_loss': 5.20783, 'train_seconds': 1.48428, 'valid_recall@100': 0.53982, 'valid_recall@200': 0.6788, 'valid_recall@500': 0.8407, 'eval_seconds': 1.87429}
+2026-11-28 00:52:57,058 INFO two_tower {'epoch': 16, 'train_loss': 5.18135, 'train_seconds': 1.57254, 'valid_recall@100': 0.5432, 'valid_recall@200': 0.68125, 'valid_recall@500': 0.8442, 'eval_seconds': 1.83809}
+2026-11-28 00:53:00,483 INFO two_tower {'epoch': 17, 'train_loss': 5.15774, 'train_seconds': 1.44673, 'valid_recall@100': 0.54507, 'valid_recall@200': 0.68109, 'valid_recall@500': 0.84199, 'eval_seconds': 1.97751}
+2026-11-28 00:53:03,780 INFO two_tower {'epoch': 18, 'train_loss': 5.13463, 'train_seconds': 1.44867, 'valid_recall@100': 0.54259, 'valid_recall@200': 0.67789, 'valid_recall@500': 0.84056, 'eval_seconds': 1.84768}
+2026-11-28 00:53:07,073 INFO two_tower {'epoch': 19, 'train_loss': 5.11249, 'train_seconds': 1.48117, 'valid_recall@100': 0.54573, 'valid_recall@200': 0.68174, 'valid_recall@500': 0.84207, 'eval_seconds': 1.80866}
+2026-11-28 00:53:10,327 INFO two_tower {'epoch': 20, 'train_loss': 5.09115, 'train_seconds': 1.43705, 'valid_recall@100': 0.54381, 'valid_recall@200': 0.67813, 'valid_recall@500': 0.83956, 'eval_seconds': 1.81634}
+2026-11-28 00:53:13,735 INFO two_tower {'epoch': 21, 'train_loss': 5.07397, 'train_seconds': 1.54636, 'valid_recall@100': 0.54282, 'valid_recall@200': 0.67951, 'valid_recall@500': 0.83948, 'eval_seconds': 1.86162}
+2026-11-28 00:53:17,057 INFO two_tower {'epoch': 22, 'train_loss': 5.05738, 'train_seconds': 1.49136, 'valid_recall@100': 0.54631, 'valid_recall@200': 0.68017, 'valid_recall@500': 0.84023, 'eval_seconds': 1.82948}
+2026-11-28 00:53:20,395 INFO two_tower {'epoch': 23, 'train_loss': 5.03964, 'train_seconds': 1.4853, 'valid_recall@100': 0.544, 'valid_recall@200': 0.67788, 'valid_recall@500': 0.83581, 'eval_seconds': 1.85204}
+2026-11-28 00:53:23,864 INFO two_tower {'epoch': 24, 'train_loss': 5.02202, 'train_seconds': 1.51756, 'valid_recall@100': 0.54442, 'valid_recall@200': 0.68118, 'valid_recall@500': 0.83898, 'eval_seconds': 1.95052}
+2026-11-28 00:53:27,155 INFO two_tower {'epoch': 25, 'train_loss': 5.00913, 'train_seconds': 1.46426, 'valid_recall@100': 0.54335, 'valid_recall@200': 0.67785, 'valid_recall@500': 0.83603, 'eval_seconds': 1.82605}
+2026-11-28 00:53:30,418 INFO two_tower {'epoch': 26, 'train_loss': 4.99229, 'train_seconds': 1.43538, 'valid_recall@100': 0.54396, 'valid_recall@200': 0.67822, 'valid_recall@500': 0.83612, 'eval_seconds': 1.82669}
+2026-11-28 00:53:33,773 INFO two_tower {'epoch': 27, 'train_loss': 4.97962, 'train_seconds': 1.48666, 'valid_recall@100': 0.5432, 'valid_recall@200': 0.67959, 'valid_recall@500': 0.83918, 'eval_seconds': 1.8681}
+2026-11-28 00:53:37,382 INFO valid two_tower {'dim': 128, 'temperature': 0.1, 'lr': 0.001} score=0.54631 best_epoch=22
+2026-11-28 00:53:41,733 INFO two_tower {'epoch': 1, 'train_loss': 6.85896, 'train_seconds': 1.53963, 'valid_recall@100': 0.45299, 'valid_recall@200': 0.61672, 'valid_recall@500': 0.82184, 'eval_seconds': 1.82273}
+2026-11-28 00:53:45,030 INFO two_tower {'epoch': 2, 'train_loss': 6.08437, 'train_seconds': 1.47604, 'valid_recall@100': 0.50676, 'valid_recall@200': 0.65671, 'valid_recall@500': 0.83954, 'eval_seconds': 1.82057}
+2026-11-28 00:53:48,280 INFO two_tower {'epoch': 3, 'train_loss': 5.80753, 'train_seconds': 1.46227, 'valid_recall@100': 0.52491, 'valid_recall@200': 0.67147, 'valid_recall@500': 0.84703, 'eval_seconds': 1.7862}
+2026-11-28 00:53:51,544 INFO two_tower {'epoch': 4, 'train_loss': 5.64047, 'train_seconds': 1.45452, 'valid_recall@100': 0.52771, 'valid_recall@200': 0.67459, 'valid_recall@500': 0.84595, 'eval_seconds': 1.80884}
+2026-11-28 00:53:54,779 INFO two_tower {'epoch': 5, 'train_loss': 5.52409, 'train_seconds': 1.41741, 'valid_recall@100': 0.53487, 'valid_recall@200': 0.67804, 'valid_recall@500': 0.84931, 'eval_seconds': 1.81466}
+2026-11-28 00:53:58,044 INFO two_tower {'epoch': 6, 'train_loss': 5.4358, 'train_seconds': 1.47393, 'valid_recall@100': 0.53572, 'valid_recall@200': 0.67945, 'valid_recall@500': 0.8486, 'eval_seconds': 1.78922}
+2026-11-28 00:54:01,325 INFO two_tower {'epoch': 7, 'train_loss': 5.36375, 'train_seconds': 1.45692, 'valid_recall@100': 0.54338, 'valid_recall@200': 0.68166, 'valid_recall@500': 0.84589, 'eval_seconds': 1.82289}
+2026-11-28 00:54:04,694 INFO two_tower {'epoch': 8, 'train_loss': 5.30454, 'train_seconds': 1.42685, 'valid_recall@100': 0.54136, 'valid_recall@200': 0.68122, 'valid_recall@500': 0.84484, 'eval_seconds': 1.9421}
+2026-11-28 00:54:08,049 INFO two_tower {'epoch': 9, 'train_loss': 5.25525, 'train_seconds': 1.53315, 'valid_recall@100': 0.54376, 'valid_recall@200': 0.68275, 'valid_recall@500': 0.8456, 'eval_seconds': 1.81966}
+2026-11-28 00:54:11,427 INFO two_tower {'epoch': 10, 'train_loss': 5.21174, 'train_seconds': 1.53844, 'valid_recall@100': 0.54729, 'valid_recall@200': 0.68385, 'valid_recall@500': 0.8445, 'eval_seconds': 1.83848}
+2026-11-28 00:54:14,727 INFO two_tower {'epoch': 11, 'train_loss': 5.17307, 'train_seconds': 1.48371, 'valid_recall@100': 0.54697, 'valid_recall@200': 0.68328, 'valid_recall@500': 0.84585, 'eval_seconds': 1.81607}
+2026-11-28 00:54:18,209 INFO two_tower {'epoch': 12, 'train_loss': 5.14037, 'train_seconds': 1.65784, 'valid_recall@100': 0.54535, 'valid_recall@200': 0.68065, 'valid_recall@500': 0.84208, 'eval_seconds': 1.82363}
+2026-11-28 00:54:21,614 INFO two_tower {'epoch': 13, 'train_loss': 5.10798, 'train_seconds': 1.52637, 'valid_recall@100': 0.54884, 'valid_recall@200': 0.68285, 'valid_recall@500': 0.84247, 'eval_seconds': 1.87654}
+2026-11-28 00:54:24,987 INFO two_tower {'epoch': 14, 'train_loss': 5.08103, 'train_seconds': 1.53605, 'valid_recall@100': 0.5446, 'valid_recall@200': 0.6793, 'valid_recall@500': 0.84427, 'eval_seconds': 1.83676}
+2026-11-28 00:54:28,291 INFO two_tower {'epoch': 15, 'train_loss': 5.0556, 'train_seconds': 1.5039, 'valid_recall@100': 0.54661, 'valid_recall@200': 0.68186, 'valid_recall@500': 0.84145, 'eval_seconds': 1.79921}
+2026-11-28 00:54:31,597 INFO two_tower {'epoch': 16, 'train_loss': 5.03304, 'train_seconds': 1.49309, 'valid_recall@100': 0.54524, 'valid_recall@200': 0.68338, 'valid_recall@500': 0.83852, 'eval_seconds': 1.81149}
+2026-11-28 00:54:34,918 INFO two_tower {'epoch': 17, 'train_loss': 5.01232, 'train_seconds': 1.47901, 'valid_recall@100': 0.5488, 'valid_recall@200': 0.68311, 'valid_recall@500': 0.8408, 'eval_seconds': 1.84184}
+2026-11-28 00:54:38,364 INFO two_tower {'epoch': 18, 'train_loss': 4.99232, 'train_seconds': 1.46228, 'valid_recall@100': 0.54463, 'valid_recall@200': 0.67976, 'valid_recall@500': 0.84001, 'eval_seconds': 1.98333}
+2026-11-28 00:54:41,878 INFO valid two_tower {'dim': 128, 'temperature': 0.1, 'lr': 0.003} score=0.54884 best_epoch=13
+2026-11-28 00:54:46,025 INFO two_tower {'epoch': 1, 'train_loss': 7.1626, 'train_seconds': 1.49668, 'valid_recall@100': 0.40227, 'valid_recall@200': 0.56299, 'valid_recall@500': 0.78315, 'eval_seconds': 1.82467}
+2026-11-28 00:54:49,160 INFO two_tower {'epoch': 2, 'train_loss': 6.51735, 'train_seconds': 1.43355, 'valid_recall@100': 0.45419, 'valid_recall@200': 0.61582, 'valid_recall@500': 0.82307, 'eval_seconds': 1.70075}
+2026-11-28 00:54:52,423 INFO two_tower {'epoch': 3, 'train_loss': 6.33573, 'train_seconds': 1.41992, 'valid_recall@100': 0.47449, 'valid_recall@200': 0.63415, 'valid_recall@500': 0.83278, 'eval_seconds': 1.84192}
+2026-11-28 00:54:55,573 INFO two_tower {'epoch': 4, 'train_loss': 6.23894, 'train_seconds': 1.41697, 'valid_recall@100': 0.48257, 'valid_recall@200': 0.64101, 'valid_recall@500': 0.836, 'eval_seconds': 1.73239}
+2026-11-28 00:54:58,909 INFO two_tower {'epoch': 5, 'train_loss': 6.17082, 'train_seconds': 1.55341, 'valid_recall@100': 0.49119, 'valid_recall@200': 0.64538, 'valid_recall@500': 0.84041, 'eval_seconds': 1.78084}
+2026-11-28 00:55:02,033 INFO two_tower {'epoch': 6, 'train_loss': 6.11729, 'train_seconds': 1.42309, 'valid_recall@100': 0.49395, 'valid_recall@200': 0.64648, 'valid_recall@500': 0.84027, 'eval_seconds': 1.70046}
+2026-11-28 00:55:05,137 INFO two_tower {'epoch': 7, 'train_loss': 6.07448, 'train_seconds': 1.40942, 'valid_recall@100': 0.49957, 'valid_recall@200': 0.65115, 'valid_recall@500': 0.84096, 'eval_seconds': 1.69245}
+2026-11-28 00:55:08,265 INFO two_tower {'epoch': 8, 'train_loss': 6.03873, 'train_seconds': 1.41597, 'valid_recall@100': 0.50332, 'valid_recall@200': 0.65322, 'valid_recall@500': 0.83897, 'eval_seconds': 1.71049}
+2026-11-28 00:55:11,547 INFO two_tower {'epoch': 9, 'train_loss': 6.00965, 'train_seconds': 1.46266, 'valid_recall@100': 0.50364, 'valid_recall@200': 0.65368, 'valid_recall@500': 0.83915, 'eval_seconds': 1.81828}
+2026-11-28 00:55:14,878 INFO two_tower {'epoch': 10, 'train_loss': 5.98334, 'train_seconds': 1.46909, 'valid_recall@100': 0.50951, 'valid_recall@200': 0.65611, 'valid_recall@500': 0.8399, 'eval_seconds': 1.86091}
+2026-11-28 00:55:18,397 INFO two_tower {'epoch': 11, 'train_loss': 5.96017, 'train_seconds': 1.6454, 'valid_recall@100': 0.50794, 'valid_recall@200': 0.65593, 'valid_recall@500': 0.83796, 'eval_seconds': 1.87282}
+2026-11-28 00:55:21,667 INFO two_tower {'epoch': 12, 'train_loss': 5.93923, 'train_seconds': 1.44932, 'valid_recall@100': 0.51284, 'valid_recall@200': 0.65856, 'valid_recall@500': 0.83892, 'eval_seconds': 1.81778}
+2026-11-28 00:55:25,197 INFO two_tower {'epoch': 13, 'train_loss': 5.92092, 'train_seconds': 1.54848, 'valid_recall@100': 0.51079, 'valid_recall@200': 0.65741, 'valid_recall@500': 0.83538, 'eval_seconds': 1.98152}
+2026-11-28 00:55:28,584 INFO two_tower {'epoch': 14, 'train_loss': 5.90466, 'train_seconds': 1.54792, 'valid_recall@100': 0.51308, 'valid_recall@200': 0.66055, 'valid_recall@500': 0.83957, 'eval_seconds': 1.8374}
+2026-11-28 00:55:31,920 INFO two_tower {'epoch': 15, 'train_loss': 5.88916, 'train_seconds': 1.50722, 'valid_recall@100': 0.5124, 'valid_recall@200': 0.65971, 'valid_recall@500': 0.83796, 'eval_seconds': 1.82867}
+2026-11-28 00:55:35,280 INFO two_tower {'epoch': 16, 'train_loss': 5.87564, 'train_seconds': 1.50974, 'valid_recall@100': 0.51516, 'valid_recall@200': 0.6613, 'valid_recall@500': 0.83799, 'eval_seconds': 1.84955}
+2026-11-28 00:55:38,516 INFO two_tower {'epoch': 17, 'train_loss': 5.86171, 'train_seconds': 1.41485, 'valid_recall@100': 0.518, 'valid_recall@200': 0.66138, 'valid_recall@500': 0.83983, 'eval_seconds': 1.81952}
+2026-11-28 00:55:41,926 INFO two_tower {'epoch': 18, 'train_loss': 5.84986, 'train_seconds': 1.50704, 'valid_recall@100': 0.51505, 'valid_recall@200': 0.66075, 'valid_recall@500': 0.83633, 'eval_seconds': 1.90199}
+2026-11-28 00:55:45,968 INFO two_tower {'epoch': 19, 'train_loss': 5.83811, 'train_seconds': 1.80208, 'valid_recall@100': 0.51881, 'valid_recall@200': 0.66275, 'valid_recall@500': 0.83919, 'eval_seconds': 2.23883}
+2026-11-28 00:55:49,341 INFO two_tower {'epoch': 20, 'train_loss': 5.82654, 'train_seconds': 1.49267, 'valid_recall@100': 0.51671, 'valid_recall@200': 0.66098, 'valid_recall@500': 0.83772, 'eval_seconds': 1.88027}
+2026-11-28 00:55:52,914 INFO two_tower {'epoch': 21, 'train_loss': 5.81781, 'train_seconds': 1.72071, 'valid_recall@100': 0.51943, 'valid_recall@200': 0.66214, 'valid_recall@500': 0.8371, 'eval_seconds': 1.85023}
+2026-11-28 00:55:56,343 INFO two_tower {'epoch': 22, 'train_loss': 5.80817, 'train_seconds': 1.60414, 'valid_recall@100': 0.51891, 'valid_recall@200': 0.66109, 'valid_recall@500': 0.83453, 'eval_seconds': 1.82441}
+2026-11-28 00:55:59,946 INFO two_tower {'epoch': 23, 'train_loss': 5.79867, 'train_seconds': 1.52952, 'valid_recall@100': 0.51779, 'valid_recall@200': 0.66059, 'valid_recall@500': 0.83431, 'eval_seconds': 2.07225}
+2026-11-28 00:56:03,347 INFO two_tower {'epoch': 24, 'train_loss': 5.79002, 'train_seconds': 1.48194, 'valid_recall@100': 0.51829, 'valid_recall@200': 0.66392, 'valid_recall@500': 0.83499, 'eval_seconds': 1.91844}
+2026-11-28 00:56:06,719 INFO two_tower {'epoch': 25, 'train_loss': 5.78236, 'train_seconds': 1.54261, 'valid_recall@100': 0.5203, 'valid_recall@200': 0.66263, 'valid_recall@500': 0.83238, 'eval_seconds': 1.82892}
+2026-11-28 00:56:09,977 INFO two_tower {'epoch': 26, 'train_loss': 5.77475, 'train_seconds': 1.44332, 'valid_recall@100': 0.52121, 'valid_recall@200': 0.66188, 'valid_recall@500': 0.83566, 'eval_seconds': 1.81213}
+2026-11-28 00:56:13,212 INFO two_tower {'epoch': 27, 'train_loss': 5.76735, 'train_seconds': 1.4472, 'valid_recall@100': 0.52227, 'valid_recall@200': 0.66251, 'valid_recall@500': 0.83437, 'eval_seconds': 1.78661}
+2026-11-28 00:56:16,436 INFO two_tower {'epoch': 28, 'train_loss': 5.76028, 'train_seconds': 1.45319, 'valid_recall@100': 0.52183, 'valid_recall@200': 0.66261, 'valid_recall@500': 0.83172, 'eval_seconds': 1.77016}
+2026-11-28 00:56:19,763 INFO two_tower {'epoch': 29, 'train_loss': 5.75335, 'train_seconds': 1.52305, 'valid_recall@100': 0.52211, 'valid_recall@200': 0.66128, 'valid_recall@500': 0.83219, 'eval_seconds': 1.80407}
+2026-11-28 00:56:23,050 INFO two_tower {'epoch': 30, 'train_loss': 5.74706, 'train_seconds': 1.47212, 'valid_recall@100': 0.52072, 'valid_recall@200': 0.662, 'valid_recall@500': 0.83079, 'eval_seconds': 1.81407}
+2026-11-28 00:56:26,286 INFO two_tower {'epoch': 31, 'train_loss': 5.74052, 'train_seconds': 1.43276, 'valid_recall@100': 0.52094, 'valid_recall@200': 0.66145, 'valid_recall@500': 0.83342, 'eval_seconds': 1.80179}
+2026-11-28 00:56:29,666 INFO two_tower {'epoch': 32, 'train_loss': 5.73495, 'train_seconds': 1.43716, 'valid_recall@100': 0.51994, 'valid_recall@200': 0.66118, 'valid_recall@500': 0.83063, 'eval_seconds': 1.94286}
+2026-11-28 00:56:33,250 INFO valid two_tower {'dim': 128, 'temperature': 0.2, 'lr': 0.001} score=0.52227 best_epoch=27
+2026-11-28 00:56:37,355 INFO two_tower {'epoch': 1, 'train_loss': 6.9014, 'train_seconds': 1.44744, 'valid_recall@100': 0.44224, 'valid_recall@200': 0.60541, 'valid_recall@500': 0.81336, 'eval_seconds': 1.82591}
+2026-11-28 00:56:40,898 INFO two_tower {'epoch': 2, 'train_loss': 6.33242, 'train_seconds': 1.6775, 'valid_recall@100': 0.47809, 'valid_recall@200': 0.64046, 'valid_recall@500': 0.83476, 'eval_seconds': 1.86424}
+2026-11-28 00:56:44,557 INFO two_tower {'epoch': 3, 'train_loss': 6.1948, 'train_seconds': 1.61746, 'valid_recall@100': 0.49313, 'valid_recall@200': 0.64847, 'valid_recall@500': 0.83858, 'eval_seconds': 2.03946}
+2026-11-28 00:56:47,830 INFO two_tower {'epoch': 4, 'train_loss': 6.11497, 'train_seconds': 1.47253, 'valid_recall@100': 0.50037, 'valid_recall@200': 0.65242, 'valid_recall@500': 0.84128, 'eval_seconds': 1.79745}
+2026-11-28 00:56:51,167 INFO two_tower {'epoch': 5, 'train_loss': 6.05683, 'train_seconds': 1.47505, 'valid_recall@100': 0.50593, 'valid_recall@200': 0.65414, 'valid_recall@500': 0.84294, 'eval_seconds': 1.86145}
+2026-11-28 00:56:54,447 INFO two_tower {'epoch': 6, 'train_loss': 6.01322, 'train_seconds': 1.49383, 'valid_recall@100': 0.50752, 'valid_recall@200': 0.65681, 'valid_recall@500': 0.84332, 'eval_seconds': 1.78512}
+2026-11-28 00:56:57,673 INFO two_tower {'epoch': 7, 'train_loss': 5.97851, 'train_seconds': 1.4209, 'valid_recall@100': 0.51315, 'valid_recall@200': 0.65937, 'valid_recall@500': 0.84189, 'eval_seconds': 1.80433}
+2026-11-28 00:57:00,880 INFO two_tower {'epoch': 8, 'train_loss': 5.9493, 'train_seconds': 1.40053, 'valid_recall@100': 0.51417, 'valid_recall@200': 0.6613, 'valid_recall@500': 0.84061, 'eval_seconds': 1.80466}
+2026-11-28 00:57:04,079 INFO two_tower {'epoch': 9, 'train_loss': 5.92472, 'train_seconds': 1.40414, 'valid_recall@100': 0.51283, 'valid_recall@200': 0.66003, 'valid_recall@500': 0.8409, 'eval_seconds': 1.79496}
+2026-11-28 00:57:07,408 INFO two_tower {'epoch': 10, 'train_loss': 5.90296, 'train_seconds': 1.51423, 'valid_recall@100': 0.51423, 'valid_recall@200': 0.66339, 'valid_recall@500': 0.84211, 'eval_seconds': 1.8139}
+2026-11-28 00:57:10,710 INFO two_tower {'epoch': 11, 'train_loss': 5.88369, 'train_seconds': 1.49332, 'valid_recall@100': 0.51376, 'valid_recall@200': 0.66232, 'valid_recall@500': 0.84093, 'eval_seconds': 1.8075}
+2026-11-28 00:57:13,973 INFO two_tower {'epoch': 12, 'train_loss': 5.86645, 'train_seconds': 1.46064, 'valid_recall@100': 0.51585, 'valid_recall@200': 0.66309, 'valid_recall@500': 0.84084, 'eval_seconds': 1.80127}
+2026-11-28 00:57:17,339 INFO two_tower {'epoch': 13, 'train_loss': 5.85008, 'train_seconds': 1.42593, 'valid_recall@100': 0.51595, 'valid_recall@200': 0.66236, 'valid_recall@500': 0.83968, 'eval_seconds': 1.9394}
+2026-11-28 00:57:20,603 INFO two_tower {'epoch': 14, 'train_loss': 5.83734, 'train_seconds': 1.45105, 'valid_recall@100': 0.51792, 'valid_recall@200': 0.66358, 'valid_recall@500': 0.83935, 'eval_seconds': 1.81135}
+2026-11-28 00:57:23,890 INFO two_tower {'epoch': 15, 'train_loss': 5.82421, 'train_seconds': 1.497, 'valid_recall@100': 0.51752, 'valid_recall@200': 0.66132, 'valid_recall@500': 0.83668, 'eval_seconds': 1.78863}
+2026-11-28 00:57:27,166 INFO two_tower {'epoch': 16, 'train_loss': 5.81238, 'train_seconds': 1.46292, 'valid_recall@100': 0.517, 'valid_recall@200': 0.66306, 'valid_recall@500': 0.83803, 'eval_seconds': 1.81319}
+2026-11-28 00:57:30,485 INFO two_tower {'epoch': 17, 'train_loss': 5.80178, 'train_seconds': 1.51167, 'valid_recall@100': 0.51805, 'valid_recall@200': 0.66147, 'valid_recall@500': 0.83681, 'eval_seconds': 1.80595}
+2026-11-28 00:57:33,739 INFO two_tower {'epoch': 18, 'train_loss': 5.79172, 'train_seconds': 1.46488, 'valid_recall@100': 0.51695, 'valid_recall@200': 0.6595, 'valid_recall@500': 0.83596, 'eval_seconds': 1.78805}
+2026-11-28 00:57:37,051 INFO two_tower {'epoch': 19, 'train_loss': 5.78173, 'train_seconds': 1.47868, 'valid_recall@100': 0.52315, 'valid_recall@200': 0.66263, 'valid_recall@500': 0.83619, 'eval_seconds': 1.83175}
+2026-11-28 00:57:40,364 INFO two_tower {'epoch': 20, 'train_loss': 5.77176, 'train_seconds': 1.50965, 'valid_recall@100': 0.51808, 'valid_recall@200': 0.66085, 'valid_recall@500': 0.83578, 'eval_seconds': 1.80321}
+2026-11-28 00:57:43,608 INFO two_tower {'epoch': 21, 'train_loss': 5.76404, 'train_seconds': 1.45966, 'valid_recall@100': 0.51785, 'valid_recall@200': 0.66142, 'valid_recall@500': 0.83589, 'eval_seconds': 1.7832}
+2026-11-28 00:57:47,032 INFO two_tower {'epoch': 22, 'train_loss': 5.75559, 'train_seconds': 1.4589, 'valid_recall@100': 0.51821, 'valid_recall@200': 0.66072, 'valid_recall@500': 0.83362, 'eval_seconds': 1.96466}
+2026-11-28 00:57:50,263 INFO two_tower {'epoch': 23, 'train_loss': 5.74792, 'train_seconds': 1.43961, 'valid_recall@100': 0.51851, 'valid_recall@200': 0.66076, 'valid_recall@500': 0.83254, 'eval_seconds': 1.79085}
+2026-11-28 00:57:53,596 INFO two_tower {'epoch': 24, 'train_loss': 5.74068, 'train_seconds': 1.51781, 'valid_recall@100': 0.5194, 'valid_recall@200': 0.65875, 'valid_recall@500': 0.83441, 'eval_seconds': 1.8147}
+2026-11-28 00:57:57,079 INFO valid two_tower {'dim': 128, 'temperature': 0.2, 'lr': 0.003} score=0.52315 best_epoch=19
+2026-11-28 00:58:02,168 INFO two_tower {'epoch': 1, 'train_loss': 6.94187, 'train_seconds': 2.20325, 'valid_recall@100': 0.43912, 'valid_recall@200': 0.59643, 'valid_recall@500': 0.80387, 'eval_seconds': 2.04117}
+2026-11-28 00:58:06,189 INFO two_tower {'epoch': 2, 'train_loss': 6.11405, 'train_seconds': 2.20038, 'valid_recall@100': 0.50336, 'valid_recall@200': 0.65589, 'valid_recall@500': 0.84175, 'eval_seconds': 1.81916}
+2026-11-28 00:58:10,199 INFO two_tower {'epoch': 3, 'train_loss': 5.77328, 'train_seconds': 2.19574, 'valid_recall@100': 0.52533, 'valid_recall@200': 0.67044, 'valid_recall@500': 0.84456, 'eval_seconds': 1.81408}
+2026-11-28 00:58:14,194 INFO two_tower {'epoch': 4, 'train_loss': 5.56701, 'train_seconds': 2.19585, 'valid_recall@100': 0.53615, 'valid_recall@200': 0.6784, 'valid_recall@500': 0.84725, 'eval_seconds': 1.79646}
+2026-11-28 00:58:18,219 INFO two_tower {'epoch': 5, 'train_loss': 5.42014, 'train_seconds': 2.19412, 'valid_recall@100': 0.53916, 'valid_recall@200': 0.68059, 'valid_recall@500': 0.84634, 'eval_seconds': 1.83017}
+2026-11-28 00:58:22,262 INFO two_tower {'epoch': 6, 'train_loss': 5.30913, 'train_seconds': 2.19476, 'valid_recall@100': 0.54189, 'valid_recall@200': 0.68314, 'valid_recall@500': 0.84945, 'eval_seconds': 1.84734}
+2026-11-28 00:58:26,279 INFO two_tower {'epoch': 7, 'train_loss': 5.22134, 'train_seconds': 2.19853, 'valid_recall@100': 0.54848, 'valid_recall@200': 0.68733, 'valid_recall@500': 0.84688, 'eval_seconds': 1.81635}
+2026-11-28 00:58:30,445 INFO two_tower {'epoch': 8, 'train_loss': 5.14802, 'train_seconds': 2.19801, 'valid_recall@100': 0.55053, 'valid_recall@200': 0.68595, 'valid_recall@500': 0.84735, 'eval_seconds': 1.96661}
+2026-11-28 00:58:34,470 INFO two_tower {'epoch': 9, 'train_loss': 5.08682, 'train_seconds': 2.19352, 'valid_recall@100': 0.54958, 'valid_recall@200': 0.69019, 'valid_recall@500': 0.8484, 'eval_seconds': 1.83079}
+2026-11-28 00:58:38,476 INFO two_tower {'epoch': 10, 'train_loss': 5.03329, 'train_seconds': 2.19581, 'valid_recall@100': 0.55166, 'valid_recall@200': 0.68636, 'valid_recall@500': 0.84652, 'eval_seconds': 1.80854}
+2026-11-28 00:58:42,481 INFO two_tower {'epoch': 11, 'train_loss': 4.98706, 'train_seconds': 2.19666, 'valid_recall@100': 0.55006, 'valid_recall@200': 0.6869, 'valid_recall@500': 0.84429, 'eval_seconds': 1.808}
+2026-11-28 00:58:46,519 INFO two_tower {'epoch': 12, 'train_loss': 4.94625, 'train_seconds': 2.19495, 'valid_recall@100': 0.55073, 'valid_recall@200': 0.687, 'valid_recall@500': 0.84279, 'eval_seconds': 1.84357}
+2026-11-28 00:58:50,548 INFO two_tower {'epoch': 13, 'train_loss': 4.90876, 'train_seconds': 2.19753, 'valid_recall@100': 0.54966, 'valid_recall@200': 0.68536, 'valid_recall@500': 0.84079, 'eval_seconds': 1.83012}
+2026-11-28 00:58:54,557 INFO two_tower {'epoch': 14, 'train_loss': 4.8755, 'train_seconds': 2.20037, 'valid_recall@100': 0.55137, 'valid_recall@200': 0.68726, 'valid_recall@500': 0.84437, 'eval_seconds': 1.80816}
+2026-11-28 00:58:58,694 INFO two_tower {'epoch': 15, 'train_loss': 4.84565, 'train_seconds': 2.20069, 'valid_recall@100': 0.54917, 'valid_recall@200': 0.68495, 'valid_recall@500': 0.84243, 'eval_seconds': 1.93481}
+2026-11-28 00:59:02,164 INFO valid two_tower {'dim': 256, 'temperature': 0.1, 'lr': 0.003} score=0.55166 best_epoch=10
+2026-11-28 00:59:06,208 INFO two_tower {'epoch': 1, 'train_loss': 6.9742, 'train_seconds': 1.42789, 'valid_recall@100': 0.41231, 'valid_recall@200': 0.57107, 'valid_recall@500': 0.78956, 'eval_seconds': 1.80507}
+2026-11-28 00:59:09,427 INFO two_tower {'epoch': 2, 'train_loss': 6.28228, 'train_seconds': 1.41431, 'valid_recall@100': 0.48283, 'valid_recall@200': 0.64005, 'valid_recall@500': 0.83414, 'eval_seconds': 1.80273}
+2026-11-28 00:59:12,821 INFO two_tower {'epoch': 3, 'train_loss': 5.95617, 'train_seconds': 1.41853, 'valid_recall@100': 0.50901, 'valid_recall@200': 0.66104, 'valid_recall@500': 0.8377, 'eval_seconds': 1.97352}
+2026-11-28 00:59:16,053 INFO two_tower {'epoch': 4, 'train_loss': 5.76375, 'train_seconds': 1.42134, 'valid_recall@100': 0.5181, 'valid_recall@200': 0.66461, 'valid_recall@500': 0.83886, 'eval_seconds': 1.80915}
+2026-11-28 00:59:19,315 INFO two_tower {'epoch': 5, 'train_loss': 5.62461, 'train_seconds': 1.45236, 'valid_recall@100': 0.52616, 'valid_recall@200': 0.66916, 'valid_recall@500': 0.83918, 'eval_seconds': 1.80946}
+2026-11-28 00:59:22,584 INFO two_tower {'epoch': 6, 'train_loss': 5.51904, 'train_seconds': 1.44033, 'valid_recall@100': 0.53068, 'valid_recall@200': 0.67174, 'valid_recall@500': 0.84164, 'eval_seconds': 1.82659}
+2026-11-28 00:59:25,818 INFO two_tower {'epoch': 7, 'train_loss': 5.43662, 'train_seconds': 1.41676, 'valid_recall@100': 0.53457, 'valid_recall@200': 0.67436, 'valid_recall@500': 0.84072, 'eval_seconds': 1.8155}
+2026-11-28 00:59:29,050 INFO two_tower {'epoch': 8, 'train_loss': 5.37008, 'train_seconds': 1.44003, 'valid_recall@100': 0.53875, 'valid_recall@200': 0.67885, 'valid_recall@500': 0.84142, 'eval_seconds': 1.79004}
+2026-11-28 00:59:32,301 INFO two_tower {'epoch': 9, 'train_loss': 5.31454, 'train_seconds': 1.45444, 'valid_recall@100': 0.54077, 'valid_recall@200': 0.6773, 'valid_recall@500': 0.8401, 'eval_seconds': 1.79556}
+2026-11-28 00:59:35,884 INFO two_tower {'epoch': 10, 'train_loss': 5.26509, 'train_seconds': 1.55992, 'valid_recall@100': 0.54229, 'valid_recall@200': 0.67907, 'valid_recall@500': 0.84009, 'eval_seconds': 2.02068}
+2026-11-28 00:59:39,143 INFO two_tower {'epoch': 11, 'train_loss': 5.22424, 'train_seconds': 1.44715, 'valid_recall@100': 0.54157, 'valid_recall@200': 0.67774, 'valid_recall@500': 0.83901, 'eval_seconds': 1.8105}
+2026-11-28 00:59:42,530 INFO two_tower {'epoch': 12, 'train_loss': 5.18774, 'train_seconds': 1.51947, 'valid_recall@100': 0.54228, 'valid_recall@200': 0.67544, 'valid_recall@500': 0.83867, 'eval_seconds': 1.86804}
+2026-11-28 00:59:45,846 INFO two_tower {'epoch': 13, 'train_loss': 5.15384, 'train_seconds': 1.50008, 'valid_recall@100': 0.53963, 'valid_recall@200': 0.67463, 'valid_recall@500': 0.83687, 'eval_seconds': 1.81504}
+2026-11-28 00:59:49,190 INFO two_tower {'epoch': 14, 'train_loss': 5.1248, 'train_seconds': 1.52045, 'valid_recall@100': 0.54154, 'valid_recall@200': 0.67914, 'valid_recall@500': 0.83894, 'eval_seconds': 1.823}
+2026-11-28 00:59:52,620 INFO two_tower {'epoch': 15, 'train_loss': 5.09745, 'train_seconds': 1.6069, 'valid_recall@100': 0.5451, 'valid_recall@200': 0.67961, 'valid_recall@500': 0.83938, 'eval_seconds': 1.82203}
+2026-11-28 00:59:55,871 INFO two_tower {'epoch': 16, 'train_loss': 5.07359, 'train_seconds': 1.42474, 'valid_recall@100': 0.54165, 'valid_recall@200': 0.67851, 'valid_recall@500': 0.83902, 'eval_seconds': 1.82496}
+2026-11-28 00:59:59,130 INFO two_tower {'epoch': 17, 'train_loss': 5.04933, 'train_seconds': 1.44191, 'valid_recall@100': 0.54018, 'valid_recall@200': 0.67575, 'valid_recall@500': 0.83628, 'eval_seconds': 1.81631}
+2026-11-28 01:00:02,570 INFO two_tower {'epoch': 18, 'train_loss': 5.02934, 'train_seconds': 1.47256, 'valid_recall@100': 0.54141, 'valid_recall@200': 0.6741, 'valid_recall@500': 0.83418, 'eval_seconds': 1.9664}
+2026-11-28 01:00:05,865 INFO two_tower {'epoch': 19, 'train_loss': 5.00984, 'train_seconds': 1.47336, 'valid_recall@100': 0.54211, 'valid_recall@200': 0.67641, 'valid_recall@500': 0.83541, 'eval_seconds': 1.82158}
+2026-11-28 01:00:09,165 INFO two_tower {'epoch': 20, 'train_loss': 4.99121, 'train_seconds': 1.47217, 'valid_recall@100': 0.54038, 'valid_recall@200': 0.6743, 'valid_recall@500': 0.83417, 'eval_seconds': 1.82724}
+2026-11-28 01:00:12,650 INFO valid two_tower {'dim': 128, 'temperature': 0.1, 'lr': 0.01} score=0.54510 best_epoch=15
+2026-11-28 01:00:17,709 INFO two_tower {'epoch': 1, 'train_loss': 6.94187, 'train_seconds': 2.20162, 'valid_recall@100': 0.43912, 'valid_recall@200': 0.59643, 'valid_recall@500': 0.80387, 'eval_seconds': 1.94947}
+2026-11-28 01:00:21,720 INFO two_tower {'epoch': 2, 'train_loss': 6.11405, 'train_seconds': 2.19782, 'valid_recall@100': 0.50336, 'valid_recall@200': 0.65589, 'valid_recall@500': 0.84175, 'eval_seconds': 1.81291}
+2026-11-28 01:00:25,751 INFO two_tower {'epoch': 3, 'train_loss': 5.77328, 'train_seconds': 2.19676, 'valid_recall@100': 0.52533, 'valid_recall@200': 0.67044, 'valid_recall@500': 0.84456, 'eval_seconds': 1.83237}
+2026-11-28 01:00:29,775 INFO two_tower {'epoch': 4, 'train_loss': 5.56701, 'train_seconds': 2.19857, 'valid_recall@100': 0.53615, 'valid_recall@200': 0.6784, 'valid_recall@500': 0.84725, 'eval_seconds': 1.8252}
+2026-11-28 01:00:33,783 INFO two_tower {'epoch': 5, 'train_loss': 5.42014, 'train_seconds': 2.19693, 'valid_recall@100': 0.53916, 'valid_recall@200': 0.68059, 'valid_recall@500': 0.84634, 'eval_seconds': 1.80923}
+2026-11-28 01:00:37,804 INFO two_tower {'epoch': 6, 'train_loss': 5.30913, 'train_seconds': 2.19665, 'valid_recall@100': 0.54189, 'valid_recall@200': 0.68314, 'valid_recall@500': 0.84945, 'eval_seconds': 1.82252}
+2026-11-28 01:00:41,806 INFO two_tower {'epoch': 7, 'train_loss': 5.22134, 'train_seconds': 2.1891, 'valid_recall@100': 0.54848, 'valid_recall@200': 0.68733, 'valid_recall@500': 0.84688, 'eval_seconds': 1.81065}
+2026-11-28 01:00:45,808 INFO two_tower {'epoch': 8, 'train_loss': 5.14802, 'train_seconds': 2.18657, 'valid_recall@100': 0.55053, 'valid_recall@200': 0.68595, 'valid_recall@500': 0.84735, 'eval_seconds': 1.81459}
+2026-11-28 01:00:49,974 INFO two_tower {'epoch': 9, 'train_loss': 5.08682, 'train_seconds': 2.19097, 'valid_recall@100': 0.54958, 'valid_recall@200': 0.69019, 'valid_recall@500': 0.8484, 'eval_seconds': 1.97487}
+2026-11-28 01:00:53,988 INFO two_tower {'epoch': 10, 'train_loss': 5.03329, 'train_seconds': 2.19596, 'valid_recall@100': 0.55166, 'valid_recall@200': 0.68636, 'valid_recall@500': 0.84652, 'eval_seconds': 1.81679}
+2026-11-28 01:00:57,981 INFO two_tower {'epoch': 11, 'train_loss': 4.98706, 'train_seconds': 2.1953, 'valid_recall@100': 0.55006, 'valid_recall@200': 0.6869, 'valid_recall@500': 0.84429, 'eval_seconds': 1.7978}
+2026-11-28 01:01:01,994 INFO two_tower {'epoch': 12, 'train_loss': 4.94625, 'train_seconds': 2.19202, 'valid_recall@100': 0.55073, 'valid_recall@200': 0.687, 'valid_recall@500': 0.84279, 'eval_seconds': 1.8195}
+2026-11-28 01:01:05,998 INFO two_tower {'epoch': 13, 'train_loss': 4.90876, 'train_seconds': 2.19227, 'valid_recall@100': 0.54966, 'valid_recall@200': 0.68536, 'valid_recall@500': 0.84079, 'eval_seconds': 1.81149}
+2026-11-28 01:01:10,016 INFO two_tower {'epoch': 14, 'train_loss': 4.8755, 'train_seconds': 2.18878, 'valid_recall@100': 0.55137, 'valid_recall@200': 0.68726, 'valid_recall@500': 0.84437, 'eval_seconds': 1.82906}
+2026-11-28 01:01:14,027 INFO two_tower {'epoch': 15, 'train_loss': 4.84565, 'train_seconds': 2.1938, 'valid_recall@100': 0.54917, 'valid_recall@200': 0.68495, 'valid_recall@500': 0.84243, 'eval_seconds': 1.81593}
+2026-11-28 01:01:14,041 INFO determinism {'same_epoch_count': True, 'identical_curves': True, 'identical_item_embeddings': True, 'max_abs_item_embedding_diff': 0.0, 'max_abs_curve_diff': 0.0, 'deterministic_flag': True, 'device': 'cuda'}
+2026-11-28 01:01:14,067 INFO === validation global_chronological_robustness ===
+2026-11-28 01:01:17,895 INFO valid item_cf {'k_neighbors': 20, 'shrink': 0} score=0.30178
+2026-11-28 01:01:20,009 INFO valid item_cf {'k_neighbors': 20, 'shrink': 10} score=0.30854
+2026-11-28 01:01:22,057 INFO valid item_cf {'k_neighbors': 20, 'shrink': 50} score=0.30598
+2026-11-28 01:01:24,200 INFO valid item_cf {'k_neighbors': 20, 'shrink': 100} score=0.30453
+2026-11-28 01:01:26,278 INFO valid item_cf {'k_neighbors': 20, 'shrink': 200} score=0.30617
+2026-11-28 01:01:28,352 INFO valid item_cf {'k_neighbors': 50, 'shrink': 0} score=0.31887
+2026-11-28 01:01:30,436 INFO valid item_cf {'k_neighbors': 50, 'shrink': 10} score=0.31506
+2026-11-28 01:01:32,547 INFO valid item_cf {'k_neighbors': 50, 'shrink': 50} score=0.31801
+2026-11-28 01:01:34,791 INFO valid item_cf {'k_neighbors': 50, 'shrink': 100} score=0.31284
+2026-11-28 01:01:37,420 INFO valid item_cf {'k_neighbors': 50, 'shrink': 200} score=0.31608
+2026-11-28 01:01:39,701 INFO valid item_cf {'k_neighbors': 100, 'shrink': 0} score=0.30428
+2026-11-28 01:01:41,846 INFO valid item_cf {'k_neighbors': 100, 'shrink': 10} score=0.30360
+2026-11-28 01:01:44,022 INFO valid item_cf {'k_neighbors': 100, 'shrink': 50} score=0.30565
+2026-11-28 01:01:46,201 INFO valid item_cf {'k_neighbors': 100, 'shrink': 100} score=0.30456
+2026-11-28 01:01:48,379 INFO valid item_cf {'k_neighbors': 100, 'shrink': 200} score=0.30796
+2026-11-28 01:01:50,568 INFO valid item_cf {'k_neighbors': 200, 'shrink': 0} score=0.29558
+2026-11-28 01:01:52,772 INFO valid item_cf {'k_neighbors': 200, 'shrink': 10} score=0.29418
+2026-11-28 01:01:55,011 INFO valid item_cf {'k_neighbors': 200, 'shrink': 50} score=0.29506
+2026-11-28 01:01:57,264 INFO valid item_cf {'k_neighbors': 200, 'shrink': 100} score=0.30049
+2026-11-28 01:01:59,553 INFO valid item_cf {'k_neighbors': 200, 'shrink': 200} score=0.30254
+2026-11-28 01:02:01,956 INFO valid item_cf {'k_neighbors': 400, 'shrink': 0} score=0.30358
+2026-11-28 01:02:04,303 INFO valid item_cf {'k_neighbors': 400, 'shrink': 10} score=0.29978
+2026-11-28 01:02:06,807 INFO valid item_cf {'k_neighbors': 400, 'shrink': 50} score=0.29278
+2026-11-28 01:02:09,224 INFO valid item_cf {'k_neighbors': 400, 'shrink': 100} score=0.29452
+2026-11-28 01:02:11,648 INFO valid item_cf {'k_neighbors': 400, 'shrink': 200} score=0.29509
+2026-11-28 01:02:13,921 INFO two_tower {'epoch': 1, 'train_loss': 7.36322, 'train_seconds': 1.34229, 'valid_recall@100': 0.27037, 'valid_recall@200': 0.42697, 'valid_recall@500': 0.68194, 'eval_seconds': 0.16837}
+2026-11-28 01:02:15,469 INFO two_tower {'epoch': 2, 'train_loss': 6.59076, 'train_seconds': 1.37866, 'valid_recall@100': 0.28151, 'valid_recall@200': 0.44886, 'valid_recall@500': 0.69264, 'eval_seconds': 0.16743}
+2026-11-28 01:02:17,004 INFO two_tower {'epoch': 3, 'train_loss': 6.27444, 'train_seconds': 1.36929, 'valid_recall@100': 0.27204, 'valid_recall@200': 0.43503, 'valid_recall@500': 0.68608, 'eval_seconds': 0.16494}
+2026-11-28 01:02:18,756 INFO two_tower {'epoch': 4, 'train_loss': 6.0938, 'train_seconds': 1.58686, 'valid_recall@100': 0.27512, 'valid_recall@200': 0.44985, 'valid_recall@500': 0.68361, 'eval_seconds': 0.16451}
+2026-11-28 01:02:20,432 INFO two_tower {'epoch': 5, 'train_loss': 5.9657, 'train_seconds': 1.50642, 'valid_recall@100': 0.29194, 'valid_recall@200': 0.45438, 'valid_recall@500': 0.69225, 'eval_seconds': 0.16806}
+2026-11-28 01:02:21,943 INFO two_tower {'epoch': 6, 'train_loss': 5.86565, 'train_seconds': 1.35168, 'valid_recall@100': 0.28179, 'valid_recall@200': 0.45287, 'valid_recall@500': 0.69219, 'eval_seconds': 0.15856}
+2026-11-28 01:02:23,706 INFO two_tower {'epoch': 7, 'train_loss': 5.78276, 'train_seconds': 1.59372, 'valid_recall@100': 0.28556, 'valid_recall@200': 0.44003, 'valid_recall@500': 0.66929, 'eval_seconds': 0.16899}
+2026-11-28 01:02:25,530 INFO two_tower {'epoch': 8, 'train_loss': 5.71169, 'train_seconds': 1.65869, 'valid_recall@100': 0.28217, 'valid_recall@200': 0.43542, 'valid_recall@500': 0.67499, 'eval_seconds': 0.16511}
+2026-11-28 01:02:27,251 INFO two_tower {'epoch': 9, 'train_loss': 5.65119, 'train_seconds': 1.56783, 'valid_recall@100': 0.27483, 'valid_recall@200': 0.43149, 'valid_recall@500': 0.66001, 'eval_seconds': 0.15275}
+2026-11-28 01:02:28,998 INFO two_tower {'epoch': 10, 'train_loss': 5.59523, 'train_seconds': 1.58558, 'valid_recall@100': 0.28203, 'valid_recall@200': 0.4309, 'valid_recall@500': 0.66853, 'eval_seconds': 0.16131}
+2026-11-28 01:02:29,865 INFO valid two_tower {'dim': 64, 'temperature': 0.05, 'lr': 0.001} score=0.29194 best_epoch=5
+2026-11-28 01:02:32,149 INFO two_tower {'epoch': 1, 'train_loss': 7.02983, 'train_seconds': 1.35158, 'valid_recall@100': 0.26392, 'valid_recall@200': 0.41757, 'valid_recall@500': 0.68077, 'eval_seconds': 0.1655}
+2026-11-28 01:02:33,752 INFO two_tower {'epoch': 2, 'train_loss': 6.23824, 'train_seconds': 1.43605, 'valid_recall@100': 0.28726, 'valid_recall@200': 0.44674, 'valid_recall@500': 0.69149, 'eval_seconds': 0.16575}
+2026-11-28 01:02:35,175 INFO two_tower {'epoch': 3, 'train_loss': 5.96707, 'train_seconds': 1.2558, 'valid_recall@100': 0.28213, 'valid_recall@200': 0.44748, 'valid_recall@500': 0.69677, 'eval_seconds': 0.16614}
+2026-11-28 01:02:36,505 INFO two_tower {'epoch': 4, 'train_loss': 5.79605, 'train_seconds': 1.16461, 'valid_recall@100': 0.29062, 'valid_recall@200': 0.44639, 'valid_recall@500': 0.68602, 'eval_seconds': 0.16398}
+2026-11-28 01:02:38,104 INFO two_tower {'epoch': 5, 'train_loss': 5.66932, 'train_seconds': 1.4313, 'valid_recall@100': 0.28519, 'valid_recall@200': 0.45196, 'valid_recall@500': 0.69032, 'eval_seconds': 0.16697}
+2026-11-28 01:02:39,480 INFO two_tower {'epoch': 6, 'train_loss': 5.57419, 'train_seconds': 1.20618, 'valid_recall@100': 0.28675, 'valid_recall@200': 0.44033, 'valid_recall@500': 0.68719, 'eval_seconds': 0.16922}
+2026-11-28 01:02:40,977 INFO two_tower {'epoch': 7, 'train_loss': 5.49437, 'train_seconds': 1.34256, 'valid_recall@100': 0.27312, 'valid_recall@200': 0.42977, 'valid_recall@500': 0.67232, 'eval_seconds': 0.15425}
+2026-11-28 01:02:42,678 INFO two_tower {'epoch': 8, 'train_loss': 5.42339, 'train_seconds': 1.52463, 'valid_recall@100': 0.27546, 'valid_recall@200': 0.43665, 'valid_recall@500': 0.67708, 'eval_seconds': 0.17546}
+2026-11-28 01:02:44,358 INFO two_tower {'epoch': 9, 'train_loss': 5.36619, 'train_seconds': 1.50874, 'valid_recall@100': 0.27082, 'valid_recall@200': 0.41738, 'valid_recall@500': 0.65724, 'eval_seconds': 0.17035}
+2026-11-28 01:02:45,227 INFO valid two_tower {'dim': 64, 'temperature': 0.05, 'lr': 0.003} score=0.29062 best_epoch=4
+2026-11-28 01:02:47,587 INFO two_tower {'epoch': 1, 'train_loss': 7.31373, 'train_seconds': 1.45925, 'valid_recall@100': 0.27248, 'valid_recall@200': 0.43009, 'valid_recall@500': 0.68312, 'eval_seconds': 0.16082}
+2026-11-28 01:02:49,171 INFO two_tower {'epoch': 2, 'train_loss': 6.56746, 'train_seconds': 1.43327, 'valid_recall@100': 0.28363, 'valid_recall@200': 0.44009, 'valid_recall@500': 0.68873, 'eval_seconds': 0.14824}
+2026-11-28 01:02:50,705 INFO two_tower {'epoch': 3, 'train_loss': 6.26519, 'train_seconds': 1.37051, 'valid_recall@100': 0.27327, 'valid_recall@200': 0.44982, 'valid_recall@500': 0.69817, 'eval_seconds': 0.16357}
+2026-11-28 01:02:52,305 INFO two_tower {'epoch': 4, 'train_loss': 6.09603, 'train_seconds': 1.43119, 'valid_recall@100': 0.27622, 'valid_recall@200': 0.4401, 'valid_recall@500': 0.68398, 'eval_seconds': 0.16828}
+2026-11-28 01:02:54,130 INFO two_tower {'epoch': 5, 'train_loss': 5.98163, 'train_seconds': 1.65806, 'valid_recall@100': 0.2895, 'valid_recall@200': 0.45071, 'valid_recall@500': 0.70173, 'eval_seconds': 0.16555}
+2026-11-28 01:02:55,605 INFO two_tower {'epoch': 6, 'train_loss': 5.89762, 'train_seconds': 1.32006, 'valid_recall@100': 0.28919, 'valid_recall@200': 0.44598, 'valid_recall@500': 0.6991, 'eval_seconds': 0.15394}
+2026-11-28 01:02:56,992 INFO two_tower {'epoch': 7, 'train_loss': 5.82958, 'train_seconds': 1.21702, 'valid_recall@100': 0.28121, 'valid_recall@200': 0.45071, 'valid_recall@500': 0.6813, 'eval_seconds': 0.1706}
+2026-11-28 01:02:58,483 INFO two_tower {'epoch': 8, 'train_loss': 5.77304, 'train_seconds': 1.32458, 'valid_recall@100': 0.29339, 'valid_recall@200': 0.44375, 'valid_recall@500': 0.68336, 'eval_seconds': 0.16466}
+2026-11-28 01:02:59,843 INFO two_tower {'epoch': 9, 'train_loss': 5.72655, 'train_seconds': 1.18811, 'valid_recall@100': 0.27724, 'valid_recall@200': 0.43634, 'valid_recall@500': 0.68025, 'eval_seconds': 0.17093}
+2026-11-28 01:03:01,182 INFO two_tower {'epoch': 10, 'train_loss': 5.68409, 'train_seconds': 1.17104, 'valid_recall@100': 0.28508, 'valid_recall@200': 0.43873, 'valid_recall@500': 0.68335, 'eval_seconds': 0.16758}
+2026-11-28 01:03:02,609 INFO two_tower {'epoch': 11, 'train_loss': 5.64714, 'train_seconds': 1.25651, 'valid_recall@100': 0.29572, 'valid_recall@200': 0.4589, 'valid_recall@500': 0.68413, 'eval_seconds': 0.16792}
+2026-11-28 01:03:04,219 INFO two_tower {'epoch': 12, 'train_loss': 5.6137, 'train_seconds': 1.44787, 'valid_recall@100': 0.27923, 'valid_recall@200': 0.45638, 'valid_recall@500': 0.67497, 'eval_seconds': 0.16131}
+2026-11-28 01:03:05,641 INFO two_tower {'epoch': 13, 'train_loss': 5.58401, 'train_seconds': 1.2555, 'valid_recall@100': 0.27161, 'valid_recall@200': 0.43738, 'valid_recall@500': 0.66795, 'eval_seconds': 0.16598}
+2026-11-28 01:03:07,214 INFO two_tower {'epoch': 14, 'train_loss': 5.55669, 'train_seconds': 1.40793, 'valid_recall@100': 0.27448, 'valid_recall@200': 0.43027, 'valid_recall@500': 0.67089, 'eval_seconds': 0.16495}
+2026-11-28 01:03:08,638 INFO two_tower {'epoch': 15, 'train_loss': 5.53282, 'train_seconds': 1.25418, 'valid_recall@100': 0.27226, 'valid_recall@200': 0.43473, 'valid_recall@500': 0.65263, 'eval_seconds': 0.16878}
+2026-11-28 01:03:10,377 INFO two_tower {'epoch': 16, 'train_loss': 5.50903, 'train_seconds': 1.57125, 'valid_recall@100': 0.27662, 'valid_recall@200': 0.43956, 'valid_recall@500': 0.65815, 'eval_seconds': 0.16728}
+2026-11-28 01:03:11,241 INFO valid two_tower {'dim': 64, 'temperature': 0.1, 'lr': 0.001} score=0.29572 best_epoch=11
+2026-11-28 01:03:13,874 INFO two_tower {'epoch': 1, 'train_loss': 6.99801, 'train_seconds': 1.69947, 'valid_recall@100': 0.27022, 'valid_recall@200': 0.42874, 'valid_recall@500': 0.67707, 'eval_seconds': 0.17135}
+2026-11-28 01:03:15,555 INFO two_tower {'epoch': 2, 'train_loss': 6.23954, 'train_seconds': 1.5092, 'valid_recall@100': 0.28728, 'valid_recall@200': 0.44011, 'valid_recall@500': 0.69324, 'eval_seconds': 0.16943}
+2026-11-28 01:03:17,240 INFO two_tower {'epoch': 3, 'train_loss': 5.98519, 'train_seconds': 1.51899, 'valid_recall@100': 0.29867, 'valid_recall@200': 0.46202, 'valid_recall@500': 0.69493, 'eval_seconds': 0.1644}
+2026-11-28 01:03:19,023 INFO two_tower {'epoch': 4, 'train_loss': 5.83717, 'train_seconds': 1.61286, 'valid_recall@100': 0.29732, 'valid_recall@200': 0.44632, 'valid_recall@500': 0.67464, 'eval_seconds': 0.17026}
+2026-11-28 01:03:20,740 INFO two_tower {'epoch': 5, 'train_loss': 5.73569, 'train_seconds': 1.53944, 'valid_recall@100': 0.29243, 'valid_recall@200': 0.44359, 'valid_recall@500': 0.68179, 'eval_seconds': 0.1764}
+2026-11-28 01:03:22,548 INFO two_tower {'epoch': 6, 'train_loss': 5.65984, 'train_seconds': 1.64142, 'valid_recall@100': 0.28651, 'valid_recall@200': 0.4295, 'valid_recall@500': 0.67776, 'eval_seconds': 0.16689}
+2026-11-28 01:03:24,176 INFO two_tower {'epoch': 7, 'train_loss': 5.6001, 'train_seconds': 1.46201, 'valid_recall@100': 0.2852, 'valid_recall@200': 0.44524, 'valid_recall@500': 0.67536, 'eval_seconds': 0.16481}
+2026-11-28 01:03:25,644 INFO two_tower {'epoch': 8, 'train_loss': 5.55043, 'train_seconds': 1.30846, 'valid_recall@100': 0.28864, 'valid_recall@200': 0.43921, 'valid_recall@500': 0.66827, 'eval_seconds': 0.15889}
+2026-11-28 01:03:26,499 INFO valid two_tower {'dim': 64, 'temperature': 0.1, 'lr': 0.003} score=0.29867 best_epoch=3
+2026-11-28 01:03:28,626 INFO two_tower {'epoch': 1, 'train_loss': 7.3189, 'train_seconds': 1.19858, 'valid_recall@100': 0.27426, 'valid_recall@200': 0.43043, 'valid_recall@500': 0.6772, 'eval_seconds': 0.16241}
+2026-11-28 01:03:30,336 INFO two_tower {'epoch': 2, 'train_loss': 6.66726, 'train_seconds': 1.54244, 'valid_recall@100': 0.28898, 'valid_recall@200': 0.43736, 'valid_recall@500': 0.68688, 'eval_seconds': 0.16703}
+2026-11-28 01:03:31,941 INFO two_tower {'epoch': 3, 'train_loss': 6.45522, 'train_seconds': 1.44401, 'valid_recall@100': 0.29519, 'valid_recall@200': 0.44514, 'valid_recall@500': 0.68917, 'eval_seconds': 0.16007}
+2026-11-28 01:03:33,528 INFO two_tower {'epoch': 4, 'train_loss': 6.34775, 'train_seconds': 1.42059, 'valid_recall@100': 0.28892, 'valid_recall@200': 0.44437, 'valid_recall@500': 0.68346, 'eval_seconds': 0.16562}
+2026-11-28 01:03:35,300 INFO two_tower {'epoch': 5, 'train_loss': 6.27734, 'train_seconds': 1.60659, 'valid_recall@100': 0.29241, 'valid_recall@200': 0.43992, 'valid_recall@500': 0.69181, 'eval_seconds': 0.1649}
+2026-11-28 01:03:36,806 INFO two_tower {'epoch': 6, 'train_loss': 6.22652, 'train_seconds': 1.33953, 'valid_recall@100': 0.29302, 'valid_recall@200': 0.44777, 'valid_recall@500': 0.69432, 'eval_seconds': 0.1643}
+2026-11-28 01:03:38,320 INFO two_tower {'epoch': 7, 'train_loss': 6.18623, 'train_seconds': 1.34563, 'valid_recall@100': 0.30208, 'valid_recall@200': 0.45288, 'valid_recall@500': 0.68521, 'eval_seconds': 0.16768}
+2026-11-28 01:03:39,875 INFO two_tower {'epoch': 8, 'train_loss': 6.15334, 'train_seconds': 1.38868, 'valid_recall@100': 0.29851, 'valid_recall@200': 0.43938, 'valid_recall@500': 0.69193, 'eval_seconds': 0.16574}
+2026-11-28 01:03:41,383 INFO two_tower {'epoch': 9, 'train_loss': 6.12476, 'train_seconds': 1.33595, 'valid_recall@100': 0.2846, 'valid_recall@200': 0.43426, 'valid_recall@500': 0.67431, 'eval_seconds': 0.171}
+2026-11-28 01:03:42,948 INFO two_tower {'epoch': 10, 'train_loss': 6.10082, 'train_seconds': 1.40454, 'valid_recall@100': 0.30236, 'valid_recall@200': 0.44919, 'valid_recall@500': 0.68725, 'eval_seconds': 0.15919}
+2026-11-28 01:03:44,516 INFO two_tower {'epoch': 11, 'train_loss': 6.07999, 'train_seconds': 1.40877, 'valid_recall@100': 0.29349, 'valid_recall@200': 0.4558, 'valid_recall@500': 0.68252, 'eval_seconds': 0.159}
+2026-11-28 01:03:46,024 INFO two_tower {'epoch': 12, 'train_loss': 6.06131, 'train_seconds': 1.3461, 'valid_recall@100': 0.28518, 'valid_recall@200': 0.4524, 'valid_recall@500': 0.68467, 'eval_seconds': 0.16124}
+2026-11-28 01:03:47,633 INFO two_tower {'epoch': 13, 'train_loss': 6.04377, 'train_seconds': 1.44657, 'valid_recall@100': 0.28413, 'valid_recall@200': 0.44055, 'valid_recall@500': 0.67539, 'eval_seconds': 0.16128}
+2026-11-28 01:03:49,236 INFO two_tower {'epoch': 14, 'train_loss': 6.02812, 'train_seconds': 1.43253, 'valid_recall@100': 0.27635, 'valid_recall@200': 0.43786, 'valid_recall@500': 0.67584, 'eval_seconds': 0.1703}
+2026-11-28 01:03:50,566 INFO two_tower {'epoch': 15, 'train_loss': 6.01443, 'train_seconds': 1.16419, 'valid_recall@100': 0.27959, 'valid_recall@200': 0.44713, 'valid_recall@500': 0.67492, 'eval_seconds': 0.16436}
+2026-11-28 01:03:51,456 INFO valid two_tower {'dim': 64, 'temperature': 0.2, 'lr': 0.001} score=0.30236 best_epoch=10
+2026-11-28 01:03:53,879 INFO two_tower {'epoch': 1, 'train_loss': 7.01992, 'train_seconds': 1.4744, 'valid_recall@100': 0.28568, 'valid_recall@200': 0.44129, 'valid_recall@500': 0.68482, 'eval_seconds': 0.17396}
+2026-11-28 01:03:55,519 INFO two_tower {'epoch': 2, 'train_loss': 6.42049, 'train_seconds': 1.47974, 'valid_recall@100': 0.28868, 'valid_recall@200': 0.44447, 'valid_recall@500': 0.69329, 'eval_seconds': 0.15818}
+2026-11-28 01:03:57,283 INFO two_tower {'epoch': 3, 'train_loss': 6.2738, 'train_seconds': 1.59487, 'valid_recall@100': 0.28013, 'valid_recall@200': 0.447, 'valid_recall@500': 0.69626, 'eval_seconds': 0.16966}
+2026-11-28 01:03:58,885 INFO two_tower {'epoch': 4, 'train_loss': 6.19668, 'train_seconds': 1.44036, 'valid_recall@100': 0.29642, 'valid_recall@200': 0.44683, 'valid_recall@500': 0.68756, 'eval_seconds': 0.15986}
+2026-11-28 01:04:00,328 INFO two_tower {'epoch': 5, 'train_loss': 6.14195, 'train_seconds': 1.27443, 'valid_recall@100': 0.28751, 'valid_recall@200': 0.44537, 'valid_recall@500': 0.68917, 'eval_seconds': 0.1682}
+2026-11-28 01:04:01,573 INFO two_tower {'epoch': 6, 'train_loss': 6.1028, 'train_seconds': 1.07348, 'valid_recall@100': 0.27132, 'valid_recall@200': 0.44574, 'valid_recall@500': 0.68671, 'eval_seconds': 0.17071}
+2026-11-28 01:04:03,059 INFO two_tower {'epoch': 7, 'train_loss': 6.07011, 'train_seconds': 1.31403, 'valid_recall@100': 0.28954, 'valid_recall@200': 0.4469, 'valid_recall@500': 0.68642, 'eval_seconds': 0.17132}
+2026-11-28 01:04:04,681 INFO two_tower {'epoch': 8, 'train_loss': 6.04319, 'train_seconds': 1.45233, 'valid_recall@100': 0.28103, 'valid_recall@200': 0.43825, 'valid_recall@500': 0.68524, 'eval_seconds': 0.16903}
+2026-11-28 01:04:06,070 INFO two_tower {'epoch': 9, 'train_loss': 6.02019, 'train_seconds': 1.22804, 'valid_recall@100': 0.27662, 'valid_recall@200': 0.44028, 'valid_recall@500': 0.68475, 'eval_seconds': 0.16036}
+2026-11-28 01:04:07,049 INFO valid two_tower {'dim': 64, 'temperature': 0.2, 'lr': 0.003} score=0.29642 best_epoch=4
+2026-11-28 01:04:09,492 INFO two_tower {'epoch': 1, 'train_loss': 7.15845, 'train_seconds': 1.50506, 'valid_recall@100': 0.28115, 'valid_recall@200': 0.44378, 'valid_recall@500': 0.69019, 'eval_seconds': 0.15741}
+2026-11-28 01:04:11,085 INFO two_tower {'epoch': 2, 'train_loss': 6.31504, 'train_seconds': 1.42127, 'valid_recall@100': 0.28179, 'valid_recall@200': 0.4457, 'valid_recall@500': 0.69578, 'eval_seconds': 0.17055}
+2026-11-28 01:04:12,683 INFO two_tower {'epoch': 3, 'train_loss': 5.97396, 'train_seconds': 1.43796, 'valid_recall@100': 0.27454, 'valid_recall@200': 0.44184, 'valid_recall@500': 0.69936, 'eval_seconds': 0.15884}
+2026-11-28 01:04:14,280 INFO two_tower {'epoch': 4, 'train_loss': 5.74325, 'train_seconds': 1.43129, 'valid_recall@100': 0.29513, 'valid_recall@200': 0.44658, 'valid_recall@500': 0.69071, 'eval_seconds': 0.16491}
+2026-11-28 01:04:15,858 INFO two_tower {'epoch': 5, 'train_loss': 5.56424, 'train_seconds': 1.41185, 'valid_recall@100': 0.28121, 'valid_recall@200': 0.43423, 'valid_recall@500': 0.68614, 'eval_seconds': 0.1649}
+2026-11-28 01:04:17,472 INFO two_tower {'epoch': 6, 'train_loss': 5.4211, 'train_seconds': 1.44474, 'valid_recall@100': 0.25785, 'valid_recall@200': 0.41998, 'valid_recall@500': 0.67344, 'eval_seconds': 0.16807}
+2026-11-28 01:04:19,062 INFO two_tower {'epoch': 7, 'train_loss': 5.29909, 'train_seconds': 1.4193, 'valid_recall@100': 0.25907, 'valid_recall@200': 0.40112, 'valid_recall@500': 0.66361, 'eval_seconds': 0.17076}
+2026-11-28 01:04:20,661 INFO two_tower {'epoch': 8, 'train_loss': 5.19882, 'train_seconds': 1.43047, 'valid_recall@100': 0.26518, 'valid_recall@200': 0.41549, 'valid_recall@500': 0.66494, 'eval_seconds': 0.16893}
+2026-11-28 01:04:22,345 INFO two_tower {'epoch': 9, 'train_loss': 5.11239, 'train_seconds': 1.51255, 'valid_recall@100': 0.25601, 'valid_recall@200': 0.39971, 'valid_recall@500': 0.64694, 'eval_seconds': 0.17058}
+2026-11-28 01:04:23,211 INFO valid two_tower {'dim': 128, 'temperature': 0.05, 'lr': 0.001} score=0.29513 best_epoch=4
+2026-11-28 01:04:25,609 INFO two_tower {'epoch': 1, 'train_loss': 6.8998, 'train_seconds': 1.47092, 'valid_recall@100': 0.2647, 'valid_recall@200': 0.42432, 'valid_recall@500': 0.69087, 'eval_seconds': 0.16784}
+2026-11-28 01:04:27,209 INFO two_tower {'epoch': 2, 'train_loss': 6.06892, 'train_seconds': 1.43114, 'valid_recall@100': 0.29362, 'valid_recall@200': 0.45411, 'valid_recall@500': 0.70253, 'eval_seconds': 0.16663}
+2026-11-28 01:04:28,887 INFO two_tower {'epoch': 3, 'train_loss': 5.74076, 'train_seconds': 1.50822, 'valid_recall@100': 0.28895, 'valid_recall@200': 0.44345, 'valid_recall@500': 0.70236, 'eval_seconds': 0.16999}
+2026-11-28 01:04:30,516 INFO two_tower {'epoch': 4, 'train_loss': 5.51424, 'train_seconds': 1.46099, 'valid_recall@100': 0.29365, 'valid_recall@200': 0.44203, 'valid_recall@500': 0.68191, 'eval_seconds': 0.1668}
+2026-11-28 01:04:32,122 INFO two_tower {'epoch': 5, 'train_loss': 5.34194, 'train_seconds': 1.43482, 'valid_recall@100': 0.28448, 'valid_recall@200': 0.43694, 'valid_recall@500': 0.67443, 'eval_seconds': 0.17069}
+2026-11-28 01:04:33,716 INFO two_tower {'epoch': 6, 'train_loss': 5.20353, 'train_seconds': 1.43197, 'valid_recall@100': 0.27813, 'valid_recall@200': 0.43166, 'valid_recall@500': 0.67139, 'eval_seconds': 0.1611}
+2026-11-28 01:04:35,334 INFO two_tower {'epoch': 7, 'train_loss': 5.08606, 'train_seconds': 1.46602, 'valid_recall@100': 0.27317, 'valid_recall@200': 0.40931, 'valid_recall@500': 0.66691, 'eval_seconds': 0.15202}
+2026-11-28 01:04:36,162 INFO valid two_tower {'dim': 128, 'temperature': 0.05, 'lr': 0.003} score=0.29362 best_epoch=2
+2026-11-28 01:04:38,522 INFO two_tower {'epoch': 1, 'train_loss': 7.11466, 'train_seconds': 1.41893, 'valid_recall@100': 0.29124, 'valid_recall@200': 0.43461, 'valid_recall@500': 0.68755, 'eval_seconds': 0.16696}
+2026-11-28 01:04:40,098 INFO two_tower {'epoch': 2, 'train_loss': 6.30104, 'train_seconds': 1.40971, 'valid_recall@100': 0.28142, 'valid_recall@200': 0.45543, 'valid_recall@500': 0.70043, 'eval_seconds': 0.1658}
+2026-11-28 01:04:41,774 INFO two_tower {'epoch': 3, 'train_loss': 6.00085, 'train_seconds': 1.51047, 'valid_recall@100': 0.28385, 'valid_recall@200': 0.44956, 'valid_recall@500': 0.70486, 'eval_seconds': 0.16551}
+2026-11-28 01:04:43,342 INFO two_tower {'epoch': 4, 'train_loss': 5.82406, 'train_seconds': 1.40518, 'valid_recall@100': 0.29497, 'valid_recall@200': 0.45588, 'valid_recall@500': 0.69957, 'eval_seconds': 0.16117}
+2026-11-28 01:04:44,922 INFO two_tower {'epoch': 5, 'train_loss': 5.6984, 'train_seconds': 1.40282, 'valid_recall@100': 0.28524, 'valid_recall@200': 0.45326, 'valid_recall@500': 0.69437, 'eval_seconds': 0.17621}
+2026-11-28 01:04:46,536 INFO two_tower {'epoch': 6, 'train_loss': 5.603, 'train_seconds': 1.44702, 'valid_recall@100': 0.27139, 'valid_recall@200': 0.45441, 'valid_recall@500': 0.68529, 'eval_seconds': 0.16713}
+2026-11-28 01:04:48,191 INFO two_tower {'epoch': 7, 'train_loss': 5.52417, 'train_seconds': 1.49437, 'valid_recall@100': 0.27188, 'valid_recall@200': 0.43544, 'valid_recall@500': 0.69231, 'eval_seconds': 0.15959}
+2026-11-28 01:04:49,785 INFO two_tower {'epoch': 8, 'train_loss': 5.45976, 'train_seconds': 1.42102, 'valid_recall@100': 0.29716, 'valid_recall@200': 0.44075, 'valid_recall@500': 0.69299, 'eval_seconds': 0.17182}
+2026-11-28 01:04:51,338 INFO two_tower {'epoch': 9, 'train_loss': 5.40469, 'train_seconds': 1.38854, 'valid_recall@100': 0.27349, 'valid_recall@200': 0.43403, 'valid_recall@500': 0.68148, 'eval_seconds': 0.16349}
+2026-11-28 01:04:52,959 INFO two_tower {'epoch': 10, 'train_loss': 5.35571, 'train_seconds': 1.45684, 'valid_recall@100': 0.28754, 'valid_recall@200': 0.4411, 'valid_recall@500': 0.6873, 'eval_seconds': 0.16374}
+2026-11-28 01:04:54,593 INFO two_tower {'epoch': 11, 'train_loss': 5.31369, 'train_seconds': 1.46688, 'valid_recall@100': 0.28192, 'valid_recall@200': 0.44504, 'valid_recall@500': 0.68866, 'eval_seconds': 0.1668}
+2026-11-28 01:04:56,255 INFO two_tower {'epoch': 12, 'train_loss': 5.27511, 'train_seconds': 1.4875, 'valid_recall@100': 0.28266, 'valid_recall@200': 0.43324, 'valid_recall@500': 0.68053, 'eval_seconds': 0.17421}
+2026-11-28 01:04:58,022 INFO two_tower {'epoch': 13, 'train_loss': 5.24026, 'train_seconds': 1.59565, 'valid_recall@100': 0.29221, 'valid_recall@200': 0.42477, 'valid_recall@500': 0.67544, 'eval_seconds': 0.17031}
+2026-11-28 01:04:58,882 INFO valid two_tower {'dim': 128, 'temperature': 0.1, 'lr': 0.001} score=0.29716 best_epoch=8
+2026-11-28 01:05:01,367 INFO two_tower {'epoch': 1, 'train_loss': 6.87693, 'train_seconds': 1.52719, 'valid_recall@100': 0.266, 'valid_recall@200': 0.41785, 'valid_recall@500': 0.67006, 'eval_seconds': 0.17325}
+2026-11-28 01:05:03,126 INFO two_tower {'epoch': 2, 'train_loss': 6.07765, 'train_seconds': 1.60562, 'valid_recall@100': 0.29121, 'valid_recall@200': 0.44596, 'valid_recall@500': 0.69886, 'eval_seconds': 0.15243}
+2026-11-28 01:05:04,815 INFO two_tower {'epoch': 3, 'train_loss': 5.79852, 'train_seconds': 1.51735, 'valid_recall@100': 0.28357, 'valid_recall@200': 0.44825, 'valid_recall@500': 0.69646, 'eval_seconds': 0.17115}
+2026-11-28 01:05:06,432 INFO two_tower {'epoch': 4, 'train_loss': 5.63094, 'train_seconds': 1.45149, 'valid_recall@100': 0.29272, 'valid_recall@200': 0.44605, 'valid_recall@500': 0.67836, 'eval_seconds': 0.16364}
+2026-11-28 01:05:08,057 INFO two_tower {'epoch': 5, 'train_loss': 5.51089, 'train_seconds': 1.45334, 'valid_recall@100': 0.28705, 'valid_recall@200': 0.43518, 'valid_recall@500': 0.68956, 'eval_seconds': 0.1714}
+2026-11-28 01:05:09,702 INFO two_tower {'epoch': 6, 'train_loss': 5.42074, 'train_seconds': 1.47405, 'valid_recall@100': 0.28901, 'valid_recall@200': 0.42342, 'valid_recall@500': 0.67523, 'eval_seconds': 0.1701}
+2026-11-28 01:05:11,264 INFO two_tower {'epoch': 7, 'train_loss': 5.34795, 'train_seconds': 1.39546, 'valid_recall@100': 0.28281, 'valid_recall@200': 0.43472, 'valid_recall@500': 0.67582, 'eval_seconds': 0.1661}
+2026-11-28 01:05:12,834 INFO two_tower {'epoch': 8, 'train_loss': 5.29012, 'train_seconds': 1.40115, 'valid_recall@100': 0.28637, 'valid_recall@200': 0.42635, 'valid_recall@500': 0.66464, 'eval_seconds': 0.16736}
+2026-11-28 01:05:14,430 INFO two_tower {'epoch': 9, 'train_loss': 5.2397, 'train_seconds': 1.41988, 'valid_recall@100': 0.27522, 'valid_recall@200': 0.42079, 'valid_recall@500': 0.65068, 'eval_seconds': 0.17567}
+2026-11-28 01:05:15,307 INFO valid two_tower {'dim': 128, 'temperature': 0.1, 'lr': 0.003} score=0.29272 best_epoch=4
+2026-11-28 01:05:17,704 INFO two_tower {'epoch': 1, 'train_loss': 7.13634, 'train_seconds': 1.4733, 'valid_recall@100': 0.28717, 'valid_recall@200': 0.44468, 'valid_recall@500': 0.68514, 'eval_seconds': 0.15841}
+2026-11-28 01:05:19,291 INFO two_tower {'epoch': 2, 'train_loss': 6.48623, 'train_seconds': 1.41885, 'valid_recall@100': 0.28848, 'valid_recall@200': 0.4539, 'valid_recall@500': 0.6954, 'eval_seconds': 0.16636}
+2026-11-28 01:05:20,873 INFO two_tower {'epoch': 3, 'train_loss': 6.31563, 'train_seconds': 1.40817, 'valid_recall@100': 0.28597, 'valid_recall@200': 0.44268, 'valid_recall@500': 0.69833, 'eval_seconds': 0.17303}
+2026-11-28 01:05:22,529 INFO two_tower {'epoch': 4, 'train_loss': 6.22012, 'train_seconds': 1.48739, 'valid_recall@100': 0.28763, 'valid_recall@200': 0.44219, 'valid_recall@500': 0.69728, 'eval_seconds': 0.16826}
+2026-11-28 01:05:24,151 INFO two_tower {'epoch': 5, 'train_loss': 6.15106, 'train_seconds': 1.45633, 'valid_recall@100': 0.29326, 'valid_recall@200': 0.44182, 'valid_recall@500': 0.69722, 'eval_seconds': 0.16334}
+2026-11-28 01:05:25,875 INFO two_tower {'epoch': 6, 'train_loss': 6.09875, 'train_seconds': 1.55554, 'valid_recall@100': 0.2887, 'valid_recall@200': 0.45079, 'valid_recall@500': 0.69457, 'eval_seconds': 0.16885}
+2026-11-28 01:05:27,473 INFO two_tower {'epoch': 7, 'train_loss': 6.05573, 'train_seconds': 1.42459, 'valid_recall@100': 0.2995, 'valid_recall@200': 0.4539, 'valid_recall@500': 0.6898, 'eval_seconds': 0.17088}
+2026-11-28 01:05:29,108 INFO two_tower {'epoch': 8, 'train_loss': 6.02145, 'train_seconds': 1.46116, 'valid_recall@100': 0.29676, 'valid_recall@200': 0.44585, 'valid_recall@500': 0.6812, 'eval_seconds': 0.17311}
+2026-11-28 01:05:30,759 INFO two_tower {'epoch': 9, 'train_loss': 5.99093, 'train_seconds': 1.48654, 'valid_recall@100': 0.2815, 'valid_recall@200': 0.43581, 'valid_recall@500': 0.67663, 'eval_seconds': 0.16438}
+2026-11-28 01:05:32,379 INFO two_tower {'epoch': 10, 'train_loss': 5.96527, 'train_seconds': 1.4449, 'valid_recall@100': 0.29242, 'valid_recall@200': 0.45027, 'valid_recall@500': 0.68869, 'eval_seconds': 0.17447}
+2026-11-28 01:05:33,969 INFO two_tower {'epoch': 11, 'train_loss': 5.94356, 'train_seconds': 1.42471, 'valid_recall@100': 0.30492, 'valid_recall@200': 0.44625, 'valid_recall@500': 0.68292, 'eval_seconds': 0.16406}
+2026-11-28 01:05:35,578 INFO two_tower {'epoch': 12, 'train_loss': 5.92321, 'train_seconds': 1.4462, 'valid_recall@100': 0.29724, 'valid_recall@200': 0.44222, 'valid_recall@500': 0.68395, 'eval_seconds': 0.16238}
+2026-11-28 01:05:37,199 INFO two_tower {'epoch': 13, 'train_loss': 5.90399, 'train_seconds': 1.44871, 'valid_recall@100': 0.2806, 'valid_recall@200': 0.42823, 'valid_recall@500': 0.6676, 'eval_seconds': 0.1721}
+2026-11-28 01:05:38,820 INFO two_tower {'epoch': 14, 'train_loss': 5.88702, 'train_seconds': 1.44995, 'valid_recall@100': 0.27334, 'valid_recall@200': 0.42799, 'valid_recall@500': 0.67483, 'eval_seconds': 0.16987}
+2026-11-28 01:05:40,405 INFO two_tower {'epoch': 15, 'train_loss': 5.87177, 'train_seconds': 1.41387, 'valid_recall@100': 0.28659, 'valid_recall@200': 0.42539, 'valid_recall@500': 0.67302, 'eval_seconds': 0.17104}
+2026-11-28 01:05:42,016 INFO two_tower {'epoch': 16, 'train_loss': 5.85713, 'train_seconds': 1.43817, 'valid_recall@100': 0.28371, 'valid_recall@200': 0.42209, 'valid_recall@500': 0.6694, 'eval_seconds': 0.17194}
+2026-11-28 01:05:42,872 INFO valid two_tower {'dim': 128, 'temperature': 0.2, 'lr': 0.001} score=0.30492 best_epoch=11
+2026-11-28 01:05:45,203 INFO two_tower {'epoch': 1, 'train_loss': 6.90007, 'train_seconds': 1.40983, 'valid_recall@100': 0.26426, 'valid_recall@200': 0.42952, 'valid_recall@500': 0.68192, 'eval_seconds': 0.14852}
+2026-11-28 01:05:46,772 INFO two_tower {'epoch': 2, 'train_loss': 6.31696, 'train_seconds': 1.40864, 'valid_recall@100': 0.29132, 'valid_recall@200': 0.44961, 'valid_recall@500': 0.69453, 'eval_seconds': 0.15904}
+2026-11-28 01:05:48,365 INFO two_tower {'epoch': 3, 'train_loss': 6.17959, 'train_seconds': 1.43713, 'valid_recall@100': 0.29607, 'valid_recall@200': 0.43986, 'valid_recall@500': 0.69522, 'eval_seconds': 0.15433}
+2026-11-28 01:05:49,917 INFO two_tower {'epoch': 4, 'train_loss': 6.09905, 'train_seconds': 1.38417, 'valid_recall@100': 0.29103, 'valid_recall@200': 0.44104, 'valid_recall@500': 0.68263, 'eval_seconds': 0.16639}
+2026-11-28 01:05:51,473 INFO two_tower {'epoch': 5, 'train_loss': 6.04155, 'train_seconds': 1.39565, 'valid_recall@100': 0.28452, 'valid_recall@200': 0.43825, 'valid_recall@500': 0.68841, 'eval_seconds': 0.16043}
+2026-11-28 01:05:53,098 INFO two_tower {'epoch': 6, 'train_loss': 5.99957, 'train_seconds': 1.4595, 'valid_recall@100': 0.28356, 'valid_recall@200': 0.44564, 'valid_recall@500': 0.67717, 'eval_seconds': 0.16478}
+2026-11-28 01:05:54,758 INFO two_tower {'epoch': 7, 'train_loss': 5.96301, 'train_seconds': 1.49098, 'valid_recall@100': 0.27816, 'valid_recall@200': 0.44478, 'valid_recall@500': 0.68193, 'eval_seconds': 0.16886}
+2026-11-28 01:05:56,469 INFO two_tower {'epoch': 8, 'train_loss': 5.93361, 'train_seconds': 1.5374, 'valid_recall@100': 0.27985, 'valid_recall@200': 0.43816, 'valid_recall@500': 0.68207, 'eval_seconds': 0.17316}
+2026-11-28 01:05:57,327 INFO valid two_tower {'dim': 128, 'temperature': 0.2, 'lr': 0.003} score=0.29607 best_epoch=3
+2026-11-28 01:06:00,465 INFO two_tower {'epoch': 1, 'train_loss': 6.97495, 'train_seconds': 2.15724, 'valid_recall@100': 0.27419, 'valid_recall@200': 0.44385, 'valid_recall@500': 0.68453, 'eval_seconds': 0.17504}
+2026-11-28 01:06:02,792 INFO two_tower {'epoch': 2, 'train_loss': 6.36403, 'train_seconds': 2.15082, 'valid_recall@100': 0.2961, 'valid_recall@200': 0.45036, 'valid_recall@500': 0.68739, 'eval_seconds': 0.17464}
+2026-11-28 01:06:05,120 INFO two_tower {'epoch': 3, 'train_loss': 6.20776, 'train_seconds': 2.15212, 'valid_recall@100': 0.2915, 'valid_recall@200': 0.44591, 'valid_recall@500': 0.69106, 'eval_seconds': 0.17613}
+2026-11-28 01:06:07,429 INFO two_tower {'epoch': 4, 'train_loss': 6.11162, 'train_seconds': 2.15101, 'valid_recall@100': 0.2982, 'valid_recall@200': 0.44008, 'valid_recall@500': 0.68199, 'eval_seconds': 0.15586}
+2026-11-28 01:06:09,759 INFO two_tower {'epoch': 5, 'train_loss': 6.04117, 'train_seconds': 2.15469, 'valid_recall@100': 0.29776, 'valid_recall@200': 0.45627, 'valid_recall@500': 0.69197, 'eval_seconds': 0.17445}
+2026-11-28 01:06:12,089 INFO two_tower {'epoch': 6, 'train_loss': 5.98762, 'train_seconds': 2.15265, 'valid_recall@100': 0.29237, 'valid_recall@200': 0.4445, 'valid_recall@500': 0.68554, 'eval_seconds': 0.1758}
+2026-11-28 01:06:14,407 INFO two_tower {'epoch': 7, 'train_loss': 5.94338, 'train_seconds': 2.15344, 'valid_recall@100': 0.2962, 'valid_recall@200': 0.44506, 'valid_recall@500': 0.6812, 'eval_seconds': 0.16412}
+2026-11-28 01:06:16,726 INFO two_tower {'epoch': 8, 'train_loss': 5.90756, 'train_seconds': 2.15302, 'valid_recall@100': 0.29353, 'valid_recall@200': 0.43899, 'valid_recall@500': 0.68386, 'eval_seconds': 0.16547}
+2026-11-28 01:06:19,054 INFO two_tower {'epoch': 9, 'train_loss': 5.87591, 'train_seconds': 2.15265, 'valid_recall@100': 0.29169, 'valid_recall@200': 0.43081, 'valid_recall@500': 0.68191, 'eval_seconds': 0.17463}
+2026-11-28 01:06:19,909 INFO valid two_tower {'dim': 256, 'temperature': 0.2, 'lr': 0.001} score=0.29820 best_epoch=4
+2026-11-28 01:06:22,255 INFO two_tower {'epoch': 1, 'train_loss': 7.35337, 'train_seconds': 1.43027, 'valid_recall@100': 0.29887, 'valid_recall@200': 0.45056, 'valid_recall@500': 0.67053, 'eval_seconds': 0.15911}
+2026-11-28 01:06:23,813 INFO two_tower {'epoch': 2, 'train_loss': 6.99136, 'train_seconds': 1.39852, 'valid_recall@100': 0.3057, 'valid_recall@200': 0.45811, 'valid_recall@500': 0.69177, 'eval_seconds': 0.15803}
+2026-11-28 01:06:25,403 INFO two_tower {'epoch': 3, 'train_loss': 6.91473, 'train_seconds': 1.42208, 'valid_recall@100': 0.30268, 'valid_recall@200': 0.44362, 'valid_recall@500': 0.69555, 'eval_seconds': 0.16745}
+2026-11-28 01:06:26,985 INFO two_tower {'epoch': 4, 'train_loss': 6.86929, 'train_seconds': 1.41605, 'valid_recall@100': 0.28867, 'valid_recall@200': 0.44087, 'valid_recall@500': 0.69016, 'eval_seconds': 0.16557}
+2026-11-28 01:06:28,578 INFO two_tower {'epoch': 5, 'train_loss': 6.83731, 'train_seconds': 1.42032, 'valid_recall@100': 0.28797, 'valid_recall@200': 0.44193, 'valid_recall@500': 0.67978, 'eval_seconds': 0.17229}
+2026-11-28 01:06:30,212 INFO two_tower {'epoch': 6, 'train_loss': 6.81352, 'train_seconds': 1.47345, 'valid_recall@100': 0.28399, 'valid_recall@200': 0.44022, 'valid_recall@500': 0.68926, 'eval_seconds': 0.16013}
+2026-11-28 01:06:31,809 INFO two_tower {'epoch': 7, 'train_loss': 6.79365, 'train_seconds': 1.42689, 'valid_recall@100': 0.28584, 'valid_recall@200': 0.43763, 'valid_recall@500': 0.67478, 'eval_seconds': 0.16976}
+2026-11-28 01:06:32,670 INFO valid two_tower {'dim': 128, 'temperature': 0.4, 'lr': 0.001} score=0.30570 best_epoch=2
+2026-11-28 01:06:35,011 INFO two_tower {'epoch': 1, 'train_loss': 7.54657, 'train_seconds': 1.43884, 'valid_recall@100': 0.2801, 'valid_recall@200': 0.42195, 'valid_recall@500': 0.63583, 'eval_seconds': 0.17444}
+2026-11-28 01:06:36,666 INFO two_tower {'epoch': 2, 'train_loss': 6.91175, 'train_seconds': 1.49602, 'valid_recall@100': 0.30041, 'valid_recall@200': 0.43749, 'valid_recall@500': 0.68628, 'eval_seconds': 0.15683}
+2026-11-28 01:06:38,284 INFO two_tower {'epoch': 3, 'train_loss': 6.64467, 'train_seconds': 1.45578, 'valid_recall@100': 0.29363, 'valid_recall@200': 0.45204, 'valid_recall@500': 0.69815, 'eval_seconds': 0.16246}
+2026-11-28 01:06:39,825 INFO two_tower {'epoch': 4, 'train_loss': 6.50484, 'train_seconds': 1.37126, 'valid_recall@100': 0.29321, 'valid_recall@200': 0.44581, 'valid_recall@500': 0.68848, 'eval_seconds': 0.16856}
+2026-11-28 01:06:41,434 INFO two_tower {'epoch': 5, 'train_loss': 6.41727, 'train_seconds': 1.44704, 'valid_recall@100': 0.27895, 'valid_recall@200': 0.44163, 'valid_recall@500': 0.68105, 'eval_seconds': 0.16155}
+2026-11-28 01:06:43,048 INFO two_tower {'epoch': 6, 'train_loss': 6.35278, 'train_seconds': 1.44414, 'valid_recall@100': 0.28721, 'valid_recall@200': 0.45157, 'valid_recall@500': 0.69172, 'eval_seconds': 0.17001}
+2026-11-28 01:06:44,676 INFO two_tower {'epoch': 7, 'train_loss': 6.30014, 'train_seconds': 1.47058, 'valid_recall@100': 0.28002, 'valid_recall@200': 0.43719, 'valid_recall@500': 0.68375, 'eval_seconds': 0.15619}
+2026-11-28 01:06:45,693 INFO valid two_tower {'dim': 128, 'temperature': 0.2, 'lr': 0.0003} score=0.30041 best_epoch=2
+2026-11-28 01:06:48,198 INFO two_tower {'epoch': 1, 'train_loss': 7.35337, 'train_seconds': 1.468, 'valid_recall@100': 0.29887, 'valid_recall@200': 0.45056, 'valid_recall@500': 0.67053, 'eval_seconds': 0.17735}
+2026-11-28 01:06:49,750 INFO two_tower {'epoch': 2, 'train_loss': 6.99136, 'train_seconds': 1.37723, 'valid_recall@100': 0.3057, 'valid_recall@200': 0.45811, 'valid_recall@500': 0.69177, 'eval_seconds': 0.17318}
+2026-11-28 01:06:51,314 INFO two_tower {'epoch': 3, 'train_loss': 6.91473, 'train_seconds': 1.40027, 'valid_recall@100': 0.30268, 'valid_recall@200': 0.44362, 'valid_recall@500': 0.69555, 'eval_seconds': 0.16352}
+2026-11-28 01:06:52,889 INFO two_tower {'epoch': 4, 'train_loss': 6.86929, 'train_seconds': 1.40543, 'valid_recall@100': 0.28867, 'valid_recall@200': 0.44087, 'valid_recall@500': 0.69016, 'eval_seconds': 0.16787}
+2026-11-28 01:06:54,438 INFO two_tower {'epoch': 5, 'train_loss': 6.83731, 'train_seconds': 1.38208, 'valid_recall@100': 0.28797, 'valid_recall@200': 0.44193, 'valid_recall@500': 0.67978, 'eval_seconds': 0.16689}
+2026-11-28 01:06:56,092 INFO two_tower {'epoch': 6, 'train_loss': 6.81352, 'train_seconds': 1.48998, 'valid_recall@100': 0.28399, 'valid_recall@200': 0.44022, 'valid_recall@500': 0.68926, 'eval_seconds': 0.1637}
+2026-11-28 01:06:57,744 INFO two_tower {'epoch': 7, 'train_loss': 6.79365, 'train_seconds': 1.48037, 'valid_recall@100': 0.28584, 'valid_recall@200': 0.43763, 'valid_recall@500': 0.67478, 'eval_seconds': 0.17046}
+2026-11-28 01:06:57,752 INFO determinism {'same_epoch_count': True, 'identical_curves': True, 'identical_item_embeddings': True, 'max_abs_item_embedding_diff': 0.0, 'max_abs_curve_diff': 0.0, 'deterministic_flag': True, 'device': 'cuda'}
+2026-11-28 01:06:57,767 INFO === test per_user_chronological_warm_start ===
+2026-11-28 01:07:12,276 INFO two_tower {'epoch': 1, 'train_loss': 6.83823, 'train_seconds': 2.45186}
+2026-11-28 01:07:14,718 INFO two_tower {'epoch': 2, 'train_loss': 6.04334, 'train_seconds': 2.44181}
+2026-11-28 01:07:17,160 INFO two_tower {'epoch': 3, 'train_loss': 5.73334, 'train_seconds': 2.44171}
+2026-11-28 01:07:19,603 INFO two_tower {'epoch': 4, 'train_loss': 5.54, 'train_seconds': 2.44151}
+2026-11-28 01:07:22,046 INFO two_tower {'epoch': 5, 'train_loss': 5.40329, 'train_seconds': 2.44292}
+2026-11-28 01:07:24,494 INFO two_tower {'epoch': 6, 'train_loss': 5.29842, 'train_seconds': 2.44758}
+2026-11-28 01:07:26,938 INFO two_tower {'epoch': 7, 'train_loss': 5.2134, 'train_seconds': 2.44348}
+2026-11-28 01:07:29,384 INFO two_tower {'epoch': 8, 'train_loss': 5.14591, 'train_seconds': 2.44663}
+2026-11-28 01:07:31,827 INFO two_tower {'epoch': 9, 'train_loss': 5.08729, 'train_seconds': 2.4421}
+2026-11-28 01:07:34,275 INFO two_tower {'epoch': 10, 'train_loss': 5.03915, 'train_seconds': 2.44736}
+2026-11-28 01:07:41,300 INFO two_tower {'epoch': 1, 'train_loss': 6.84085, 'train_seconds': 2.4469}
+2026-11-28 01:07:43,745 INFO two_tower {'epoch': 2, 'train_loss': 6.04781, 'train_seconds': 2.44464}
+2026-11-28 01:07:46,190 INFO two_tower {'epoch': 3, 'train_loss': 5.72927, 'train_seconds': 2.44484}
+2026-11-28 01:07:48,633 INFO two_tower {'epoch': 4, 'train_loss': 5.53333, 'train_seconds': 2.44281}
+2026-11-28 01:07:51,077 INFO two_tower {'epoch': 5, 'train_loss': 5.39502, 'train_seconds': 2.44332}
+2026-11-28 01:07:53,525 INFO two_tower {'epoch': 6, 'train_loss': 5.29114, 'train_seconds': 2.44673}
+2026-11-28 01:07:55,966 INFO two_tower {'epoch': 7, 'train_loss': 5.20789, 'train_seconds': 2.44101}
+2026-11-28 01:07:58,413 INFO two_tower {'epoch': 8, 'train_loss': 5.13803, 'train_seconds': 2.44564}
+2026-11-28 01:08:00,857 INFO two_tower {'epoch': 9, 'train_loss': 5.08077, 'train_seconds': 2.44372}
+2026-11-28 01:08:03,302 INFO two_tower {'epoch': 10, 'train_loss': 5.03028, 'train_seconds': 2.44521}
+2026-11-28 01:08:10,552 INFO two_tower {'epoch': 1, 'train_loss': 6.80716, 'train_seconds': 2.45323}
+2026-11-28 01:08:12,994 INFO two_tower {'epoch': 2, 'train_loss': 6.02084, 'train_seconds': 2.44136}
+2026-11-28 01:08:15,438 INFO two_tower {'epoch': 3, 'train_loss': 5.70902, 'train_seconds': 2.44326}
+2026-11-28 01:08:17,881 INFO two_tower {'epoch': 4, 'train_loss': 5.51908, 'train_seconds': 2.44201}
+2026-11-28 01:08:20,322 INFO two_tower {'epoch': 5, 'train_loss': 5.38636, 'train_seconds': 2.44172}
+2026-11-28 01:08:22,767 INFO two_tower {'epoch': 6, 'train_loss': 5.28176, 'train_seconds': 2.44379}
+2026-11-28 01:08:25,212 INFO two_tower {'epoch': 7, 'train_loss': 5.19863, 'train_seconds': 2.44504}
+2026-11-28 01:08:27,661 INFO two_tower {'epoch': 8, 'train_loss': 5.12958, 'train_seconds': 2.44759}
+2026-11-28 01:08:30,106 INFO two_tower {'epoch': 9, 'train_loss': 5.072, 'train_seconds': 2.44442}
+2026-11-28 01:08:32,552 INFO two_tower {'epoch': 10, 'train_loss': 5.02292, 'train_seconds': 2.44627}
+2026-11-28 01:08:42,593 INFO === test global_chronological_robustness ===
+2026-11-28 01:08:49,948 INFO two_tower {'epoch': 1, 'train_loss': 7.32144, 'train_seconds': 1.75772}
+2026-11-28 01:08:51,711 INFO two_tower {'epoch': 2, 'train_loss': 6.98105, 'train_seconds': 1.76287}
+2026-11-28 01:08:55,471 INFO two_tower {'epoch': 1, 'train_loss': 7.3166, 'train_seconds': 1.67615}
+2026-11-28 01:08:57,136 INFO two_tower {'epoch': 2, 'train_loss': 6.97373, 'train_seconds': 1.66453}
+2026-11-28 01:09:00,831 INFO two_tower {'epoch': 1, 'train_loss': 7.3353, 'train_seconds': 1.59308}
+2026-11-28 01:09:02,406 INFO two_tower {'epoch': 2, 'train_loss': 6.9819, 'train_seconds': 1.57424}
+2026-11-28 01:09:05,068 INFO status: completed (exit 0)

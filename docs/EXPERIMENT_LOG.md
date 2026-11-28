@@ -66,3 +66,31 @@ Only executed runs are recorded. Model-quality experiments: none yet.
 - GPU check (temporary script, not committed): 2048×2048 matmul seed 0, relative error 8.1e-07 against CPU float64; bf16 backward finite; exit 0.
 - `scripts/verify_manifest.py` on run2: 33 files reported changed; all 36 manifest hashes match committed blobs and LF-normalised files (CRLF checkout, Q14).
 - No model was trained and no package was installed.
+
+## 2026-11-28 — Phase 4 smoke attempts (no model trained)
+- Code: uncommitted Phase 4 working tree on `6909808`; tests 97 passed before the attempts (78 earlier + 19 new, CUDA determinism test included).
+- `two_tower_ml1m_smoke1`: **failed, exit 1**, `ModuleNotFoundError: torch`: the tracked runner's child `python` resolved to the base interpreter. Record kept locally in the git-ignored `outputs/local/two_tower_ml1m_smoke1_failed/` (its log contains a machine path).
+- `two_tower_ml1m_smoke2`: **stopped by the preflight memory gate, exit 3**: free commit 2.56 GiB < 3.0 GiB inside the process (free physical 2.96 GiB); process peak commit 1.29 GiB; GPU allocation 0; 0.7 s. Record: `outputs/results/two_tower_ml1m_smoke2/` (uncommitted).
+- Diagnostic (temporary script): importing PyTorch commits about 1.25 GiB, CUDA context and one matmul bring the process to 1.66 GiB. System commit limit 32.57 GiB; largest consumers by private bytes: Opera 7.6 GiB, Claude 3.9 GiB, node 1.8 GiB.
+
+## 2026-11-28 — Phase 4 smoke runs after memory was freed
+- Host for all entries below: Windows 11, Ryzen 5 5600G, 15.8 GiB RAM, RTX 3060 12 GB (driver 621.40), Python 3.12.13, PyTorch 2.15.0+cu132 (CUDA 13.2). Git `6909808`, uncommitted Phase 4 tree. Seed 42.
+- Command form: `.venv\Scripts\python.exe scripts\run_tracked.py --out outputs\results\<id> -- .venv\Scripts\python.exe scripts\run_retrieval.py --config configs/two_tower_ml1m.yaml --run-id <id> --out outputs/results/<id> --smoke`
+- `two_tower_ml1m_smoke3`: exit 0, all gates passed (code before the per-training RAM gate; kept locally, uncommitted).
+- `two_tower_ml1m_smoke4`: exit 0, 24.7 s, all gates passed, same source manifest as run1. Validation Recall@100: Popularity 0.2708, Item-CF (k=800) 0.4035, Two-Tower (d=128, 2 epochs) 0.4781; losses 7.1346, 6.3391 (identical to smoke3). Peak GPU allocation 0.35 GiB; lowest available RAM 6.01 GiB; worst-case projection 2.28 h.
+
+## 2026-11-28 — TWO-TOWER-ML1M-001 (run id `two_tower_ml1m_run1`)
+- Same command form without `--smoke`. **Exit code 0**, wall 1,832.5 s (23:38:33 to 00:09:05 UTC). Config fingerprint `ea1d6b62d06b`; seeds: tuning 42, test 42/123/2026, bootstrap 0. Dataset `ml-1m.zip` (`RECSYS_ML1M_PATH`), SHA-256 `a6898adb…c54e20`. Source manifest `d15b3e4a3ce63ba5…` (47 files), unchanged during the run.
+- Resources: lowest available RAM 6.56 GiB, lowest at a training start 8.00 GiB (37 trainings, 0 pauses); process peak working set 1.20 GiB; PyTorch peak GPU allocated 0.73 GiB; device memory peak 1,923 MiB; GPU utilization mean 38%, max 99%.
+- Results and selections: `docs/PHASE4_REPORT.md`, `outputs/results/two_tower_ml1m_run1/tables.md`.
+- VERIFY-003: `python scripts/verify_retrieval.py outputs/results/two_tower_ml1m_run1` exit 0: 30 values recomputed, max difference 1.1e-16, 26 artifact hashes match. Popularity and Item-CF top-10 on the same splits reproduce the Phase 3.1 stored Recall@10/nDCG@10 exactly. `python -m pytest -q`: 101 passed. Leakage mutation check failed the guard test as intended, then reverted.
+- Large artifacts (not in Git), `RECSYS_ARTIFACT_ROOT/two_tower/two_tower_ml1m_run1/`, about 86 MB; sizes and SHA-256 of every test artifact are in `results.json`. Final checkpoints:
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| per_user_chronological_warm_start_seed42.pt | 12656533 | ac4b05f6bfffa673e04709ecdff7c1866bb94868140928fbdf30dab7f7c4e199 |
+| per_user_chronological_warm_start_seed123.pt | 12656549 | be2001117d138578e7275362ef016a8a7003557f6fd69552afe217f05fb23537 |
+| per_user_chronological_warm_start_seed2026.pt | 12656565 | a1af1204dfc0549c8c33e7e8f294172a4e9f1622b4b3efd80d7743140b007c6d |
+| global_chronological_robustness_seed42.pt | 5671733 | ba3f33f98f87f351f95ede1809a40b0937c52c37301c9f807ccca27312e7a1ec |
+| global_chronological_robustness_seed123.pt | 5671749 | 1397d075baf4e86416352aa16debe992faa7475d986f89ba747b48e24993aac2 |
+| global_chronological_robustness_seed2026.pt | 5671765 | c4939b1c8dd80197fbc0ad3b442d8bbec21f44cba5ceb499d3d4c5fef15819ff |

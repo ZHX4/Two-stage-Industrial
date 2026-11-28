@@ -27,7 +27,7 @@ Supersedes the ordering in `docs/08_IMPLEMENTATION_ROADMAP.md` only where stated
 | 2 | ML-1M data pipeline | **Done** for ML-1M: adapter, mapper, both splits, leakage checks, ground truth, profiling. Q07 decided (per-user primary). Processed-data cache not needed yet. |
 | 3 | Baselines: popularity, Item-CF, biased MF, shared eval harness | **Implemented and executed on ML-1M (both protocols); awaiting team review.** See `docs/PHASE3_REPORT.md`. Follow-ups: sparse Item-CF, wider grids, tie handling. |
 | 3.1 | Corrective phase: tie-safe split, blocked Item-CF, MF early stopping, provenance, statistics | **Implemented and executed (run2); awaiting review.** See `docs/PHASE3_1_REPORT.md`. |
-| 4 | Two-Tower (PyTorch) | Needs approval to install torch (and GPU access). |
+| 4 | Two-Tower (PyTorch) | **Done 2026-11-28** on ML-1M, awaiting team review. See `docs/PHASE4_REPORT.md`. |
 | 5 | FAISS exact + approximate index, budgets 100/200/500 | Needs approval to install faiss-cpu. |
 | 6 | LightGBM re-ranker (design Q08) | Needs lightgbm. |
 | 7 | End-to-end evaluation, latency breakdown, seeds | |

@@ -12,10 +12,20 @@ A modular, adapter-based recommender framework (`src/recsys/`) for the official 
 |---|---|
 | 0 Audit, 1 Foundation, 2 ML-1M data pipeline | done (`docs/PROJECT_HISTORY.md`) |
 | 3 Baselines (Popularity, Item-CF, Biased MF) and 3.1 corrections | done, reports in `docs/PHASE3_REPORT.md`, `docs/PHASE3_1_REPORT.md` |
-| 4 Two-Tower retrieval, 5 FAISS, 6 LightGBM re-ranking | **not started**; Phase 4 continues on a local GPU PC (`docs/PHASE4_LOCAL_HANDOFF.md`) |
+| 4 Two-Tower retrieval (Stage 1) | done on ML-1M, report in `docs/PHASE4_REPORT.md` |
+| 5 FAISS, 6 LightGBM re-ranking | **not started** |
 | 7+ end-to-end evaluation, multi-scale benchmark, extensions, report, defense | planned (`docs/IMPLEMENTATION_PLAN.md`) |
 
-No Two-Tower, FAISS or LightGBM code exists yet, so there is no two-stage result yet. The only measured results are the classical baselines on ML-1M below (test split, K=10, per-user chronological warm-start protocol, 5,766 evaluated users; run `baselines_ml1m_phase3_1_run2`, full tables and the global-split robustness results in `docs/PHASE3_1_REPORT.md`):
+No FAISS or LightGBM code exists yet, so there is no two-stage result yet.
+
+Stage-1 candidate recall (test, macro, exact retrieval; run `two_tower_ml1m_run1`):
+
+| Protocol (users) | Model | @100 | @200 | @500 |
+|---|---|---|---|---|
+| Per-user chronological (5,766) | Popularity / Item-CF / Two-Tower | 0.266 / 0.402 / 0.513 | 0.391 / 0.566 / 0.651 | 0.618 / 0.788 / 0.822 |
+| Global chronological (1,158) | Popularity / Item-CF / Two-Tower | 0.285 / 0.317 / 0.294 | 0.413 / 0.462 / 0.437 | 0.640 / 0.707 / 0.677 |
+
+Classical top-10 baselines on ML-1M (test split, K=10, per-user chronological warm-start protocol, 5,766 evaluated users; run `baselines_ml1m_phase3_1_run2`, full tables and the global-split robustness results in `docs/PHASE3_1_REPORT.md`):
 
 | Model | Recall@10 | nDCG@10 |
 |---|---|---|
@@ -50,6 +60,13 @@ python scripts/profile_dataset.py --dataset ml-1m --source "$RECSYS_ML1M_PATH"
 python scripts/run_tracked.py --out outputs/results/<new_run_id> -- \
     python scripts/run_baselines.py --config configs/baselines_ml1m.yaml --run-id <new_run_id> --out outputs/results/<new_run_id>
 ```
+Phase 4 on the Windows GPU PC (use the `.venv` interpreter for both processes; set `RECSYS_ARTIFACT_ROOT` outside the checkout; versions in `requirements/environment_local_windows_20261127.txt`):
+```powershell
+.\.venv\Scripts\python.exe scripts\run_tracked.py --out outputs\results\<new_run_id> -- .venv\Scripts\python.exe scripts\run_retrieval.py --config configs/two_tower_ml1m.yaml --run-id <new_run_id> --out outputs/results/<new_run_id>
+.\.venv\Scripts\python.exe scripts\verify_retrieval.py outputs\results\<new_run_id>
+```
+Add `--smoke` after `--out ...` for the short gate check.
+
 The final pinned `requirements.txt` is created only after a clean install and test run on the team machine (not yet done; `requirements/requirements.in` is the provisional list).
 
 ## Data, licence and integrity

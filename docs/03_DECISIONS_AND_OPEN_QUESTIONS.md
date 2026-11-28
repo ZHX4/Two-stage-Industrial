@@ -122,3 +122,14 @@ Do not freeze these based on convenience alone. Document the reasoning and impac
 | D34 | Permanent session rules in `CLAUDE.md`: session initialization, GitHub as shared source of truth between cloud and local sessions, progress tracking (`docs/PROGRESS.md` authoritative), environment/GPU provenance, session handoff | APPROVED (instruction from Abed) |
 | D35 | Git policy: every fully completed and verified phase is committed and pushed to `main` automatically without further approval; never commit incomplete work; never force-push or rewrite history; never fabricate student authorship. Starting a new phase, installing packages and training before approval of the environment report still need approval. Supersedes the earlier "no commit/push without approval" rule (D31 remains valid for the initial snapshot) | APPROVED (instruction from Abed) |
 | D36 | Assistant interpretation of D35 (please confirm): a documentation-only handoff/status update describing blocked or unfinished work may be committed and pushed, while the unfinished work itself is never committed | PROPOSED |
+
+
+## J. Phase 4 decisions (2026-11-28)
+
+| ID | Decision | Status |
+|---|---|---|
+| D37 | Phase 4 design and grid as in `docs/PHASE4_PLAN.md` sections 3-4, both protocols; old nDCG grids not extended first (Q11 not blocking) | APPROVED (user, 2026-11-28) |
+| D38 | Memory safety gate and explicit cold-user / cold-item handling (`docs/PHASE4_PLAN.md` section 13) | PROPOSED (assistant values, requested by the user; please confirm); the 6 GiB start floor is D40 |
+| D39 | Q14: source manifest hashes LF-normalised content | APPROVED (user, 2026-11-28), implemented in the Phase 4 commit |
+| D40 | No GPU training starts with less than 6 GiB available system RAM (applied at launch and before each training, pausing up to 600 s) | APPROVED (floor set by the user 2026-11-28; per-training pause is the assistant's implementation) |
+| Q15 | Global protocol: the Two-Tower is below Item-CF (`docs/PHASE4_REPORT.md` section 4). Investigate (diagnostics on validation only) before Phase 6, or report as a limitation? | TEAM DECISION |

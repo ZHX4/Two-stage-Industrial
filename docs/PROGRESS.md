@@ -2,14 +2,14 @@
 
 ## Current state (authoritative; rewritten at the end of every session)
 
-- **Updated:** 2026-11-27, local Claude Code session on the Windows PC (Ryzen 5 5600G, 15.8 GiB RAM, RTX 3060 12 GB).
-- **Repository:** https://github.com/ZHX4/Two-stage-Industrial, branch `main`. The consolidated initial snapshot of Phases 0 to 3.1 is commit `0ddfd5bb242d20f1f965336e03109443d47c5525`; later commits are listed by `git log`. At the start of this session `HEAD` = `origin/main` = `147585f`.
-- **Completed and on `main`:** Phase 0 (audit), Phases 1 and 2 (foundation, ML-1M data pipeline), Phase 3 (classical baselines), Phase 3.1 (tie-safe split, blocked Item-CF, MF early stopping, provenance, statistics), local environment verification (`docs/ENVIRONMENT_AUDIT.md`: 78 tests passed, dataset hash and split profile confirmed, GPU computation checked).
-- **Current phase:** Phase 4 (Two-Tower retrieval) is **NOT started**. A detailed plan is written and awaits approval.
-- **Environments:** cloud VM used for Phases 0 to 3.1; the local Windows PC is verified and is the primary machine from Phase 4 on. PyTorch 2.15.0+cu132 installed (by the team); FAISS and LightGBM not installed.
-- **Blockers and open questions:** approval of the Phase 4 plan; Q11 (grid-edge expansion), Q14 (CRLF checkout breaks source-manifest comparison; fix proposed in the plan), Q12, Q13 (Phase 6), instructor questions Q01 to Q06, other datasets not inspected (Q10). Free system RAM was low at audit time (3.2 GiB).
-- **Uncommitted work:** `docs/PHASE4_PLAN.md` (proposal, kept uncommitted until approved; local to the Windows PC).
-- **Next authorized action:** review of the environment audit and of `docs/PHASE4_PLAN.md` by the user. **Not authorized without that approval:** Phase 4 code, training, package installation. FAISS and LightGBM are not to be installed during Phase 4.
+- **Updated:** 2026-11-28, local Claude Code session on the Windows PC (RTX 3060 12 GB).
+- **Repository:** `main`; Phase 4 is the commit whose subject starts with "Phase 4" (parent `6909808`).
+- **Completed and on `main`:** Phases 0 to 3.1, the local environment verification, and **Phase 4** (Two-Tower retrieval on ML-1M: run `two_tower_ml1m_run1`, exit 0; independently verified; 101 tests passed; `docs/PHASE4_REPORT.md`).
+- **Headline (test, macro candidate recall @100/200/500):** primary per-user: Two-Tower 0.513/0.651/0.822, Item-CF 0.402/0.566/0.788. Secondary global: Two-Tower 0.294/0.437/0.677, **below** Item-CF 0.317/0.462/0.707.
+- **Current phase:** between phases. Phase 5 (FAISS) is **not started and not authorized**; FAISS and LightGBM are not installed.
+- **Blockers and open questions:** team review of Phase 4; D38 thresholds other than the 6 GiB floor to confirm; Q13 (before Phase 6), Q12, Q01 to Q06, Q10.
+- **Uncommitted work (Windows PC only, intentional):** `outputs/results/two_tower_ml1m_smoke2/` and `.../two_tower_ml1m_smoke3/` (records of earlier intermediate code) and the git-ignored `outputs/local/two_tower_ml1m_smoke1_failed/`. Checkpoints and embeddings: `RECSYS_ARTIFACT_ROOT/two_tower/two_tower_ml1m_run1/` (about 86 MB).
+- **Next authorized action:** none beyond reviewing Phase 4. Starting Phase 5 (including installing FAISS) needs the user's approval.
 - **Git policy in force:** `CLAUDE.md`, "Git policy": completed and verified phases are committed and pushed to `main` automatically; incomplete work is never committed; no force-push; no fabricated authorship.
 
 > **How to read the entries below.** They are chronological records written at the time and are kept unchanged. Statements such as "Phase 0 audit pending", "Nothing committed or pushed", "no commits, remote `main` empty" and "booklet copied into `reference/`" were true when written and are **superseded** by this Current state block and by `docs/PROJECT_HISTORY.md`: the first commit (`0ddfd5b`, a consolidated snapshot, not reconstructed per-phase history) was made and pushed after all of those entries were written, and the booklet PDF is not committed (`reference/README.md`).
@@ -96,3 +96,13 @@ For every phase, record date, responsible student, summary, files changed, tests
 - [x] Tests: 78 passed, 0 skipped. ML-1M hash and both split profiles confirmed. GPU computation checked.
 - [x] Finding: CRLF checkout makes `verify_manifest.py` report false differences (Q14). No code changed.
 - [ ] Phase 4 not started; plan awaiting approval. Nothing installed.
+
+
+## 2026-11-28 — Phase 4: Two-Tower retrieval on MovieLens 1M
+
+- [x] Two-Tower, Stage-1 runner, resource gates, verifier, config and 23 new tests; Windows memory/GPU probes; line-ending-safe source manifest (Q14).
+- [x] Smoke run passed (`two_tower_ml1m_smoke4`); full run `two_tower_ml1m_run1` exit 0 (30.5 min); independent verification passed.
+- [x] Tests: 101 passed, 0 skipped.
+- [x] Result: Two-Tower above Item-CF on the primary protocol, below it on the global protocol (`docs/PHASE4_REPORT.md`).
+- [x] Historical Phase 3 and 3.1 results unchanged.
+- [ ] Student review not yet recorded. Phase 5 not started.

@@ -4,6 +4,8 @@ Status when this file was last updated: Phases 0 to 3.1 are complete and are on 
 
 **Update 2026-11-27:** the environment was verified (`docs/ENVIRONMENT_AUDIT.md`); the detailed Phase 4 proposal is in `docs/PHASE4_PLAN.md` once committed.
 
+**Update 2026-11-28:** Phase 4 is complete (`docs/PHASE4_REPORT.md`); this hand-off is now historical.
+
 ## 1. First prompt to paste into the local Claude Code session (Plan mode)
 ```text
 This is a new local Claude Code session on Abed's Windows PC. Follow the "Session initialization" section of CLAUDE.md completely

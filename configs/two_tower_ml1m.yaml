@@ -1,0 +1,42 @@
+# Phase 4: Stage-1 candidate recall on MovieLens 1M (design: docs/PHASE4_PLAN.md). Recorded with every result.
+experiment: two_tower_ml1m
+phase: "4"
+dataset: ml-1m
+data_source_env_var: RECSYS_ML1M_PATH
+positive_threshold: 4.0                   # team's operational rule (D21)
+budgets: [100, 200, 500]                  # candidate budgets (instructor range 100-500)
+selection_budget: 100                     # selection and early stopping: validation macro candidate recall@100
+tuning_seed: 42
+seeds: [42, 123, 2026]
+bootstrap: {n_boot: 10000, seed: 0}
+protocols:
+  primary:
+    name: per_user_chronological_warm_start
+    kind: per_user
+    valid_frac: 0.1
+    test_frac: 0.1
+    min_interactions: 5
+    tie_safe: true
+  secondary:
+    name: global_chronological_robustness
+    kind: global
+    ratios: [0.8, 0.1, 0.1]
+two_tower:
+  grid: {dim: [64, 128], temperature: [0.05, 0.1, 0.2], lr: [0.001, 0.003]}
+  # one step per axis, only if the best value is at that edge and still rising (D29): [below, above]
+  extensions: {dim: [32, 256], temperature: [0.025, 0.4], lr: [0.0003, 0.01]}
+  fixed: {batch_size: 2048, dropout: 0.1, history: 50, weight_decay: 0.00001, max_epochs: 50, patience: 5, min_delta: 0.0001}
+item_cf:
+  grid: {k_neighbors: [20, 50, 100, 200, 400], shrink: [0, 10, 50, 100, 200]}
+  extensions: {k_neighbors: [10, 800], shrink: [null, 400]}
+  block_size: 512
+smoke: {epochs: 2}
+gates:                                    # runtime floors are checked every epoch / fit; memory sampled every 0.5 s
+  max_gpu_alloc_gib: 4.0
+  max_total_hours: 6.0
+  projection_safety_factor: 1.25          # smoke projection margin (larger fit data, possible dim=256 extension)
+  min_available_ram_gib_start: 6.0        # required at launch and again before the first GPU training (user rule)
+  training_start_wait_seconds: 600        # every training pauses up to this long for the RAM floor, then stops
+  min_available_commit_gib_start: 3.0
+  min_available_ram_gib: 0.75
+  min_available_commit_gib: 1.0
